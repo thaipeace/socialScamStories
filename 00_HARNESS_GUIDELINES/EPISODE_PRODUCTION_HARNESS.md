@@ -55,7 +55,7 @@ factory/production/<EP>/         ── Gate 6 (đóng gói phát hành) → b�
 >    - **Quy tắc bắt buộc từ EP02:**
 >      - Khi có cảnh đối đầu / giải cứu / nghi ngờ giữa 2 phe (ví dụ: bảo vệ đón bé và nhìn nghi ngờ kẻ gian), bắt buộc dùng **bố cục cắt ngang Trái – Phải (3/4 side view)**: Phe bảo vệ đứng bên trái quay mặt/ánh mắt nhìn thẳng sang bên phải về phía kẻ gian, tay mở rộng đón nạn nhân chạy từ phải sang trái.
 >      - Bối cảnh phải có chiều sâu xã hội thực tế (cổng trường giờ tan tầm đông phụ huynh, học sinh, cây phượng, xe cộ xa xa).
->      - Kẻ lừa đảo nhóm "ngọt ngào" (`ke_ngot_ngao_nu`/`nam`) phải có **ngoại hình lịch sự, hiền lành, cười thân thiện** (không vẽ mặt dữ tợn hay bịt khẩu trang/nón đen lộ liễu), chỉ để đồng bọn rình ở góc khuất phía sau.
+>      - Kẻ lừa đảo nhóm "ngọt ngào" (`ke_ngot_ngao_nu`/`nam`) phải có **ngoại hình lịch sự, đời thật và cuốn hút để hạ phòng vệ** — riêng nữ phản diện tuân theo **Hệ B (váy đầm hiện đại gọn gàng ngang/trên gối, duyên ngầm sắc lạnh, không lòe loẹt kiểu phim drama và không gợi dục)** trong [CAST_AND_VISUAL_STYLE.md](CAST_AND_VISUAL_STYLE.md) (không vẽ mặt dữ tợn hay bịt khẩu trang/nón đen lộ liễu), chỉ để đồng bọn rình ở góc khuất phía sau.
 >
 > 6. **Kiểm tra OCR chữ rác / biển số xe ở mép ảnh trước khi chạy Gate 4:**
 >    - Luôn kiểm tra mép ảnh (đặc biệt đuôi xe máy ở rìa khung hình) để xóa/làm mờ mọi ký tự số ngẫu nhiên tránh bị trình quét OCR ở Gate 5 bắt nhầm.
@@ -82,7 +82,7 @@ factory/production/<EP>/         ── Gate 6 (đóng gói phát hành) → b�
 Tự kiểm khóa cứng: **CHECK 1** (thời lượng, cảnh phủ kín & đủ ảnh/layer, speaker/từ thoại, `red_flags`, `hook`, kịch bản, `CLEARANCE.md` `ĐẠT`, cảnh báo lệch `source/build_draft.py`) → **CHECK 2** (`beat_type` + `motion_level`, đủ tối thiểu cứng `2.5D Parallax`, `breathing`, `eye_blink`, `mouth_sync` khớp `.wav` thật, cảnh báo lặp zoom-in/shake) → **CHECK 3** (đủ hiệu ứng Level 3, an toàn phần cứng `dual16gb_cpu_l480`). **Chưa qua đủ CHECK 1 → 2 → 3 thì Gate 0 & Gate 4 đều TỪ CHỐI CHẠY.**
 
 ### GATE 1 – DUYỆT ẢNH, LỚP 2.5D & LIVING-CHARACTER 2.5 (thủ công + preview)
-1. Kiểm 5 tiêu chí trên từng ảnh: **đồng nhất nhân vật & đạo cụ** · **không chữ/logo/giao diện app/sắc phục thật** · **bối cảnh Việt Nam đương đại** · **không máu me, khỏa thân** · **kẻ lừa không lộ mặt rõ**.
+1. Kiểm 5 tiêu chí trên từng ảnh: **đồng nhất nhân vật & đạo cụ** · **không chữ/logo/giao diện app/sắc phục thật** · **bối cảnh Việt Nam đương đại** · **không máu me, khỏa thân, gợi dục/hở hang (nhân vật nữ tôn đường nét thanh lịch theo 2 hệ váy đầm trong `CAST_AND_VISUAL_STYLE.md`)** · **kẻ gọi lừa không lộ mặt rõ**.
 2. Chuẩn bị đầy đủ tài nguyên theo phân cấp **CHECK 2 + CHECK 3** đã lập ở `IMAGE_PROMPTS.md`:
    - **Level B (2.5D + Breathing + Rack Focus + Head Micro-Tilt):** tách sẵn 2–4 lớp sạch (`bg`, `mid`/`subject`, `fg` RGBA) cho 2–4 cảnh (16:9) / 1–2 cảnh (9:16), gắn `breathe_y`/`breathe_scale`, tùy chọn `blur_from/blur_to <= 8.0px` và `head_tilt_deg <= 2.2°`.
    - **Level C (Living-Character 2.5 + Detail + Level 3 FX):** với ít nhất `3–6` cảnh cận thoại (16:9) / `2–4` cảnh cận (9:16), tạo ảnh biến thể mắt nhắm (`*_blink.jpg`), miệng 3–4 trạng thái (`*_mouth_closed.jpg`, `*_mouth_open.jpg`, tùy chọn `*_mouth_round.jpg`) và tùy chọn `eye_gaze`/`expr_swap` → chạy `03_ENGINE/face_roi_prep.py` căn pixel + cân màu da + **duyệt bảng Face QC cận mặt trước khi render**. Nếu dùng `split_screen` có `crop_x`/`crop_y`, gắn thêm `eye_blink`/`mouth_sync` trực tiếp trên panel (`region_space: "source"` nếu dùng tọa độ ảnh gốc).

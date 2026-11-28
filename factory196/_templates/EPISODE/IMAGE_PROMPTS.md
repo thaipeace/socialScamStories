@@ -3,11 +3,16 @@
 Quy chuẩn chung cho **nhà máy 196 (khung ngang 16:9 – 1920x1080)**, xem [CAST_AND_VISUAL_STYLE.md](../../../00_HARNESS_GUIDELINES/CAST_AND_VISUAL_STYLE.md):
 
 ```text
-Horizontal 16:9 widescreen (1920x1080), semi-realistic cinematic 2D anime illustration, contemporary Vietnam setting,
-widescreen cinematic composition with clear left-right spatial depth, moody cinematic lighting,
-keep bottom 15% relatively clean for subtitles, no text, no letters, no numbers, no license plates,
-no logos, no brand names, no real app interface, no real police/bank uniforms or insignia, no blood, no gore.
+Horizontal 16:9 widescreen (1920x1080), clean-line semi-realistic cinematic 2D anime illustration, crisp dark ink outlines,
+natural soft cel-shading, authentic everyday contemporary Vietnam setting, widescreen cinematic composition with clear left-right spatial depth,
+grounded cinematic lighting, keep bottom 15% relatively clean for subtitles, no text, no letters, no numbers, no license plates,
+no logos, no brand names, no real app interface, no real police/bank uniforms or insignia, no blood, no gore,
+no deep cleavage, no revealing outfit, no suggestive pose, no overly glossy K-drama glamour, no ballgown, no luxury evening gown.
 ```
+
+> **Quy tắc tạo hình nữ (giữ nguyên nét vẽ đời thực của kênh — bỏ đồ kín cổ cứng nhắc, tôn đường nét đẹp tự nhiên, không gợi dục):**
+> - **Nữ nạn nhân (Hệ A):** Đan xen **váy ngắn ngang/trên đầu gối một chút** (tiểu thư đơn giản đời thường, lộ chân thon, eo gọn) và **áo thun thể thao/áo thun ôm + quần short gọn** khỏe khoắn quyến rũ đời thật.
+> - **Nữ phản diện (Hệ B):** **Váy đầm ôm vừa ngang/trên gối** màu trầm đơn giản (đen lì, đỏ đô trầm, xanh rêu đậm — không lòe loẹt kiểu phim drama), nét đẹp duyên ngầm tự nhiên nhưng ánh mắt sắc lạnh đáng sợ.
 
 | Scene | Hồi / Nhịp | Thời lượng gợi ý | Motion Level & Chuẩn bị lớp/chi tiết (A/B/C/D) | Prompt riêng (16:9 Widescreen) | Ghi chú nhân vật / bố cục Trái–Phải | Duyệt |
 | :-: | :--- | :---: | :--- | :--- | :--- | :-: |
