@@ -1,0 +1,1657 @@
+{
+  "episode_id": "EP17",
+  "factory": "factory619",
+  "gate": "GATE_4_TIMELINE_SAFE_ZONE",
+  "preview_only": false,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "total_frames": 2157,
+    "total_duration_sec": 71.9
+  },
+  "render_stats": {
+    "hardware_profile": "dual16gb_cpu_l480",
+    "encoder": "libx264",
+    "workers": 4,
+    "has_cv2": true,
+    "elapsed_sec": 64.06,
+    "effective_fps": 33.7
+  },
+  "safe_zone_rules": {
+    "left_x": 80,
+    "right_x": 920,
+    "max_y": 1420,
+    "top_hook_y": 170,
+    "platform_ui_bottom_y": 1440,
+    "all_overlays_compliant": true
+  },
+  "motion_summary": {
+    "hardware_profile": "dual16gb_cpu_l480",
+    "motion_version": "level3",
+    "safe_motion_mode": false,
+    "is_level2": true,
+    "is_level3": true,
+    "declared_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 6,
+      "D": 0
+    },
+    "effective_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 6,
+      "D": 0
+    },
+    "fallbacks": [],
+    "detail_warnings": [],
+    "zoom_streaks": [],
+    "shake_scenes": 0,
+    "sfx_sync": {
+      "synced": [
+        "s2_nam1_van_phong_minh_bach:detail_reveal@11.42s",
+        "s2_nam1_van_phong_minh_bach:highlighter_sweep@12.47s",
+        "s2_nam1_van_phong_minh_bach:red_circle_draw@13.83s",
+        "s4_nam7_vay_nguoi_nha_ky_vong:detail_reveal@29.37s",
+        "s4_nam7_vay_nguoi_nha_ky_vong:red_circle_draw@29.72s",
+        "s8_do_hoa_biet_dung_dung_luc:detail_reveal@62.41s",
+        "s8_do_hoa_biet_dung_dung_luc:red_circle_draw@60.35s",
+        "s8_do_hoa_biet_dung_dung_luc:highlighter_sweep@62.61s"
+      ],
+      "unsynced": []
+    },
+    "warnings": []
+  },
+  "scenes": [
+    {
+      "id": "s1_hook_nam1_mon_hang_vai_tram_ngan",
+      "image": "assets/s1.jpg",
+      "start": 0.0,
+      "end": 8.86,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Hook Năm 1 (~32t): Anh Hai soi kỹ món hàng vài trăm ngàn & Chị Hai (Style A2 áo thun + quần short) đứng cạnh trêu + Living-Char cả 2 nhân vật",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.49,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_chihai_blink.jpg",
+          "region": [
+            0.22,
+            0.43,
+            0.389,
+            0.483
+          ],
+          "feather": 0.008,
+          "times": [
+            1.2,
+            4.2,
+            7.2
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l1"
+          ],
+          "region": [
+            0.266,
+            0.481,
+            0.368,
+            0.525
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_anhhai_blink.jpg",
+          "region": [
+            0.57,
+            0.393,
+            0.755,
+            0.443
+          ],
+          "feather": 0.008,
+          "times": [
+            2.0,
+            5.1,
+            8.2
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l2"
+          ],
+          "region": [
+            0.616,
+            0.444,
+            0.724,
+            0.489
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.18,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ]
+    },
+    {
+      "id": "s2_nam1_van_phong_minh_bach",
+      "image": "assets/s2.jpg",
+      "start": 8.86,
+      "end": 20.12,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #1 văn phòng ban ngày minh bạch: Chuyên viên tư vấn (Style B đầm đỏ đô trầm lịch sự) nói thẳng mọi rủi ro & Anh Hai (~32t) yên tâm chốt + Rack Focus + Breathing + highlighter_sweep + red_circle_draw + Living-Char cả 2",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.05,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.04,
+          1.06
+        ],
+        "shift_x": [
+          -11.0,
+          11.0
+        ],
+        "shift_y": [
+          0.0,
+          -1.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.85,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s2_bg.jpg",
+            "depth": 0.4,
+            "blur_from": 0.5,
+            "blur_to": 3.6,
+            "blur_at": 9.76,
+            "blur_dur": 2.6
+          },
+          {
+            "role": "fg",
+            "image": "assets/s2_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.8,
+            "breathe_period": 3.6
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s2_reveal.jpg",
+          "region": [
+            0.28,
+            0.76,
+            0.94,
+            0.99
+          ],
+          "feather": 0.025,
+          "at": 11.42,
+          "dur": 0.5,
+          "layer": "fg"
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.43,
+            0.805,
+            0.835,
+            0.925
+          ],
+          "at": 12.47,
+          "dur": 0.52,
+          "end": 19.97,
+          "color": [
+            255,
+            224,
+            70
+          ],
+          "opacity": 0.36
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.405,
+            0.885,
+            0.515,
+            0.955
+          ],
+          "at": 13.83,
+          "dur": 0.52,
+          "end": 19.97,
+          "style": "circle"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_tuvan_blink.jpg",
+          "region": [
+            0.236,
+            0.247,
+            0.427,
+            0.303
+          ],
+          "feather": 0.008,
+          "times": [
+            10.16,
+            13.36,
+            16.56
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "ke_ngot_ngao_nu",
+          "line_ids": [
+            "l3"
+          ],
+          "region": [
+            0.286,
+            0.307,
+            0.397,
+            0.355
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_tuvan_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_tuvan_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_anhhai_blink.jpg",
+          "region": [
+            0.679,
+            0.397,
+            0.849,
+            0.45
+          ],
+          "feather": 0.008,
+          "times": [
+            11.06,
+            14.36,
+            17.66
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l4"
+          ],
+          "region": [
+            0.696,
+            0.459,
+            0.807,
+            0.507
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.16,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "s3_nam5_quan_caphe_dam_dong",
+      "image": "assets/s3.jpg",
+      "start": 20.12,
+      "end": 26.64,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Bước nhảy thời gian #1 (film_burn · ~5 năm sau): Bé Na (Style A1 váy ngắn pastel) đại diện hiệu ứng đám đông & chi phí chìm; Anh Hai (~37t) bắt đầu dạn dày bên xấp biên nhận dày dần + animated_counter NĂM 1→5 + Living-Char",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.07
+        ],
+        "focus": [
+          [
+            0.49,
+            0.5
+          ],
+          [
+            0.51,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "animated_counter",
+          "start": 20.37,
+          "end": 26.49,
+          "count_dur": 1.8,
+          "from_val": 1,
+          "to_val": 5,
+          "fmt": "int",
+          "prefix": "NĂM THỨ ",
+          "label": "THỜI GIAN CHỜ HỒ SƠ",
+          "pos": [
+            0.68,
+            0.16
+          ],
+          "style": "warn",
+          "easing": "ease_out"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s3_bena_blink.jpg",
+          "region": [
+            0.226,
+            0.427,
+            0.411,
+            0.479
+          ],
+          "feather": 0.008,
+          "times": [
+            21.32,
+            24.32
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_na",
+          "line_ids": [
+            "l5"
+          ],
+          "region": [
+            0.276,
+            0.48,
+            0.381,
+            0.523
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s3_bena_mouth_closed.jpg",
+          "mid_image": "assets/s3.jpg",
+          "open_image": "assets/s3_bena_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s3_anhhai_blink.jpg",
+          "region": [
+            0.669,
+            0.407,
+            0.864,
+            0.461
+          ],
+          "feather": 0.008,
+          "times": [
+            22.12,
+            25.32
+          ],
+          "close_dur": 0.06,
+          "hold_dur": 0.05,
+          "open_dur": 0.09
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.14,
+          "vignette": 0.12,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.42
+      }
+    },
+    {
+      "id": "s4_nam7_vay_nguoi_nha_ky_vong",
+      "image": "assets/s4.jpg",
+      "start": 26.64,
+      "end": 33.62,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Bước nhảy thời gian #2 (film_burn · ~7 năm sau): Cô Tư rạng rỡ đưa tiền mượn & gửi trọn kỳ vọng gia đình; Anh Hai (~40t) gượng cười trĩu áp lực + animated_counter NĂM 5→7 + detail_reveal + red_circle_draw + Living-Char",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.06,
+          1.06
+        ],
+        "focus": [
+          [
+            0.53,
+            0.49
+          ],
+          [
+            0.47,
+            0.49
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "animated_counter",
+          "start": 26.89,
+          "end": 33.47,
+          "count_dur": 1.6,
+          "from_val": 5,
+          "to_val": 7,
+          "fmt": "int",
+          "prefix": "NĂM THỨ ",
+          "label": "TIẾP TỤC CHỜ ĐỢI",
+          "pos": [
+            0.68,
+            0.16
+          ],
+          "style": "warn",
+          "easing": "ease_out"
+        },
+        {
+          "type": "detail_reveal",
+          "image": "assets/s4_reveal.jpg",
+          "at": 29.37,
+          "dur": 0.5
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.12,
+            0.74,
+            0.84,
+            0.93
+          ],
+          "at": 29.72,
+          "dur": 0.5,
+          "end": 33.47,
+          "style": "box",
+          "color": [
+            242,
+            178,
+            56
+          ]
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s4_cotu_blink.jpg",
+          "region": [
+            0.229,
+            0.347,
+            0.405,
+            0.4
+          ],
+          "feather": 0.008,
+          "times": [
+            27.94,
+            31.04
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l6"
+          ],
+          "region": [
+            0.258,
+            0.41,
+            0.377,
+            0.457
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s4_cotu_mouth_closed.jpg",
+          "mid_image": "assets/s4.jpg",
+          "open_image": "assets/s4_cotu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s4_anhhai_blink.jpg",
+          "region": [
+            0.689,
+            0.34,
+            0.884,
+            0.395
+          ],
+          "feather": 0.008,
+          "times": [
+            28.84,
+            32.04
+          ],
+          "close_dur": 0.06,
+          "hold_dur": 0.055,
+          "open_dur": 0.09
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.2,
+          "vignette": 0.14,
+          "grain": 0.006
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.42
+      }
+    },
+    {
+      "id": "s5_nam9_dinh_cao_doi_thoai",
+      "image": "assets/s5.jpg",
+      "start": 33.62,
+      "end": 47.92,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Bước nhảy thời gian #3 (film_burn · ~8–10 năm · ~41t): Đỉnh cao đối thoại không phản diện giữa Anh Hai (4-state mouth_sync, dạn dày có vài sợi mai bạc nhẹ) & Chị Hai (4-state mouth_sync) bên chồng biên nhận cũ mới + sổ vay",
+      "motion": {
+        "preset": "tense_push",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.5,
+            0.49
+          ],
+          [
+            0.49,
+            0.47
+          ]
+        ],
+        "wobble": "breathe",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "animated_counter",
+          "start": 33.87,
+          "end": 43.17,
+          "count_dur": 1.6,
+          "from_val": 7,
+          "to_val": 9,
+          "fmt": "int",
+          "prefix": "NĂM THỨ ",
+          "label": "CHƯA RÕ NGÀY ĐÍCH",
+          "pos": [
+            0.68,
+            0.16
+          ],
+          "style": "danger",
+          "easing": "ease_out"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s5_anhhai_blink.jpg",
+          "region": [
+            0.311,
+            0.35,
+            0.469,
+            0.403
+          ],
+          "feather": 0.008,
+          "times": [
+            35.02,
+            38.22,
+            41.42,
+            44.62
+          ],
+          "close_dur": 0.06,
+          "hold_dur": 0.05,
+          "open_dur": 0.09
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l7"
+          ],
+          "region": [
+            0.336,
+            0.411,
+            0.442,
+            0.457
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s5_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s5.jpg",
+          "open_image": "assets/s5_anhhai_mouth_open.jpg",
+          "round_image": "assets/s5_anhhai_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s5_chihai_blink.jpg",
+          "region": [
+            0.632,
+            0.363,
+            0.787,
+            0.417
+          ],
+          "feather": 0.008,
+          "times": [
+            35.92,
+            39.22,
+            42.52,
+            45.82
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l8"
+          ],
+          "region": [
+            0.645,
+            0.42,
+            0.742,
+            0.467
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s5_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s5.jpg",
+          "open_image": "assets/s5_chihai_mouth_open.jpg",
+          "round_image": "assets/s5_chihai_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.2,
+          "vignette": 0.18,
+          "grain": 0.007
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.42
+      }
+    },
+    {
+      "id": "s6_khoang_lang_gia_dinh",
+      "image": "assets/s6.jpg",
+      "start": 47.92,
+      "end": 50.62,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #2 Khoảng lặng 2.7s KHÔNG THOẠI: tiền cảnh Anh Hai (~41t) im lặng sững người tay cầm phiếu đóng đợt mới (breathing + head_micro_tilt + eye_blink + eye_gaze liếc về gia đình), hậu cảnh Rack Focus mở nét rõ Chị Hai cùng cậu con trai giờ đã thành thiếu niên cấp 2",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.02
+        ],
+        "focus": [
+          [
+            0.52,
+            0.48
+          ],
+          [
+            0.49,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.02
+        ],
+        "shift_x": [
+          4.0,
+          -4.0
+        ],
+        "shift_y": [
+          -2.0,
+          1.0
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.9,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s6_bg.jpg",
+            "depth": 0.38,
+            "blur_from": 5.4,
+            "blur_to": 0.6,
+            "blur_at": 48.27,
+            "blur_dur": 1.65
+          },
+          {
+            "role": "fg",
+            "image": "assets/s6_fg.png",
+            "depth": 1.26,
+            "breathe_y": 2.2,
+            "breathe_period": 3.8,
+            "head_tilt_deg": 0.85,
+            "head_pivot": [
+              0.68,
+              0.62
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_anhhai_blink.jpg",
+          "region": [
+            0.616,
+            0.35,
+            0.934,
+            0.425
+          ],
+          "feather": 0.008,
+          "times": [
+            48.42
+          ],
+          "close_dur": 0.065,
+          "hold_dur": 0.055,
+          "open_dur": 0.095,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_gaze",
+          "image": "assets/s6_anhhai_gaze.jpg",
+          "region": [
+            0.616,
+            0.35,
+            0.934,
+            0.425
+          ],
+          "feather": 0.008,
+          "at": 48.67,
+          "dur": 0.22,
+          "hold_dur": 1.7,
+          "layer": "fg"
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.28,
+          "color": [
+            255,
+            232,
+            195
+          ],
+          "drift_dir": "float"
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.22,
+          "vignette": 0.18,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "s7_dem_mua_ngoi_lang_bien_nhan",
+      "image": "assets/s7.jpg",
+      "start": 50.62,
+      "end": 59.65,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "Đêm mưa tĩnh lặng: Anh Hai (~41t) ngồi lặng trước chồng biên nhận dày & sổ vay người nhà + slow_pull_out + rain_layer + light_sweep + eye_blink chậm + noir_evidence",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.08,
+          1.02
+        ],
+        "focus": [
+          [
+            0.5,
+            0.46
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "rain_layer",
+          "opacity": 0.26,
+          "density": 0.85,
+          "speed": 980.0,
+          "angle_deg": -10.0
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.16,
+          "repeat": 2
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s7_anhhai_blink.jpg",
+          "region": [
+            0.479,
+            0.3,
+            0.681,
+            0.355
+          ],
+          "feather": 0.008,
+          "times": [
+            52.22,
+            55.82
+          ],
+          "close_dur": 0.075,
+          "hold_dur": 0.07,
+          "open_dur": 0.11
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.26,
+          "vignette": 0.22,
+          "grain": 0.009
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.38
+      }
+    },
+    {
+      "id": "s8_do_hoa_biet_dung_dung_luc",
+      "image": "assets/s8.jpg",
+      "start": 59.65,
+      "end": 65.9,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Đồ họa chốt thông điệp: gói hàng nhỏ dưới kính lúp đỏ vs. đồng hồ cát mờ sương & vạch dừng xanh ngọc + slow_push_in + detail_reveal + red_circle_draw + highlighter_sweep",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.07
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.52
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s8_reveal.jpg",
+          "at": 62.41,
+          "dur": 0.55
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.15,
+            0.52,
+            0.53,
+            0.88
+          ],
+          "at": 60.35,
+          "dur": 0.55,
+          "end": 65.75,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.04,
+            0.84,
+            0.96,
+            0.91
+          ],
+          "at": 62.61,
+          "dur": 0.55,
+          "end": 65.75,
+          "color": [
+            55,
+            225,
+            145
+          ],
+          "opacity": 0.42
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.28,
+          "color": [
+            180,
+            235,
+            220
+          ],
+          "drift_dir": "up"
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.22,
+          "vignette": 0.16,
+          "grain": 0.006
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.34
+      }
+    },
+    {
+      "id": "s9_the_nho_ky",
+      "image": "assets/s9.jpg",
+      "start": 65.9,
+      "end": 69.1,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cảnh kết tĩnh dịu mắt cho thẻ NHỚ KỸ",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s10_luu_y_cat_den",
+      "image": "assets/s10_black.jpg",
+      "start": 69.1,
+      "end": 71.9,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cắt đen sâu hiển thị bảng LƯU Ý hư cấu hóa",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "cut",
+        "dur": 0.0
+      }
+    }
+  ],
+  "subtitle_srt": "factory619/staging/EP17/subtitles/EP17.srt",
+  "video_track_noaudio": "factory619/staging/EP17/timeline_video_gate4.mp4",
+  "channel_branding": {
+    "type": "channel_branding",
+    "logo_text": "VCH",
+    "watermark_text": "VẠN CHUYỆN",
+    "safe_zone_compliant": true
+  },
+  "overlays": [
+    {
+      "id": "000_hook",
+      "start_sec": 0.25,
+      "end_sec": 4.65,
+      "fade_sec": 0.3,
+      "png_path": "factory619/staging/EP17/overlays/000_hook.png",
+      "type": "text_hook",
+      "text": "LAO ĐỘNG ĐỊNH CƯ NƯỚC NGOÀI — Một giấc mơ đắt giá: biết dừng lúc nào?",
+      "bbox_px": [
+        88,
+        170,
+        912,
+        360
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "001_sub_l1",
+      "start_sec": 0.4,
+      "end_sec": 4.28,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/001_sub_l1.png",
+      "type": "subtitle",
+      "lines": [
+        "Món hàng có mấy trăm ngàn mà anh",
+        "soi kỹ dữ vậy?"
+      ],
+      "bbox_px": [
+        104,
+        1268,
+        897,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "002_sub_l2",
+      "start_sec": 4.53,
+      "end_sec": 8.41,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/002_sub_l2.png",
+      "type": "subtitle",
+      "lines": [
+        "Mấy trăm ngàn cũng là tiền, phải kiểm",
+        "tra kỹ kẻo bị lừa!"
+      ],
+      "bbox_px": [
+        89,
+        1268,
+        912,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "003_sub_l3",
+      "start_sec": 9.26,
+      "end_sec": 15.43,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/003_sub_l3.png",
+      "type": "subtitle",
+      "lines": [
+        "Bên em nói trước: diện lao động định",
+        "cư chờ thứ tự nhiều năm, đóng từng",
+        "chặng, nhiều khoản không hoàn."
+      ],
+      "bbox_px": [
+        91,
+        1212,
+        909,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "004_sub_l4",
+      "start_sec": 15.73,
+      "end_sec": 17.675,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/004_sub_l4.png",
+      "type": "subtitle",
+      "lines": [
+        "Rõ ràng vậy anh yên tâm."
+      ],
+      "bbox_px": [
+        219,
+        1324,
+        782,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "005_sub_l4",
+      "start_sec": 17.675,
+      "end_sec": 19.62,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/005_sub_l4.png",
+      "type": "subtitle",
+      "lines": [
+        "Cơ hội đổi đời, anh làm!"
+      ],
+      "bbox_px": [
+        231,
+        1324,
+        770,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "006_sub_l5",
+      "start_sec": 20.62,
+      "end_sec": 21.988,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/006_sub_l5.png",
+      "type": "subtitle",
+      "lines": [
+        "Em mới đóng đợt nữa."
+      ],
+      "bbox_px": [
+        246,
+        1324,
+        754,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "007_sub_l5",
+      "start_sec": 21.988,
+      "end_sec": 26.09,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/007_sub_l5.png",
+      "type": "subtitle",
+      "lines": [
+        "Nhóm mình nhiều người vẫn chờ tới",
+        "lượt, bỏ giờ uổng lắm anh!"
+      ],
+      "bbox_px": [
+        102,
+        1268,
+        899,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "008_sub_l6",
+      "start_sec": 27.14,
+      "end_sec": 33.02,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/008_sub_l6.png",
+      "type": "subtitle",
+      "lines": [
+        "Tiền mẹ với cô chú cho mượn cứ để",
+        "đó, cả nhà đều mong ngày con đi đổi",
+        "đời!"
+      ],
+      "bbox_px": [
+        98,
+        1212,
+        903,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "009_sub_l7",
+      "start_sec": 34.12,
+      "end_sec": 37.105,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/009_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "Anh biết có thể mất, chờ lâu."
+      ],
+      "bbox_px": [
+        183,
+        1324,
+        817,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "010_sub_l7",
+      "start_sec": 37.105,
+      "end_sec": 41.12,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/010_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "Nhưng đã đi tới đây, nợ cả nhà kỳ",
+        "vọng…"
+      ],
+      "bbox_px": [
+        129,
+        1268,
+        871,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "011_sub_l7",
+      "start_sec": 41.12,
+      "end_sec": 42.87,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/011_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "dừng sao đành em?"
+      ],
+      "bbox_px": [
+        274,
+        1324,
+        727,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "012_sub_l8",
+      "start_sec": 43.32,
+      "end_sec": 47.37,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/012_sub_l8.png",
+      "type": "subtitle",
+      "lines": [
+        "Vậy anh đã biết mình sẽ mất gì nếu",
+        "thất bại chưa?"
+      ],
+      "bbox_px": [
+        119,
+        1268,
+        882,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "013_sub_l9",
+      "start_sec": 51.07,
+      "end_sec": 53.471,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/013_sub_l9.png",
+      "type": "subtitle",
+      "lines": [
+        "Vài trăm nghìn thì sợ bị lừa."
+      ],
+      "bbox_px": [
+        193,
+        1324,
+        808,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "014_sub_l9",
+      "start_sec": 53.471,
+      "end_sec": 59.1,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/014_sub_l9.png",
+      "type": "subtitle",
+      "lines": [
+        "Nhưng cả gia tài lại dám giao cho",
+        "giấc mơ mình không kiểm soát được."
+      ],
+      "bbox_px": [
+        93,
+        1268,
+        908,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "015_sub_l10",
+      "start_sec": 60.0,
+      "end_sec": 62.791,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/015_sub_l10.png",
+      "type": "subtitle",
+      "lines": [
+        "Cảnh giác không chỉ là tránh bị lừa."
+      ],
+      "bbox_px": [
+        113,
+        1324,
+        888,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "016_sub_l10",
+      "start_sec": 62.791,
+      "end_sec": 65.35,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP17/overlays/016_sub_l10.png",
+      "type": "subtitle",
+      "lines": [
+        "Mà còn là biết dừng lại đúng lúc."
+      ],
+      "bbox_px": [
+        143,
+        1324,
+        858,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "017_redflags_0",
+      "start_sec": 65.9,
+      "end_sec": 66.12,
+      "fade_sec": 0.25,
+      "png_path": "factory619/staging/EP17/overlays/017_redflags_0.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Biết có rủi ro chưa phải là hiểu hết hậu quả tài chính và gia đình nếu thất bại",
+        "Luôn hỏi tài liệu độc lập xác nhận tiến độ và khoản đóng tiếp dùng vào việc gì",
+        "Đừng để tiền đã đóng, khoản vay người nhà hay áp lực kỳ vọng kéo mình đi tiếp",
+        "Trước khi bước vào hành trình dài hạn: hỏi rõ mình chịu mất tới đâu, không vay quá sức và thống nhất điểm dừng với gia đình!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1056
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "018_redflags_1",
+      "start_sec": 66.12,
+      "end_sec": 66.34,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP17/overlays/018_redflags_1.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Biết có rủi ro chưa phải là hiểu hết hậu quả tài chính và gia đình nếu thất bại",
+        "Luôn hỏi tài liệu độc lập xác nhận tiến độ và khoản đóng tiếp dùng vào việc gì",
+        "Đừng để tiền đã đóng, khoản vay người nhà hay áp lực kỳ vọng kéo mình đi tiếp",
+        "Trước khi bước vào hành trình dài hạn: hỏi rõ mình chịu mất tới đâu, không vay quá sức và thống nhất điểm dừng với gia đình!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1056
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "019_redflags_2",
+      "start_sec": 66.34,
+      "end_sec": 66.56,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP17/overlays/019_redflags_2.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Biết có rủi ro chưa phải là hiểu hết hậu quả tài chính và gia đình nếu thất bại",
+        "Luôn hỏi tài liệu độc lập xác nhận tiến độ và khoản đóng tiếp dùng vào việc gì",
+        "Đừng để tiền đã đóng, khoản vay người nhà hay áp lực kỳ vọng kéo mình đi tiếp",
+        "Trước khi bước vào hành trình dài hạn: hỏi rõ mình chịu mất tới đâu, không vay quá sức và thống nhất điểm dừng với gia đình!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1056
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "020_redflags_3",
+      "start_sec": 66.56,
+      "end_sec": 69.1,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP17/overlays/020_redflags_3.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Biết có rủi ro chưa phải là hiểu hết hậu quả tài chính và gia đình nếu thất bại",
+        "Luôn hỏi tài liệu độc lập xác nhận tiến độ và khoản đóng tiếp dùng vào việc gì",
+        "Đừng để tiền đã đóng, khoản vay người nhà hay áp lực kỳ vọng kéo mình đi tiếp",
+        "Trước khi bước vào hành trình dài hạn: hỏi rõ mình chịu mất tới đâu, không vay quá sức và thống nhất điểm dừng với gia đình!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1056
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "021_disclaimer",
+      "start_sec": 69.1,
+      "end_sec": 71.9,
+      "fade_sec": 0.25,
+      "png_path": "factory619/staging/EP17/overlays/021_disclaimer.png",
+      "type": "disclaimer",
+      "text": "Câu chuyện hư cấu từ các tình huống tìm việc ở nước ngoài. Nhân vật, tổ chức và tình tiết đã được thay đổi. Nhằm nâng cao nhận thức, không cáo buộc cá nhân hay tổ chức cụ thể.",
+      "bbox_px": [
+        80,
+        210,
+        920,
+        416
+      ],
+      "safe_zone_compliant": true
+    }
+  ],
+  "qa_preview_frames": [
+    {
+      "timestamp_sec": 1.25,
+      "clean": "factory619/staging/EP17/preview_frames/qa_01_25s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_01_25s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 4.43,
+      "clean": "factory619/staging/EP17/preview_frames/qa_04_43s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_04_43s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 12.07,
+      "clean": "factory619/staging/EP17/preview_frames/qa_12_07s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_12_07s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 13.14,
+      "clean": "factory619/staging/EP17/preview_frames/qa_13_14s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_13_14s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 14.5,
+      "clean": "factory619/staging/EP17/preview_frames/qa_14_50s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_14_50s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 20.97,
+      "clean": "factory619/staging/EP17/preview_frames/qa_20_97s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_20_97s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 23.38,
+      "clean": "factory619/staging/EP17/preview_frames/qa_23_38s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_23_38s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 27.49,
+      "clean": "factory619/staging/EP17/preview_frames/qa_27_49s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_27_49s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 30.02,
+      "clean": "factory619/staging/EP17/preview_frames/qa_30_02s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_30_02s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 30.13,
+      "clean": "factory619/staging/EP17/preview_frames/qa_30_13s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_30_13s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 30.37,
+      "clean": "factory619/staging/EP17/preview_frames/qa_30_37s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_30_37s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 34.47,
+      "clean": "factory619/staging/EP17/preview_frames/qa_34_47s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_34_47s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 40.77,
+      "clean": "factory619/staging/EP17/preview_frames/qa_40_77s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_40_77s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 48.92,
+      "clean": "factory619/staging/EP17/preview_frames/qa_48_92s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_48_92s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 49.27,
+      "clean": "factory619/staging/EP17/preview_frames/qa_49_27s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_49_27s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 55.13,
+      "clean": "factory619/staging/EP17/preview_frames/qa_55_13s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_55_13s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 61.05,
+      "clean": "factory619/staging/EP17/preview_frames/qa_61_05s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_61_05s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 62.78,
+      "clean": "factory619/staging/EP17/preview_frames/qa_62_78s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_62_78s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 63.11,
+      "clean": "factory619/staging/EP17/preview_frames/qa_63_11s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_63_11s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 63.31,
+      "clean": "factory619/staging/EP17/preview_frames/qa_63_31s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_63_31s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 67.5,
+      "clean": "factory619/staging/EP17/preview_frames/qa_67_50s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_67_50s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 68.6,
+      "clean": "factory619/staging/EP17/preview_frames/qa_68_60s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_68_60s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 70.5,
+      "clean": "factory619/staging/EP17/preview_frames/qa_70_50s_clean.jpg",
+      "safezone": "factory619/staging/EP17/preview_frames/qa_70_50s_safezone.jpg"
+    }
+  ]
+}

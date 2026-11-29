@@ -1,0 +1,52 @@
+# EP17 (V3 · Level 3) – Image Prompts (`MotGiacMoDatGia` · Một Giấc Mơ Đắt Giá · Style Mới A1/A2/B + Bước Nhảy Thời Gian)
+
+Tất cả ảnh dọc `9:16` (`1080×1920`), phong cách **`clean-line semi-realistic cinematic 2D anime illustration, crisp dark ink outlines, natural soft cel-shading, authentic everyday contemporary Vietnam setting, grounded natural lighting`**, đồng bộ tuyệt đối chất vẽ kênh `EP14`, `EP16` và 3 ảnh chuẩn mới trong `02_CAST/style_refs/` (`ref_A1_victim_short_dress.jpg`, `ref_A2_victim_sporty_shorts.jpg`, `ref_B_villain_chic_dress.jpg`).
+
+**Quy tắc bắt buộc (chèn vào mọi prompt):** `no text, no letters, no numbers, no logos, no brand names, no country flags, no real passports or government seals, no readable document writing, no real app interface, no real uniforms or insignia, no blood, no gore, no deep cleavage, no revealing outfit, no suggestive pose, no overly glossy K-drama glamour, no ballgown`.
+
+**Khóa đồng nhất nhân vật & tiến hóa thời gian tự nhiên (Zero Camera-Gaze — nhân vật KHÔNG nhìn thẳng ống kính):**
+- **Anh Hai (`anh_hai` — tiến hóa tinh tế qua 3 giai đoạn, KHÔNG phóng đại thành ông già):**
+  - **Giai đoạn 1 (`s1`, `s2` · Năm 1 · ~32 tuổi):** Nam Việt Nam ~32 tuổi (đồng bộ `EP14/s1.jpg` & `EP16/s2.jpg`), tóc đen ngắn chải gọn sang bên, **cạo râu nhẵn (`clean-shaven`)**, gương mặt tươi sáng, da khỏe không nếp nhăn, ánh mắt sáng đầy hy vọng, mặc áo thun cổ tròn màu xám trung tính (`medium grey crewneck t-shirt`).
+  - **Giai đoạn 2 (`s3` · ~5 năm sau · ~37 tuổi):** Cùng khuôn mặt và mái tóc, da hơi sạm nắng hơn một chút, khóe mắt hơi mệt và bắt đầu lộ nhẹ rãnh cười, mặc áo polo xám đậm hoặc áo thun xám trơn hơi bạc màu hơn.
+  - **Giai đoạn 3 (`s4`, `s5`, `s6`, `s7` · ~7–10 năm sau · ~40–41 tuổi):** Vẫn giữ dáng vóc trung niên khỏe khoắn (**TUYỆT ĐỐI KHÔNG thành ông lão 60t**), nhưng gương mặt **dạn dày, trầm lắng hơn rõ rệt**: vài nếp nhăn mảnh tự nhiên nơi đuôi mắt và giữa chân mày, quầng mắt nhẹ do suy nghĩ, **chỉ lấm tấm 2–3 sợi tóc mai bạc rất tinh tế** ở thái dương, mặc áo thun/polo xám đậm gọn gàng.
+- **Chị Hai (`chi_hai`, vợ Anh Hai — thử nghiệm Style Hệ A2 & chuyển sang đầm gọn chững chạc):**
+  - **Năm 1 (`s1` · Style Hệ A2 chuẩn `ref_A2_victim_sporty_shorts.jpg`):** Phụ nữ Việt Nam ~31 tuổi, tóc đen buộc đuôi ngựa năng động gọn gàng, mặc **áo thun ôm gọn màu xanh olive nhạt (`sleek fitted sage-olive casual t-shirt`) phối quần short vải xám đậm gọn gàng** đời thường ở nhà.
+  - **~8–10 năm sau (`s5`, `s6_bg`):** Cùng khuôn mặt nhưng nét đằm thắm chững chạc hơn (~40 tuổi), tóc đen ngang vai kẹp/buộc thấp gọn, mặc **đầm liền chữ A tay ngắn cổ vuông màu xanh navy trầm dịu (`simple contemporary knee-length muted navy A-line casual dress`)**.
+- **Chuyên viên tư vấn nữ (`s2` — thử nghiệm Style Hệ B chuẩn `ref_B_villain_chic_dress.jpg`, KHÔNG vẽ gian ác):**
+  - Phụ nữ thành thị Việt Nam ~30 tuổi, tóc đen dài uốn nhẹ thả tự nhiên, mặc **đầm liền ôm vừa tôn eo ngang gối màu đỏ đô trầm (`understated fitted knee-length matte burgundy dress`)**, phong thái lịch sự, tự tin, chuyên nghiệp và **hoàn toàn minh bạch đàng hoàng** (ánh mắt chân thành cởi mở, KHÔNG sắc lạnh gian tà).
+- **Bé Na (`s3` — thử nghiệm Style Hệ A1 chuẩn `ref_A1_victim_short_dress.jpg`):**
+  - Phụ nữ trẻ Việt Nam ~26–28 tuổi, tóc đen ngang vai tỉa layer nhẹ, mặc **đầm liền chữ A ngắn ngang/trên gối màu xanh pastel nhẹ (`simple contemporary slightly-above-knee light pastel-blue cotton A-line dress`)**, tay ngắn, cổ vuông thoáng đời thường.
+- **Cô Tư (`s4`, mẹ Anh Hai):**
+  - Phụ nữ miền Nam ngoài 60 tuổi, tóc muối tiêu búi gọn sau gáy, mặc áo bà ba/đồ bộ lụa màu nâu ấm/xanh ngọc trầm nhã nhặn, nét mặt hiền hậu rạng rỡ đầy tự hào khi động viên con.
+- **Con trai (mỏ neo thời gian cực mạnh):**
+  - **Năm 1 (`s1`):** Trong khung ảnh gia đình trên kệ — bé trai mẫu giáo ~3–4 tuổi tươi cười bên ba mẹ.
+  - **~8–10 năm sau (`s6_bg`):** Cậu thiếu niên cấp 2 ~12–13 tuổi cao lớn ngồi học/trò chuyện cạnh mẹ trên sofa phòng khách!
+
+---
+
+## Danh sách Asset (`assets/` — 10 cảnh + 3 Reveal + 2 bộ 2.5D Parallax + Living-Character Face ROI)
+
+1. **`assets/s1.jpg` (+ Living-Char: `s1_chihai_blink/m_closed/m_open`, `s1_anhhai_blink/m_closed/m_open`)** — **HOOK (`establishing`, Năm 1 ~32t · Style Hệ A2):**
+   - Phòng khách nhà phố Việt Nam ban ngày nắng sáng ấm; kệ gỗ hậu cảnh có **khung ảnh gia đình với bé trai nhỏ ~3–4 tuổi**. Trung cận 3/4: bên phải là **Anh Hai (~32t tươi trẻ, áo thun xám, cạo râu nhẵn)** nâng sát mắt soi kỹ từng đường may một đôi giày thể thao bình dân vừa lấy từ thùng carton trên bàn; bên trái là **Chị Hai (Style A2: áo thun ôm gọn xanh olive nhạt + quần short xám đậm, tóc buộc đuôi ngựa trẻ trung)** đứng khoanh tay nhìn trêu. Chừa thoáng trên `Y < 340` cho Hook banner.
+2. **`assets/s2.jpg` + `assets/s2_bg.jpg` + `assets/s2_fg.png` + `assets/s2_reveal.jpg` (+ Living-Char trên `fg`: `s2_tuvan_blink/m_closed/m_open`, `s2_anhhai_blink/m_closed/m_open`)** — **Minh bạch từ đầu (`information`, Năm 1 · Level B 2.5D #1 · Style Hệ B):**
+   - `s2_bg.jpg`: Hậu cảnh văn phòng tư vấn ban ngày **sáng sủa, hiện đại, minh bạch** — cửa kính rộng đầy nắng, chậu cây xanh nội thất, kệ gỗ sáng (không chữ/logo, không nhân vật).
+   - `s2.jpg` & `s2_fg.png` (RGBA tách nền sạch): Tiền cảnh trung cận 2 người bên bàn gỗ sáng: bên trái-giữa là **Chuyên viên tư vấn nữ (Style B: đầm ôm eo ngang gối đỏ đô trầm, tóc đen uốn nhẹ, gương mặt lịch sự chân thành)** tay chỉ rõ lên trang hợp đồng mở trong bìa xanh navy mới tinh (có 4 biểu tượng rủi ro rõ nét: đồng hồ cát, hàng xếp thứ tự, mũi tên đổi chiều, đồng xu gạch chéo đỏ — tuyệt đối không chữ/số/logo); bên phải là **Anh Hai (~32t tươi trẻ, áo thun xám)** lắng nghe đầy hào hứng yên tâm.
+   - `s2_reveal.jpg`: Đồng khung pixel 100%, làm nổi bật ánh sáng rõ lên trang hợp đồng chứa các biểu tượng rủi ro trên bàn.
+3. **`assets/s3.jpg` (+ Living-Char: `s3_bena_blink/m_closed/m_open`, `s3_anhhai_blink`)** — **Bước nhảy #1 (~5 năm sau · ~37t · Quán cà phê · Style Hệ A1):**
+   - Quán cà phê phố Việt Nam buổi chiều ánh sáng dịu (cửa kính nhìn ra hàng cây phố, bàn gỗ). Trung cận 3/4: bên trái-giữa là **Bé Na (Style A1: đầm chữ A ngắn trên gối xanh pastel cổ vuông thoáng, tóc đen ngang vai)** vừa lo vừa tự trấn an khi nhìn xấp biên nhận trên tay; bên phải là **Anh Hai (~37t, dạn dày hơn rõ rệt, da hơi sạm, khóe mắt thấm mệt)** ngồi trước **xấp biên nhận đã dày bằng cuốn sổ** cạnh bìa hồ sơ xanh navy hơi cũ. Chừa góc trên-phải thoáng cho bộ đếm mốc thời gian (`NĂM 1 → NĂM 5`).
+4. **`assets/s4.jpg` + `assets/s4_reveal.jpg` (+ Living-Char: `s4_cotu_blink/m_closed/m_open`, `s4_anhhai_blink`)** — **Bước nhảy #2 (~7 năm sau · ~40t · Nhà mẹ · Vay người nhà & Áp lực kỳ vọng):**
+   - Phòng khách nhà mẹ buổi trưa/chiều ấm áp, phía hậu cảnh xa thoáng bàn trà 2–3 người họ hàng đang mỉm cười chúc mừng. Trung cận 3/4: bên trái-giữa là **Cô Tư** (mẹ ~60t, tóc muối tiêu búi gọn, áo bà ba lụa màu nâu trầm ấm, ánh mắt rạng rỡ đầy tự hào và thương yêu) hai tay đặt xấp phong bì tiền mượn lên tay con; bên phải là **Anh Hai (~40t, dạn dày, vài nếp nhăn mảnh đuôi mắt)** mỉm cười gượng cứng lại nhưng ánh mắt thoáng trĩu nặng áp lực không dám nói ra.
+   - `s4_reveal.jpg`: Đồng khung pixel 100%, nhấn dịu ánh sáng vào xấp phong bì tiền mượn người nhà và bàn tay siết nhẹ của Anh Hai.
+5. **`assets/s5.jpg` (+ Living-Char 4-state: `s5_anhhai_blink/m_closed/m_open/m_round`, `s5_chihai_blink/m_closed/m_open/m_round`)** — **Bước nhảy #3 (~8–10 năm · ~41t · Đỉnh cao đối thoại không phản diện):**
+   - Phòng khách buổi tối ánh đèn bàn chụp vàng ấm tương phản rèm đêm xanh đậm. Trung cận rõ mặt 3/4 hai vợ chồng ngồi hai bên bàn gỗ: bên trái là **Anh Hai (~41t dạn dày, vài nếp nhăn mảnh nơi đuôi mắt & trán, lấm tấm 2–3 sợi tóc mai bạc tinh tế, áo thun xám đậm)** ánh mắt trầm nặng giằng xé; bên phải là **Chị Hai (~40t đằm thắm, đầm liền chữ A tay ngắn cổ vuông màu xanh navy trầm dịu, tóc buộc thấp gọn)** ánh mắt bình tĩnh, sâu thẳm, không trách móc nhìn chồng. Giữa bàn chất **chồng biên nhận dày cộm giấy cũ ngả vàng xen tờ mới** đặt cạnh **cuốn sổ ghi khoản mượn người nhà** (không chữ/số).
+6. **`assets/s6.jpg` + `assets/s6_bg.jpg` + `assets/s6_fg.png` (+ Living-Char trên `fg`: `s6_anhhai_blink`, `s6_anhhai_gaze`)** — **Khoảng lặng 2.7s & Gia đình (`climax`, Level B 2.5D #2 + Rack Focus + `eye_gaze`):**
+   - `s6_bg.jpg`: Hậu cảnh phòng khách buổi tối đèn vàng ấm áp — trên ghế sofa bên trái là **Chị Hai** (đầm xanh navy trầm) ngồi bình yên bên **cậu con trai giờ đã thành thiếu niên cấp 2 (~12–13 tuổi, mặc áo thun sáng đời thường, cao lớn rõ rệt)**; tường sau có khung ảnh gia đình ấm cúng (không có Anh Hai).
+   - `s6.jpg` & `s6_fg.png` (RGBA tách nền sạch): Tiền cảnh cận 3/4 bên phải khung hình là **Anh Hai (~41t dạn dày, vài sợi tóc mai bạc nhẹ, miệng khép im lặng sững người)** tay cầm tờ phiếu đóng tiền đợt mới; biến thể `s6_anhhai_gaze` đảo ánh mắt liếc ngang đầy trầm tư về phía vợ và con trai đã lớn ở hậu cảnh.
+7. **`assets/s7.jpg` (+ Living-Char: `s7_anhhai_blink`)** — **Đêm mưa ngồi lặng trước xấp biên nhận (`aftermath`, Level C `rain_layer` + `light_sweep`):**
+   - Đêm khuya mưa lất phất ngoài cửa sổ tối, chỉ còn chiếc đèn bàn vàng mờ chiếu sáng mặt bàn gỗ. **Anh Hai (~41t dạn dày)** ngồi lặng một mình, hai tay đan trầm mặc trước **chồng biên nhận cao dày cũ mới chồng chất**, bìa hồ sơ xanh navy sờn mép và cuốn sổ ghi khoản vay đặt ngay ngắn cạnh bên.
+8. **`assets/s8.jpg` + `assets/s8_reveal.jpg`** — **Đồ họa chốt thông điệp (`anomaly`, Level C `detail_reveal` + `red_circle_draw` + `highlighter_sweep`):**
+   - Đồ họa biểu tượng dọc `9:16` trên nền xanh đêm sâu `#0A1222` (cùng chất `EP16/s8.jpg`, tuyệt đối không chữ/số/logo): nửa trên là **gói hàng nhỏ bình dân** bị **chiếc kính lúp viền đỏ đặc trưng** soi sát từng chi tiết; nửa dưới là **chiếc đồng hồ cát thủy tinh khổng lồ mờ sương** bên chồng biên nhận cao vút hướng vào mây mù, phân tách bằng **đường vạch khiên xanh ngọc phát sáng (vạch dừng an toàn)**.
+   - `s8_reveal.jpg`: Đồng khung pixel 100%, bật sáng rực vạch dừng khiên xanh ngọc ở nửa dưới.
+9. **`assets/s9.jpg`** — **Nền Thẻ `NHỚ KỸ` (`ending`, Level A `static_hold`, `3.2s`):**
+   - Góc phòng khách ban ngày sáng dịu (vùng giữa sạch thoáng cho Thẻ `NHỚ KỸ`, đồng bộ `EP16/s9.jpg`): mặt bàn gỗ phía dưới đặt khung ảnh gia đình ấm áp, cuốn sổ tay đóng gọn và chiếc điện thoại hiện biểu tượng khiên xanh lá dịu (không chữ/logo).
+10. **`assets/s10_black.jpg`** — **Nền đen sâu `#080A0E` cho bảng `LƯU Ý` (`ending`, Level A `static_hold`, `2.8s`).**

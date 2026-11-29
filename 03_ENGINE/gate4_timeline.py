@@ -112,7 +112,7 @@ class Canvas:
         self.L, self.R, self.MAXY, self.TOPY = s["left_x"], s["right_x"], s["max_y"], s["top_hook_y"]
         self.UIBOT = s.get("platform_ui_bottom_y", self.MAXY)
         self.pal = ep.channel["palette"]
-        self.ch = ep.channel["channel"]
+        self.ch = {**ep.channel["channel"], **(ep.cfg.get("branding") or {})}
         self.fmt = ep.channel["format"]
 
     def blank(self) -> Image.Image:
