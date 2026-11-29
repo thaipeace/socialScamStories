@@ -3,7 +3,7 @@
   "factory": "factory196",
   "gate": "GATE_5_RENDER_AND_QA",
   "staging_mp4_path": "factory196/staging/EP27/EP27_SauKhoanNoCuoiCung_450s_staging.mp4",
-  "file_size_mb": 176.85,
+  "file_size_mb": 178.47,
   "stream_probe": {
     "programs": [],
     "stream_groups": [],
@@ -25,7 +25,7 @@
     ],
     "format": {
       "duration": "449.566667",
-      "size": "185443927"
+      "size": "187140255"
     }
   },
   "all_8_points_passed": true,
@@ -50,7 +50,7 @@
     },
     {
       "id": 4,
-      "name": "Hình ảnh an toàn: không máu me/khỏa thân, không logo – giao diện – sắc phục thật",
+      "name": "Hình ảnh & chuyển động an toàn: không logo/giao diện/sắc phục thật, không máu me, motion mượt đúng nhịp & giữ continuity (QC 11 điểm)",
       "status": "PASS",
       "evidence": "Người duyệt: Chủ kênh."
     },
@@ -64,7 +64,7 @@
       "id": 6,
       "name": "Âm thanh: thoại rõ, master đúng chuẩn, đã nghe duyệt",
       "status": "PASS",
-      "evidence": "Master peak -2.41 dBFS / 449.57s; thoại vừa cửa sổ: True; đã nghe duyệt: True"
+      "evidence": "Master peak -2.73 dBFS / 449.57s; thoại vừa cửa sổ: True; đã nghe duyệt: True"
     },
     {
       "id": 7,
@@ -78,5 +78,106 @@
       "status": "PASS",
       "evidence": "Hook bắt đầu 0.4s; thời lượng 449.57s (file 449.57s)"
     }
-  ]
+  ],
+  "motion_qc": {
+    "motion_version": "level3",
+    "hardware_profile": "dual16gb_cpu_l480",
+    "is_level2": true,
+    "is_level3": true,
+    "effective_level_counts": {
+      "A": 4,
+      "B": 4,
+      "C": 22,
+      "D": 0
+    },
+    "declared_level_counts": {
+      "A": 4,
+      "B": 4,
+      "C": 22,
+      "D": 0
+    },
+    "feature_counts": {
+      "parallax_scenes": 4,
+      "breathing_layers": 10,
+      "rack_focus_layers": 4,
+      "head_tilt_layers": 3,
+      "split_screen_scenes": 0,
+      "eye_blink": 35,
+      "mouth_sync": 26,
+      "mouth_sync_4state": 13,
+      "eye_gaze": 0,
+      "expr_swap": 0,
+      "l2_detail_fx": 10,
+      "l3_fx": 53,
+      "l3_transitions": 7
+    },
+    "min_requirements": {
+      "parallax_scenes": 1,
+      "breathing_layers": 1,
+      "eye_blink": 3,
+      "mouth_sync": 3
+    },
+    "l3_feature_total": 80,
+    "stage_checks": {
+      "check1": {
+        "status": "PASS"
+      },
+      "check2": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      },
+      "check3": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      }
+    },
+    "waivers_used": {},
+    "stale_signoff_reasons": {},
+    "fingerprint": {
+      "episode_version": "v5-tet2027-level3-style",
+      "motion_upgrade": "level3",
+      "config_sha256": "3bf556fa3f5f2316",
+      "timeline_mtime": 1795923266.72
+    },
+    "has_highlights": true,
+    "zoom_repetition_streaks": [],
+    "shake_scenes": 0,
+    "fallbacks": [],
+    "sfx_sync": {
+      "synced": [
+        "s03_tet_photo:screen_glow@46.50s",
+        "s07_ledger_days:red_circle_draw@108.42s",
+        "s08_workshop_call:chromatic_pulse@115.95s",
+        "s16_standoff:red_circle_draw@358.80s",
+        "s16_standoff:chromatic_pulse@358.80s",
+        "chat1@0.65s",
+        "chat2@20.48s",
+        "chat3@46.64s",
+        "chat4@92.37s",
+        "chat5@95.97s",
+        "chat6@102.22s",
+        "chat7@104.22s",
+        "chat8@106.22s",
+        "chat9@108.42s",
+        "chat10@111.82s",
+        "chat11@131.88s",
+        "chat12@387.36s",
+        "chat13@388.36s"
+      ],
+      "unsynced": []
+    },
+    "errors": [],
+    "warnings": [],
+    "point4_human_signed": true,
+    "render_stats": {
+      "hardware_profile": "dual16gb_cpu_l480",
+      "encoder": "libx264",
+      "workers": 4,
+      "has_cv2": true,
+      "elapsed_sec": 268.43,
+      "effective_fps": 50.2
+    }
+  }
 }

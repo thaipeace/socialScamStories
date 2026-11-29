@@ -1,7 +1,7 @@
 # GÓI XUẤT BẢN YOUTUBE [factory196 · 16:9] – EP27: Sau khoản nợ cuối cùng
 
 ## 📦 1. Các File Cần Dùng Khi Upload
-- **Video Master (MP4 16:9)**: [EP27_SauKhoanNoCuoiCung_450s.mp4](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/EP27_SauKhoanNoCuoiCung_450s.mp4) (176.85 MB, SHA-256 `8db228ded8c8908a…`)
+- **Video Master (MP4 16:9)**: [EP27_SauKhoanNoCuoiCung_450s.mp4](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/EP27_SauKhoanNoCuoiCung_450s.mp4) (178.47 MB, SHA-256 `c937bff6797f0d3c…`)
 - **Phụ đề chuẩn thời gian (SRT)**: [EP27_SauKhoanNoCuoiCung_450s.srt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/EP27_SauKhoanNoCuoiCung_450s.srt)
 - **Thumbnail dọc (9:16 — mốc `170.8s`)**: [EP27_Thumbnail_9x16.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/EP27_Thumbnail_9x16.jpg)
 - **Thumbnail ngang (16:9)**: [EP27_Thumbnail_16x9.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/EP27_Thumbnail_16x9.jpg)

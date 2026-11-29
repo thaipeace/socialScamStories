@@ -2,10 +2,11 @@
   "episode_id": "EP27",
   "slug": "SauKhoanNoCuoiCung",
   "title": "Sau khoản nợ cuối cùng",
-  "version": "v4-tet2027",
+  "version": "v5-tet2027-level3-style",
+  "motion_upgrade": "level3",
   "scam_family": "MIX – Tín dụng đen góp ngày + chim mồi 'chị em cùng cảnh' (hoa hồng 5%)",
   "duration_sec": 449.57,
-  "visual_style_lock": "Horizontal 16:9 widescreen (1920x1080), semi-realistic cinematic 2D anime illustration, contemporary Southern Vietnam setting, warm-but-moody naturalistic lighting, clean bottom 15% for subtitles, no text, no letters, no numbers, no logos, no real uniforms",
+  "visual_style_lock": "Horizontal 16:9 widescreen (1920x1080), clean-line semi-realistic cinematic 2D anime illustration, crisp dark ink outlines, natural soft cel-shading, authentic everyday contemporary Southern Vietnam setting, grounded naturalistic lighting, restrained melancholic family-drama tone, clean bottom 15% for subtitles, no text, no letters, no numbers, no logos, no real uniforms, no deep cleavage, no revealing outfit, no overly glossy glamour",
   "hook": {
     "kicker": "TẬP ĐẶC BIỆT ĐÊM GIAO THỪA · MÙA VAY NÓNG",
     "title": "SAU KHOẢN NỢ CUỐI CÙNG",
@@ -68,273 +69,1078 @@
       "image": "assets/c00.jpg",
       "start": 0.0,
       "end": 19.93,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax phòng đêm cô độc + Rack Focus mờ tường + Breathing + Head Micro-Tilt + Má chớp mắt & chép miệng 4 trạng thái (fg) + sóng âm chủ nợ Long + ánh điện thoại xanh",
       "motion": {
+        "preset": "slow_push_in",
         "scale": [
-          1.0,
-          1.16
+          1.02,
+          1.09
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.49
           ],
           [
             0.5,
-            0.45
+            0.46
           ]
         ],
-        "wobble": "calm"
-      }
+        "wobble": "breathe",
+        "easing": "ease_out"
+      },
+      "parallax": {
+        "camera": "push_in",
+        "dolly": [
+          1.02,
+          1.09
+        ],
+        "shift_x": [
+          0.0,
+          0.0
+        ],
+        "shift_y": [
+          0.0,
+          -3.5
+        ],
+        "focus": [
+          0.68,
+          0.45
+        ],
+        "strength": 0.88,
+        "easing": "ease_out",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s00_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 0.4,
+            "blur_to": 3.2,
+            "blur_at": 3.0,
+            "blur_dur": 6.0
+          },
+          {
+            "role": "fg",
+            "image": "assets/s00_fg.png",
+            "depth": 1.24,
+            "breathe_y": 1.8,
+            "breathe_period": 3.6,
+            "head_tilt_deg": 0.9,
+            "head_pivot": [
+              0.71,
+              0.84
+            ],
+            "tilt_speaker": "co_tu",
+            "tilt_line_ids": [
+              "l02_ma",
+              "l04_ma"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c00_ma_blink.jpg",
+          "region": [
+            0.67,
+            0.331,
+            0.757,
+            0.411
+          ],
+          "first_offset": 1.5,
+          "interval": 3.9,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l02_ma",
+            "l04_ma"
+          ],
+          "region": [
+            0.675,
+            0.406,
+            0.747,
+            0.48
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c00_ma_mouth_closed.jpg",
+          "mid_image": "assets/c00.jpg",
+          "open_image": "assets/c00_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c00_ma_mouth_round.jpg",
+          "layer": "fg"
+        },
+        {
+          "type": "phone_waveform",
+          "speaker": "chu_no",
+          "line_ids": [
+            "l01_long",
+            "l03_long"
+          ],
+          "start": 2.4,
+          "end": 17.0,
+          "pos": [
+            0.22,
+            0.56
+          ],
+          "size": [
+            0.24,
+            0.056
+          ],
+          "color": [
+            235,
+            92,
+            85
+          ],
+          "label": "SỐ LẠ · CHỦ NỢ"
+        },
+        {
+          "type": "screen_glow",
+          "space": "frame",
+          "pos": [
+            0.8,
+            0.76
+          ],
+          "radius": [
+            0.15,
+            0.12
+          ],
+          "color": [
+            105,
+            215,
+            255
+          ],
+          "intensity": 0.24,
+          "mode": "pulse",
+          "start": 0.2,
+          "end": 19.8,
+          "fade": 0.3
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.4,
+          "vignette": 0.2,
+          "grain": 0.01
+        }
+      ]
     },
     {
       "id": "s01_finger_hover",
       "image": "assets/c01.jpg",
       "start": 19.93,
       "end": 25.68,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Lùi máy chậm cận bàn tay sương gió: làm nổi vệt da trắng ngón áp út + ánh điện thoại xanh lơ lửng trước dòng 'Con Hai'",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.0,
-          1.16
+          1.08,
+          1.02
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.47
           ],
           [
             0.5,
-            0.45
+            0.5
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.3
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.5,
+            0.66
+          ],
+          "radius": [
+            0.22,
+            0.16
+          ],
+          "color": [
+            105,
+            220,
+            255
+          ],
+          "intensity": 0.26,
+          "mode": "pulse",
+          "start": 20.1,
+          "end": 25.5,
+          "fade": 0.25
+        },
+        {
+          "type": "focus_highlight",
+          "pos": [
+            0.68,
+            0.44
+          ],
+          "radius": [
+            0.26,
+            0.26
+          ],
+          "dim_outer": 0.22,
+          "start": 20.6,
+          "end": 25.4,
+          "fade": 0.4
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.36,
+          "vignette": 0.2,
+          "grain": 0.01
+        }
+      ]
     },
     {
       "id": "s02_son_visit",
       "image": "assets/c02.jpg",
       "start": 25.68,
       "end": 43.59,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Luma Wipe về buổi sáng gian bếp cũ: Anh Hai & Má chớp mắt + chép miệng đối thoại chân thực + bụi nắng dịu",
       "motion": {
+        "preset": "pan_right",
         "scale": [
-          1.02,
-          1.09
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.47,
+            0.49
           ],
           [
-            0.5,
-            0.47
+            0.53,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
-        "type": "fade_black",
-        "dur": 0.4
-      }
+        "type": "luma_wipe",
+        "dur": 0.42
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c02_ah_blink.jpg",
+          "region": [
+            0.277,
+            0.151,
+            0.361,
+            0.23
+          ],
+          "first_offset": 1.6,
+          "interval": 4.1,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l05_ah",
+            "l07_ah"
+          ],
+          "region": [
+            0.287,
+            0.216,
+            0.357,
+            0.287
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c02.jpg",
+          "mid_image": "assets/c02_ah_mouth_mid.jpg",
+          "open_image": "assets/c02_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c02_ma_blink.jpg",
+          "region": [
+            0.723,
+            0.258,
+            0.799,
+            0.339
+          ],
+          "first_offset": 2.4,
+          "interval": 4.3,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l06_ma",
+            "l08_ma"
+          ],
+          "region": [
+            0.725,
+            0.326,
+            0.793,
+            0.399
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c02.jpg",
+          "mid_image": "assets/c02_ma_mouth_mid.jpg",
+          "open_image": "assets/c02_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "ambient_particles",
+          "count": 18,
+          "opacity": 0.2,
+          "color": [
+            255,
+            240,
+            200
+          ],
+          "drift_dir": "float",
+          "seed": 2702
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.34,
+          "vignette": 0.1,
+          "grain": 0.004
+        }
+      ]
     },
     {
       "id": "s03_tet_photo",
       "image": "assets/c03.jpg",
       "start": 43.59,
       "end": 51.74,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Đẩy chậm về tấm ảnh thôi nôi cháu trên tủ lạnh + bong bóng đang gõ & ánh màn hình xanh bật sáng khi tin nhắn Hạnh tới",
       "motion": {
+        "preset": "slow_push_in",
         "scale": [
-          1.0,
-          1.16
+          1.02,
+          1.09
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.49
           ],
           [
             0.5,
-            0.45
+            0.46
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "ease_out"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.35
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "typing_indicator",
+          "start": 45.3,
+          "end": 46.45,
+          "side": "left",
+          "y": 500
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.24,
+            0.72
+          ],
+          "radius": [
+            0.16,
+            0.12
+          ],
+          "color": [
+            95,
+            225,
+            255
+          ],
+          "intensity": 0.32,
+          "mode": "turn_on",
+          "start": 46.5,
+          "end": 51.6,
+          "fade": 0.25
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.28,
+          "vignette": 0.14,
+          "grain": 0.006
+        }
+      ]
     },
     {
       "id": "s04_tea_stall",
       "image": "assets/c04.jpg",
       "start": 51.74,
       "end": 87.97,
+      "beat_type": "normal",
+      "motion_level": "C",
+      "motion_intent": "Quán nước đầu hẻm (Cô Hạnh Hệ B đầm đỏ đô trầm): cả Cô Hạnh & Má chớp mắt + chép miệng 4 trạng thái thuyết phục ngọt ngào + hạt nắng trưa",
       "motion": {
+        "preset": "pan_left",
         "scale": [
-          1.02,
-          1.09
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.53,
+            0.49
           ],
           [
-            0.5,
-            0.47
+            0.47,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c04_hanh_blink.jpg",
+          "region": [
+            0.333,
+            0.199,
+            0.399,
+            0.274
+          ],
+          "first_offset": 1.5,
+          "interval": 3.8,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_hanh",
+          "line_ids": [
+            "l09_ha",
+            "l11_ha",
+            "l12_ha",
+            "l14_ha",
+            "l16_ha"
+          ],
+          "region": [
+            0.335,
+            0.269,
+            0.397,
+            0.344
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c04.jpg",
+          "mid_image": "assets/c04_hanh_mouth_mid.jpg",
+          "open_image": "assets/c04_hanh_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c04_hanh_mouth_round.jpg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c04_ma_blink.jpg",
+          "region": [
+            0.657,
+            0.269,
+            0.727,
+            0.349
+          ],
+          "first_offset": 2.3,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l10_ma",
+            "l13_ma",
+            "l15_ma"
+          ],
+          "region": [
+            0.661,
+            0.339,
+            0.723,
+            0.411
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c04.jpg",
+          "mid_image": "assets/c04_ma_mouth_mid.jpg",
+          "open_image": "assets/c04_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c04_ma_mouth_round.jpg"
+        },
+        {
+          "type": "ambient_particles",
+          "count": 16,
+          "opacity": 0.18,
+          "color": [
+            255,
+            242,
+            205
+          ],
+          "drift_dir": "float",
+          "seed": 2704
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.3,
+          "vignette": 0.1,
+          "grain": 0.004
+        }
+      ]
     },
     {
       "id": "s05_signing",
       "image": "assets/c05.jpg",
       "start": 87.97,
       "end": 91.72,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Cận nét ký giấy nợ (đồng bộ tay áo Hệ B): tập trung điểm sáng vào bàn tay run & ngón áp út trống của Má",
       "motion": {
+        "preset": "slow_push_in",
         "scale": [
-          1.0,
-          1.16
+          1.02,
+          1.09
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.49
           ],
           [
             0.5,
-            0.45
+            0.46
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "ease_out"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.3
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "focus_highlight",
+          "pos": [
+            0.68,
+            0.64
+          ],
+          "radius": [
+            0.28,
+            0.28
+          ],
+          "dim_outer": 0.2,
+          "start": 88.2,
+          "end": 91.6,
+          "fade": 0.35
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.26,
+          "vignette": 0.14,
+          "grain": 0.006
+        }
+      ]
     },
     {
       "id": "s06_hanh_alone",
       "image": "assets/c06.jpg",
       "start": 91.72,
       "end": 101.67,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Đứng khung tĩnh lộ bản chất vòng xoay: Cô Hạnh (Hệ B) chớp mắt mệt mỏi + ánh điện thoại lạnh + số nhảy +500.000đ hoa hồng 5%",
       "motion": {
-        "scale": [
-          1.02,
-          1.09
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.47
-          ]
-        ],
-        "wobble": "calm"
+        "preset": "static_hold"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.3
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c06_hanh_blink.jpg",
+          "region": [
+            0.501,
+            0.232,
+            0.583,
+            0.321
+          ],
+          "first_offset": 1.4,
+          "interval": 3.7,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.69,
+            0.58
+          ],
+          "radius": [
+            0.14,
+            0.14
+          ],
+          "color": [
+            125,
+            225,
+            255
+          ],
+          "intensity": 0.24,
+          "mode": "pulse",
+          "start": 91.9,
+          "end": 101.5,
+          "fade": 0.25
+        },
+        {
+          "type": "animated_counter",
+          "start": 92.37,
+          "end": 95.85,
+          "count_dur": 1.0,
+          "from_val": 0,
+          "to_val": 500000,
+          "fmt": "vnd",
+          "prefix": "+",
+          "label": "HOA HỒNG 5% · CHỊ TƯ",
+          "pos": [
+            0.22,
+            0.74
+          ],
+          "style": "warn",
+          "easing": "ease_out"
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.4,
+          "vignette": 0.18,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s07_ledger_days",
       "image": "assets/c07.jpg",
       "start": 101.67,
       "end": 115.82,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Montage 5 ngày trên cuốn sổ góp: khoanh đỏ đúng 3 vạch góp khi sang Ngày 4 mất liên lạc + typing_indicator trước Ngày 5",
       "motion": {
+        "preset": "drift_up",
         "scale": [
-          1.0,
+          1.05,
           1.05
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.52
           ],
           [
             0.5,
-            0.5
+            0.46
           ]
         ],
-        "wobble": "none"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
-        "type": "fade_black",
-        "dur": 0.35
-      }
+        "type": "luma_wipe",
+        "dur": 0.38
+      },
+      "detail_fx": [
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.39,
+            0.41,
+            0.47,
+            0.52
+          ],
+          "at": 108.42,
+          "dur": 0.55,
+          "end": 115.4,
+          "style": "circle",
+          "width": 5,
+          "color": [
+            235,
+            62,
+            58
+          ]
+        },
+        {
+          "type": "typing_indicator",
+          "start": 110.55,
+          "end": 111.65,
+          "side": "right",
+          "y": 320
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.34,
+          "vignette": 0.16,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s08_workshop_call",
       "image": "assets/c08.jpg",
       "start": 115.82,
       "end": 135.28,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax cú sập tại xưởng cơ khí: Zoom Punch + Rack Focus mờ máy hàn + Breathing + Head Micro-Tilt + Anh Hai chớp mắt & chép miệng 4 trạng thái (fg) + sóng âm Long + tia lửa xưởng",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.02,
-          1.1
+          1.08,
+          1.02
         ],
         "focus": [
           [
-            0.46,
-            0.48
+            0.44,
+            0.47
           ],
           [
-            0.54,
-            0.46
+            0.48,
+            0.49
           ]
         ],
-        "wobble": "handheld"
+        "wobble": "handheld",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.02
+        ],
+        "shift_x": [
+          0.0,
+          0.0
+        ],
+        "shift_y": [
+          -3.0,
+          0.0
+        ],
+        "focus": [
+          0.3,
+          0.42
+        ],
+        "strength": 0.86,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s08_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 0.5,
+            "blur_to": 3.4,
+            "blur_at": 117.0,
+            "blur_dur": 4.0
+          },
+          {
+            "role": "fg",
+            "image": "assets/s08_fg.png",
+            "depth": 1.24,
+            "breathe_y": 2.0,
+            "breathe_period": 3.0,
+            "head_tilt_deg": 1.0,
+            "head_pivot": [
+              0.28,
+              0.86
+            ],
+            "tilt_speaker": "anh_hai",
+            "tilt_line_ids": [
+              "l18_ah"
+            ]
+          }
+        ]
       },
       "transition_in": {
-        "type": "flash_red",
-        "dur": 0.3
-      }
+        "type": "zoom_punch",
+        "dur": 0.28
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c08_ah_blink.jpg",
+          "region": [
+            0.226,
+            0.186,
+            0.313,
+            0.27
+          ],
+          "first_offset": 1.3,
+          "interval": 3.8,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l18_ah"
+          ],
+          "region": [
+            0.227,
+            0.255,
+            0.316,
+            0.377
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c08_ah_mouth_closed.jpg",
+          "mid_image": "assets/c08.jpg",
+          "open_image": "assets/c08_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c08_ah_mouth_round.jpg",
+          "layer": "fg"
+        },
+        {
+          "type": "phone_waveform",
+          "speaker": "chu_no",
+          "line_ids": [
+            "l17_long",
+            "l19_long"
+          ],
+          "start": 117.1,
+          "end": 130.6,
+          "pos": [
+            0.7,
+            0.25
+          ],
+          "size": [
+            0.24,
+            0.056
+          ],
+          "color": [
+            242,
+            85,
+            78
+          ],
+          "label": "SỐ LẠ · CHỦ NỢ"
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 115.95,
+          "dur": 0.28,
+          "shift_px": 6,
+          "zoom_blur": 0.02
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.26,
+          "color": [
+            255,
+            195,
+            110
+          ],
+          "drift_dir": "float",
+          "seed": 2708
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.46,
+          "vignette": 0.22,
+          "grain": 0.012
+        }
+      ]
     },
     {
       "id": "s09_paper_found",
       "image": "assets/c09.jpg",
       "start": 135.28,
       "end": 156.63,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Phát hiện tờ giấy vay ở nhà Má: Anh Hai & Má chớp mắt + chép miệng đối đáp căng thẳng lạnh người",
       "motion": {
+        "preset": "pan_right",
         "scale": [
-          1.0,
-          1.16
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.47,
+            0.49
           ],
           [
-            0.5,
-            0.45
+            0.53,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.35
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c09_ah_blink.jpg",
+          "region": [
+            0.189,
+            0.131,
+            0.273,
+            0.214
+          ],
+          "first_offset": 1.5,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l20_ah",
+            "l22_ah",
+            "l24_ah"
+          ],
+          "region": [
+            0.195,
+            0.203,
+            0.263,
+            0.283
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c09_ah_mouth_closed.jpg",
+          "mid_image": "assets/c09.jpg",
+          "open_image": "assets/c09_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c09_ma_blink.jpg",
+          "region": [
+            0.781,
+            0.258,
+            0.863,
+            0.339
+          ],
+          "first_offset": 2.3,
+          "interval": 4.3,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l21_ma",
+            "l23_ma"
+          ],
+          "region": [
+            0.789,
+            0.326,
+            0.859,
+            0.399
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c09.jpg",
+          "mid_image": "assets/c09_ma_mouth_mid.jpg",
+          "open_image": "assets/c09_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.36,
+          "vignette": 0.16,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s10_papers_ring",
       "image": "assets/c10.jpg",
       "start": 156.63,
       "end": 203.06,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Trọng tâm tâm lý 46s: Anh Hai & Má chớp mắt + chép miệng 4 trạng thái (giữ môi khép ở tiếng vọng l32_ah_echo) + focus_highlight dịu lúc hỏi 'Nhẫn của ba?'",
       "motion": {
+        "preset": "slow_push_in",
         "scale": [
           1.02,
           1.09
@@ -342,257 +1148,1167 @@
         "focus": [
           [
             0.5,
-            0.5
+            0.49
           ],
           [
             0.5,
-            0.47
+            0.46
           ]
         ],
-        "wobble": "calm"
+        "wobble": "breathe",
+        "easing": "ease_out"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c10_ah_blink.jpg",
+          "region": [
+            0.304,
+            0.202,
+            0.392,
+            0.264
+          ],
+          "first_offset": 1.7,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l25_ah",
+            "l27_ah",
+            "l28_ah"
+          ],
+          "region": [
+            0.297,
+            0.217,
+            0.389,
+            0.371
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c10_ah_mouth_closed.jpg",
+          "mid_image": "assets/c10.jpg",
+          "open_image": "assets/c10_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c10_ah_mouth_round.jpg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c10_ma_blink.jpg",
+          "region": [
+            0.707,
+            0.276,
+            0.787,
+            0.366
+          ],
+          "first_offset": 2.4,
+          "interval": 4.4,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l26_ma",
+            "l29_ma",
+            "l30_ma",
+            "l31_ma"
+          ],
+          "region": [
+            0.712,
+            0.343,
+            0.806,
+            0.452
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c10.jpg",
+          "mid_image": "assets/c10_ma_mouth_mid.jpg",
+          "open_image": "assets/c10_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c10_ma_mouth_round.jpg"
+        },
+        {
+          "type": "focus_highlight",
+          "pos": [
+            0.54,
+            0.56
+          ],
+          "radius": [
+            0.36,
+            0.34
+          ],
+          "dim_outer": 0.22,
+          "start": 169.8,
+          "end": 175.8,
+          "fade": 0.55
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.4,
+          "vignette": 0.2,
+          "grain": 0.01
+        }
+      ]
     },
     {
       "id": "s11_son_beside",
       "image": "assets/c11.jpg",
       "start": 203.06,
       "end": 211.25,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "Lùi máy ấm áp hai mẹ con ngồi cùng một phía: Anh Hai chớp mắt & chép miệng nhận lỗi + Má chớp mắt lệ + mưa đêm dịu ngoài khung cửa",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.0,
-          1.16
+          1.08,
+          1.02
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.47
           ],
           [
             0.5,
-            0.45
+            0.5
           ]
         ],
-        "wobble": "calm"
+        "wobble": "breathe",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.5
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c11_ah_blink.jpg",
+          "region": [
+            0.613,
+            0.219,
+            0.694,
+            0.301
+          ],
+          "first_offset": 1.2,
+          "interval": 3.9,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l33_ah"
+          ],
+          "region": [
+            0.616,
+            0.227,
+            0.688,
+            0.379
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c11.jpg",
+          "mid_image": "assets/c11_ah_mouth_mid.jpg",
+          "open_image": "assets/c11_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c11_ma_blink.jpg",
+          "region": [
+            0.338,
+            0.333,
+            0.424,
+            0.422
+          ],
+          "first_offset": 2.0,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "rain_layer",
+          "opacity": 0.16,
+          "density": 0.7
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.28,
+          "vignette": 0.16,
+          "grain": 0.006
+        }
+      ]
     },
     {
       "id": "s12_couple_night",
       "image": "assets/c12.jpg",
       "start": 211.25,
       "end": 244.24,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Đêm khuya hai vợ chồng rà nợ: Anh Hai & Chị Hai chớp mắt + chép miệng 4 trạng thái + ánh laptop + bộ đếm 360%/năm đúng câu l37_ah",
       "motion": {
+        "preset": "pan_left",
         "scale": [
-          1.02,
-          1.09
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.53,
+            0.49
           ],
           [
-            0.5,
-            0.47
+            0.47,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
-        "type": "fade_black",
+        "type": "luma_wipe",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c12_ah_blink.jpg",
+          "region": [
+            0.302,
+            0.255,
+            0.405,
+            0.345
+          ],
+          "first_offset": 1.5,
+          "interval": 4.1,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l35_ah",
+            "l36_ah",
+            "l37_ah"
+          ],
+          "region": [
+            0.319,
+            0.336,
+            0.418,
+            0.471
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c12.jpg",
+          "mid_image": "assets/c12_ah_mouth_mid.jpg",
+          "open_image": "assets/c12_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c12_ah_mouth_round.jpg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c12_ch_blink.jpg",
+          "region": [
+            0.656,
+            0.197,
+            0.773,
+            0.348
+          ],
+          "first_offset": 2.2,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l34_ch",
+            "l38_ch",
+            "l39_ch"
+          ],
+          "region": [
+            0.656,
+            0.284,
+            0.745,
+            0.422
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c12.jpg",
+          "mid_image": "assets/c12_ch_mouth_mid.jpg",
+          "open_image": "assets/c12_ch_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c12_ch_mouth_round.jpg"
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.25,
+            0.65
+          ],
+          "radius": [
+            0.22,
+            0.18
+          ],
+          "color": [
+            110,
+            195,
+            255
+          ],
+          "intensity": 0.22,
+          "mode": "pulse",
+          "start": 211.5,
+          "end": 244.0,
+          "fade": 0.3
+        },
+        {
+          "type": "animated_counter",
+          "start": 226.76,
+          "end": 230.6,
+          "count_dur": 1.35,
+          "from_val": 20,
+          "to_val": 360,
+          "fmt": "pct",
+          "suffix": " / NĂM",
+          "label": "LÃI THỰC TẾ (40 NGÀY)",
+          "pos": [
+            0.18,
+            0.28
+          ],
+          "style": "danger",
+          "easing": "ease_out"
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.34,
+          "vignette": 0.16,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s13_legal_aid",
       "image": "assets/c13.jpg",
       "start": 244.24,
       "end": 261.23,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Khung tĩnh nghiêm túc phòng tư vấn pháp lý: Cán bộ chớp mắt & chép miệng điềm tĩnh, Anh Hai & Má chớp mắt lắng nghe",
       "motion": {
-        "scale": [
-          1.02,
-          1.09
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.47
-          ]
-        ],
-        "wobble": "calm"
+        "preset": "static_hold"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.35
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c13_cb_blink.jpg",
+          "region": [
+            0.763,
+            0.243,
+            0.829,
+            0.321
+          ],
+          "first_offset": 1.4,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l41_cb",
+            "l42_cb"
+          ],
+          "region": [
+            0.763,
+            0.311,
+            0.827,
+            0.387
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c13_cb_mouth_closed.jpg",
+          "mid_image": "assets/c13.jpg",
+          "open_image": "assets/c13_cb_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c13_ah_blink.jpg",
+          "region": [
+            0.321,
+            0.205,
+            0.399,
+            0.285
+          ],
+          "first_offset": 2.5,
+          "interval": 4.4,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c13_ma_blink.jpg",
+          "region": [
+            0.189,
+            0.341,
+            0.252,
+            0.404
+          ],
+          "first_offset": 3.2,
+          "interval": 4.6,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.22,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ]
     },
     {
       "id": "s14_hand_over",
       "image": "assets/c19.jpg",
       "start": 261.23,
       "end": 283.66,
+      "beat_type": "normal",
+      "motion_level": "C",
+      "motion_intent": "Hiên nhà sớm tinh mơ: Anh Hai & Má chớp mắt + chép miệng dặn dò trao điện thoại cũ và sổ nợ + hạt nắng sớm dịu",
       "motion": {
+        "preset": "pan_right",
         "scale": [
-          1.02,
-          1.09
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.47,
+            0.49
           ],
           [
-            0.5,
-            0.47
+            0.53,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.45
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c19_ah_blink.jpg",
+          "region": [
+            0.663,
+            0.136,
+            0.747,
+            0.224
+          ],
+          "first_offset": 1.5,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l58_ah",
+            "l59_ah",
+            "l61_ah"
+          ],
+          "region": [
+            0.667,
+            0.211,
+            0.739,
+            0.292
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c19.jpg",
+          "mid_image": "assets/c19_ah_mouth_mid.jpg",
+          "open_image": "assets/c19_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c19_ma_blink.jpg",
+          "region": [
+            0.407,
+            0.327,
+            0.474,
+            0.407
+          ],
+          "first_offset": 2.4,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l60_ma"
+          ],
+          "region": [
+            0.399,
+            0.354,
+            0.474,
+            0.481
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c19.jpg",
+          "mid_image": "assets/c19_ma_mouth_mid.jpg",
+          "open_image": "assets/c19_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "ambient_particles",
+          "count": 18,
+          "opacity": 0.2,
+          "color": [
+            255,
+            242,
+            205
+          ],
+          "drift_dir": "float",
+          "seed": 2714
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.28,
+          "vignette": 0.12,
+          "grain": 0.004
+        }
+      ]
     },
     {
       "id": "s14b_farewell_baby",
       "image": "assets/c19b.jpg",
       "start": 283.66,
       "end": 296.21,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax Cao trào Ra đi đầu hẻm mờ sương: Rack Focus mở sâu con hẻm + Breathing + Má & Chị Hai chớp mắt chép miệng, Anh Hai chớp mắt (fg) + tia nắng sớm",
       "motion": {
+        "preset": "slow_push_in",
         "scale": [
-          1.0,
-          1.16
+          1.02,
+          1.09
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.49
           ],
           [
             0.5,
-            0.45
+            0.46
           ]
         ],
-        "wobble": "calm"
+        "wobble": "breathe",
+        "easing": "ease_out"
+      },
+      "parallax": {
+        "camera": "push_in",
+        "dolly": [
+          1.02,
+          1.08
+        ],
+        "shift_x": [
+          0.0,
+          0.0
+        ],
+        "shift_y": [
+          0.0,
+          -2.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.82,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s14b_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 0.4,
+            "blur_to": 2.8,
+            "blur_at": 284.5,
+            "blur_dur": 5.0
+          },
+          {
+            "role": "fg",
+            "image": "assets/s14b_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.5,
+            "breathe_period": 3.8
+          }
+        ]
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.45
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c19b_ma_blink.jpg",
+          "region": [
+            0.349,
+            0.303,
+            0.417,
+            0.387
+          ],
+          "first_offset": 1.3,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l61b_ma"
+          ],
+          "region": [
+            0.353,
+            0.379,
+            0.417,
+            0.457
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c19b.jpg",
+          "mid_image": "assets/c19b_ma_mouth_mid.jpg",
+          "open_image": "assets/c19b_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c19b_ch_blink.jpg",
+          "region": [
+            0.589,
+            0.269,
+            0.659,
+            0.356
+          ],
+          "first_offset": 2.2,
+          "interval": 4.1,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l61c_ch"
+          ],
+          "region": [
+            0.593,
+            0.344,
+            0.655,
+            0.421
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c19b.jpg",
+          "mid_image": "assets/c19b_ch_mouth_mid.jpg",
+          "open_image": "assets/c19b_ch_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c19b_ah_blink.jpg",
+          "region": [
+            0.699,
+            0.156,
+            0.773,
+            0.245
+          ],
+          "first_offset": 3.0,
+          "interval": 4.5,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "ambient_particles",
+          "count": 22,
+          "opacity": 0.22,
+          "color": [
+            235,
+            242,
+            255
+          ],
+          "drift_dir": "float",
+          "seed": 2715
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "color": [
+            255,
+            232,
+            195
+          ],
+          "intensity": 0.12,
+          "width": 0.22,
+          "angle_deg": -15.0,
+          "repeat": 1
+        },
+        {
+          "type": "color_mood",
+          "mood": "flashback",
+          "strength": 0.24,
+          "vignette": 0.14,
+          "grain": 0.006
+        }
+      ]
     },
     {
       "id": "s14c_walk_away",
       "image": "assets/c19c.jpg",
       "start": 296.21,
       "end": 300.36,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "Lùi máy nhẹ nhìn bóng lưng nhỏ thó của Má khuất dần cuối hẻm mờ sương + hạt sương sớm & ánh bình minh loang dịu",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.12,
+          1.08,
           1.02
         ],
         "focus": [
           [
             0.5,
-            0.46
+            0.47
           ],
           [
             0.5,
             0.5
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.5
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 24,
+          "opacity": 0.22,
+          "color": [
+            240,
+            244,
+            255
+          ],
+          "drift_dir": "float",
+          "seed": 2716
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "color": [
+            255,
+            230,
+            185
+          ],
+          "intensity": 0.12,
+          "width": 0.24,
+          "angle_deg": -12.0,
+          "repeat": 1
+        },
+        {
+          "type": "color_mood",
+          "mood": "flashback",
+          "strength": 0.28,
+          "vignette": 0.16,
+          "grain": 0.006
+        }
+      ]
     },
     {
       "id": "s15_hanh_door",
       "image": "assets/c14.jpg",
       "start": 300.36,
       "end": 336.67,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Đối chất dãy trọ cũ lúc chạng vạng: Anh Hai & Cô Hạnh hốc hác chớp mắt + chép miệng 4 trạng thái + ánh điện thoại rung lạnh + bóng hành lang",
       "motion": {
+        "preset": "pan_left",
         "scale": [
-          1.02,
-          1.09
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.53,
+            0.49
           ],
           [
-            0.5,
-            0.47
+            0.47,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c14_ah_blink.jpg",
+          "region": [
+            0.231,
+            0.174,
+            0.33,
+            0.309
+          ],
+          "first_offset": 1.6,
+          "interval": 4.1,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l45_ah",
+            "l46_ah",
+            "l49_ah",
+            "l50_ah"
+          ],
+          "region": [
+            0.242,
+            0.242,
+            0.33,
+            0.381
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c14.jpg",
+          "mid_image": "assets/c14_ah_mouth_mid.jpg",
+          "open_image": "assets/c14_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c14_ah_mouth_round.jpg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c14_hanh_blink.jpg",
+          "region": [
+            0.689,
+            0.341,
+            0.763,
+            0.462
+          ],
+          "first_offset": 2.3,
+          "interval": 3.8,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_hanh",
+          "line_ids": [
+            "l47_ha",
+            "l48_ha"
+          ],
+          "region": [
+            0.704,
+            0.436,
+            0.769,
+            0.537
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c14_hanh_mouth_closed.jpg",
+          "mid_image": "assets/c14.jpg",
+          "open_image": "assets/c14_hanh_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c14_hanh_mouth_round.jpg"
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.65,
+            0.68
+          ],
+          "radius": [
+            0.14,
+            0.12
+          ],
+          "color": [
+            110,
+            215,
+            255
+          ],
+          "intensity": 0.24,
+          "mode": "pulse",
+          "start": 300.8,
+          "end": 336.4,
+          "fade": 0.3
+        },
+        {
+          "type": "light_sweep",
+          "mode": "shadow",
+          "intensity": 0.12,
+          "width": 0.22,
+          "angle_deg": -10.0,
+          "repeat": 1
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.42,
+          "vignette": 0.2,
+          "grain": 0.01
+        }
+      ]
     },
     {
       "id": "s16_standoff",
       "image": "assets/c15.jpg",
       "start": 336.67,
       "end": 367.02,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Đấu trí tĩnh không nhạc: Anh Hai & Long chớp mắt + chép miệng 4 trạng thái + khoanh đỏ máy ghi âm & Chromatic Pulse sắc lạnh ở cú chốt",
       "motion": {
-        "scale": [
-          1.02,
-          1.09
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.47
-          ]
-        ],
-        "wobble": "calm"
+        "preset": "static_hold"
       },
       "transition_in": {
-        "type": "fade_black",
+        "type": "luma_wipe",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c15_ah_blink.jpg",
+          "region": [
+            0.211,
+            0.218,
+            0.318,
+            0.327
+          ],
+          "first_offset": 1.7,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l52_ah",
+            "l53_ah",
+            "l55_ah",
+            "l56_ah"
+          ],
+          "region": [
+            0.223,
+            0.328,
+            0.309,
+            0.412
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c15.jpg",
+          "mid_image": "assets/c15_ah_mouth_mid.jpg",
+          "open_image": "assets/c15_ah_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c15_ah_mouth_round.jpg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c15_long_blink.jpg",
+          "region": [
+            0.709,
+            0.209,
+            0.807,
+            0.33
+          ],
+          "first_offset": 2.5,
+          "interval": 4.5,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chu_no",
+          "line_ids": [
+            "l51_long",
+            "l54_long"
+          ],
+          "region": [
+            0.708,
+            0.27,
+            0.789,
+            0.421
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c15.jpg",
+          "mid_image": "assets/c15_long_mouth_mid.jpg",
+          "open_image": "assets/c15_long_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c15_long_mouth_round.jpg"
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.35,
+            0.85,
+            0.48,
+            0.94
+          ],
+          "at": 358.8,
+          "dur": 0.5,
+          "end": 365.8,
+          "style": "circle",
+          "width": 5,
+          "color": [
+            235,
+            55,
+            55
+          ]
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 358.8,
+          "dur": 0.24,
+          "shift_px": 5,
+          "zoom_blur": 0.015
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.32,
+          "vignette": 0.16,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s17_settled_paper",
       "image": "assets/c16.jpg",
       "start": 367.02,
       "end": 371.17,
+      "beat_type": "aftermath",
+      "motion_level": "A",
+      "motion_intent": "Cận tĩnh thu hồi tờ giấy nợ gốc có Ông Bảy ký làm chứng – giữ sạch Level A tối giản không nhạc",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.0,
-          1.05
+          1.08,
+          1.02
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.47
           ],
           [
             0.5,
             0.5
           ]
         ],
-        "wobble": "none"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "dissolve",
@@ -604,169 +2320,399 @@
       "image": "assets/c17.jpg",
       "start": 371.17,
       "end": 376.72,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "Tiệm cầm đồ chiếc nhẫn ba đã thanh lý: pan ngang chậm sau song sắt + hạt bụi ánh sáng trĩu nặng",
       "motion": {
+        "preset": "pan_right",
         "scale": [
-          1.02,
-          1.09
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.47,
+            0.49
           ],
           [
-            0.5,
-            0.47
+            0.53,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
-        "type": "fade_black",
+        "type": "luma_wipe",
         "dur": 0.45
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 18,
+          "opacity": 0.2,
+          "color": [
+            225,
+            215,
+            185
+          ],
+          "drift_dir": "float",
+          "seed": 2718
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.36,
+          "vignette": 0.18,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s19_five_am",
       "image": "assets/c18.jpg",
       "start": 376.72,
       "end": 386.71,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "5 giờ sáng xanh mờ: Chị Hai chớp mắt & chép miệng dịu dàng khoác áo lên vai chồng + Anh Hai chớp mắt kiệt sức + ánh laptop lạnh",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.02,
-          1.09
+          1.08,
+          1.02
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.47
           ],
           [
             0.5,
-            0.47
+            0.5
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "fade_black",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c18_ch_blink.jpg",
+          "region": [
+            0.641,
+            0.145,
+            0.734,
+            0.281
+          ],
+          "first_offset": 1.3,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l57_ch"
+          ],
+          "region": [
+            0.618,
+            0.215,
+            0.733,
+            0.343
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c18.jpg",
+          "mid_image": "assets/c18_ch_mouth_mid.jpg",
+          "open_image": "assets/c18_ch_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c18_ah_blink.jpg",
+          "region": [
+            0.36,
+            0.194,
+            0.437,
+            0.274
+          ],
+          "first_offset": 2.2,
+          "interval": 4.3,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.06,
+            0.64
+          ],
+          "radius": [
+            0.16,
+            0.16
+          ],
+          "color": [
+            110,
+            200,
+            255
+          ],
+          "intensity": 0.22,
+          "mode": "pulse",
+          "start": 376.9,
+          "end": 386.5,
+          "fade": 0.3
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.34,
+          "vignette": 0.16,
+          "grain": 0.008
+        }
+      ]
     },
     {
       "id": "s20_ledger_84m",
       "image": "assets/c22.jpg",
       "start": 386.71,
       "end": 392.46,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Khép sổ 7 năm đêm mưa: mưa rơi ngoài khung cửa kính + số nhảy 1 -> 84/84 kỳ trả góp hoàn tất",
       "motion": {
+        "preset": "drift_up",
         "scale": [
-          1.0,
+          1.05,
           1.05
         ],
         "focus": [
           [
             0.5,
-            0.5
+            0.52
           ],
           [
             0.5,
-            0.5
+            0.46
           ]
         ],
-        "wobble": "none"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.45
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "rain_layer",
+          "opacity": 0.22,
+          "density": 0.8
+        },
+        {
+          "type": "animated_counter",
+          "start": 387.36,
+          "end": 392.1,
+          "count_dur": 1.8,
+          "from_val": 1,
+          "to_val": 84,
+          "fmt": "int",
+          "suffix": " / 84 KỲ",
+          "label": "BẢY NĂM TRẢ GÓP",
+          "pos": [
+            0.76,
+            0.3
+          ],
+          "style": "safe",
+          "easing": "ease_out"
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.14,
+          "grain": 0.006
+        }
+      ]
     },
     {
       "id": "s21_tet_return",
       "image": "assets/c20.jpg",
       "start": 392.46,
       "end": 398.21,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Chuyển hồi Film Burn ấm áp sang mâm cơm Tết 7 năm sau: Chị Hai chớp mắt & chép miệng gọi cả nhà, Má chớp mắt rạng rỡ + bụi nắng vàng",
       "motion": {
+        "preset": "slow_pull_out",
         "scale": [
-          1.12,
+          1.08,
           1.02
         ],
         "focus": [
           [
             0.5,
-            0.46
+            0.47
           ],
           [
             0.5,
             0.5
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
-        "type": "fade_black",
-        "dur": 0.6
-      }
+        "type": "film_burn",
+        "dur": 0.55
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c20_ch_blink.jpg",
+          "region": [
+            0.743,
+            0.251,
+            0.813,
+            0.335
+          ],
+          "first_offset": 1.4,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l62_ch"
+          ],
+          "region": [
+            0.747,
+            0.323,
+            0.807,
+            0.397
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c20.jpg",
+          "mid_image": "assets/c20_ch_mouth_mid.jpg",
+          "open_image": "assets/c20_ch_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c20_ma_blink.jpg",
+          "region": [
+            0.311,
+            0.249,
+            0.395,
+            0.342
+          ],
+          "first_offset": 2.1,
+          "interval": 4.2,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "ambient_particles",
+          "count": 24,
+          "opacity": 0.26,
+          "color": [
+            255,
+            238,
+            182
+          ],
+          "drift_dir": "float",
+          "seed": 2721
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.4,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ]
     },
     {
       "id": "s22_bare_finger",
       "image": "assets/c21.jpg",
       "start": 398.21,
       "end": 402.16,
+      "beat_type": "normal",
+      "motion_level": "C",
+      "motion_intent": "Cận bàn tay sương gió không nhẫn nâng bát cơm trắng đón miếng thịt kho tàu + nắng Tết ấm áp",
       "motion": {
+        "preset": "pan_right",
         "scale": [
-          1.0,
-          1.16
+          1.05,
+          1.05
         ],
         "focus": [
           [
-            0.5,
-            0.5
+            0.47,
+            0.49
           ],
           [
-            0.5,
-            0.45
+            0.53,
+            0.49
           ]
         ],
-        "wobble": "calm"
+        "wobble": "none",
+        "easing": "smoothstep"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.4
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.22,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "drift_dir": "float",
+          "seed": 2722
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.4,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ]
     },
     {
       "id": "s23_tom_asks",
       "image": "assets/c21b.jpg",
       "start": 402.16,
       "end": 409.33,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax 3 LỚP đỉnh cảm xúc mâm cơm Tết: nền Rack Focus + Má thở & chớp mắt (mid) + Bé Tom thở, nghiêng đầu ngây thơ & chép miệng 4 trạng thái hỏi câu đứt ruột (fg)",
       "motion": {
-        "scale": [
-          1.0,
-          1.16
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.45
-          ]
-        ],
-        "wobble": "calm"
-      },
-      "transition_in": {
-        "type": "dissolve",
-        "dur": 0.4
-      }
-    },
-    {
-      "id": "s24_tet_silence",
-      "image": "assets/c21c.jpg",
-      "start": 409.33,
-      "end": 420.08,
-      "motion": {
+        "preset": "slow_push_in",
         "scale": [
           1.02,
           1.09
@@ -774,41 +2720,252 @@
         "focus": [
           [
             0.5,
-            0.5
+            0.49
           ],
           [
             0.5,
-            0.47
+            0.46
           ]
         ],
-        "wobble": "calm"
+        "wobble": "breathe",
+        "easing": "ease_out"
+      },
+      "parallax": {
+        "camera": "push_in",
+        "dolly": [
+          1.02,
+          1.09
+        ],
+        "shift_x": [
+          0.0,
+          0.0
+        ],
+        "shift_y": [
+          0.0,
+          -2.5
+        ],
+        "focus": [
+          0.46,
+          0.48
+        ],
+        "strength": 0.85,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s23_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 0.4,
+            "blur_to": 2.8,
+            "blur_at": 403.0,
+            "blur_dur": 3.5
+          },
+          {
+            "role": "mid",
+            "image": "assets/s23_ma_mid.png",
+            "depth": 1.15,
+            "breathe_y": 1.4,
+            "breathe_period": 3.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s23_tom_fg.png",
+            "depth": 1.26,
+            "breathe_y": 1.6,
+            "breathe_period": 3.2,
+            "head_tilt_deg": 1.0,
+            "head_pivot": [
+              0.28,
+              0.85
+            ],
+            "tilt_speaker": "be_tom",
+            "tilt_line_ids": [
+              "l62b_tom"
+            ]
+          }
+        ]
+      },
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.4
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c21b_tom_blink.jpg",
+          "region": [
+            0.269,
+            0.349,
+            0.381,
+            0.465
+          ],
+          "first_offset": 1.1,
+          "interval": 3.8,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_tom",
+          "line_ids": [
+            "l62b_tom"
+          ],
+          "region": [
+            0.309,
+            0.465,
+            0.381,
+            0.547
+          ],
+          "default_state": "mid",
+          "closed_image": "assets/c21b_tom_mouth_closed.jpg",
+          "mid_image": "assets/c21b.jpg",
+          "open_image": "assets/c21b_tom_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52,
+          "round_image": "assets/c21b_tom_mouth_round.jpg",
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c21b_ma_blink.jpg",
+          "region": [
+            0.587,
+            0.246,
+            0.701,
+            0.356
+          ],
+          "first_offset": 2.0,
+          "interval": 4.1,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "mid"
+        },
+        {
+          "type": "ambient_particles",
+          "count": 22,
+          "opacity": 0.24,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "drift_dir": "float",
+          "seed": 2723
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.36,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ]
+    },
+    {
+      "id": "s24_tet_silence",
+      "image": "assets/c21c.jpg",
+      "start": 409.33,
+      "end": 420.08,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "Khung tĩnh lắng đọng cả bàn ăn: Má chớp mắt rưng rưng & chép miệng trả lời dịu dàng + Chị Hai chớp mắt xúc động + nắng Tết dịu",
+      "motion": {
+        "preset": "static_hold"
       },
       "transition_in": {
         "type": "dissolve",
         "dur": 0.45
-      }
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/c21c_ma_blink.jpg",
+          "region": [
+            0.299,
+            0.249,
+            0.395,
+            0.344
+          ],
+          "first_offset": 1.3,
+          "interval": 4.0,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l62c_ma"
+          ],
+          "region": [
+            0.307,
+            0.332,
+            0.389,
+            0.414
+          ],
+          "default_state": "closed",
+          "closed_image": "assets/c21c.jpg",
+          "mid_image": "assets/c21c_ma_mouth_mid.jpg",
+          "open_image": "assets/c21c_ma_mouth_open.jpg",
+          "feather": 0.006,
+          "thresh_mid": 0.11,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/c21c_ch_blink.jpg",
+          "region": [
+            0.769,
+            0.258,
+            0.841,
+            0.345
+          ],
+          "first_offset": 2.4,
+          "interval": 4.3,
+          "feather": 0.006,
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.22,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "drift_dir": "float",
+          "seed": 2724
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.34,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ]
     },
     {
       "id": "s23_black_text",
       "image": "assets/c23.jpg",
       "start": 420.08,
       "end": 429.83,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Màn hình đen tĩnh lặng hai câu kết tâm lý",
       "motion": {
-        "scale": [
-          1.0,
-          1.05
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.5
-          ]
-        ],
-        "wobble": "none"
+        "preset": "static_hold"
       },
       "transition_in": {
         "type": "fade_black",
@@ -820,22 +2977,11 @@
       "image": "factory196/materialAndDraft/EP01b/assets/scene18.jpg",
       "start": 429.83,
       "end": 444.22,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Thẻ NHỚ KỸ 5 dấu hiệu tín dụng đen – tĩnh sạch không rung",
       "motion": {
-        "scale": [
-          1.0,
-          1.05
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.5
-          ]
-        ],
-        "wobble": "none"
+        "preset": "static_hold"
       },
       "transition_in": {
         "type": "fade_black",
@@ -847,22 +2993,11 @@
       "image": "factory196/materialAndDraft/EP01b/assets/scene18.jpg",
       "start": 444.22,
       "end": 449.57,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Thẻ LƯU Ý pháp lý & hư cấu – tĩnh sạch không rung",
       "motion": {
-        "scale": [
-          1.0,
-          1.05
-        ],
-        "focus": [
-          [
-            0.5,
-            0.5
-          ],
-          [
-            0.5,
-            0.5
-          ]
-        ],
-        "wobble": "none"
+        "preset": "static_hold"
       },
       "transition_in": {
         "type": "fade_black",
@@ -1905,6 +4040,11 @@
         "gain_db": -3
       },
       {
+        "preset": "counter_tick",
+        "at": 92.37,
+        "gain_db": -6.5
+      },
+      {
         "preset": "message_send",
         "at": 95.87,
         "gain_db": -5
@@ -1942,9 +4082,19 @@
         "dur": 3.0
       },
       {
+        "preset": "marker_draw",
+        "at": 108.42,
+        "gain_db": -5.5
+      },
+      {
         "preset": "message_send",
         "at": 111.82,
         "gain_db": -5
+      },
+      {
+        "preset": "impact",
+        "at": 115.95,
+        "gain_db": -5.5
       },
       {
         "preset": "phone_ring",
@@ -1958,6 +4108,11 @@
         "gain_db": -4
       },
       {
+        "preset": "notification",
+        "at": 131.88,
+        "gain_db": -5.5
+      },
+      {
         "preset": "chapter_sting",
         "at": 211.5,
         "gain_db": -6
@@ -1967,6 +4122,16 @@
         "at": 224.76,
         "gain_db": -6,
         "dur": 1.8
+      },
+      {
+        "preset": "counter_tick",
+        "at": 226.76,
+        "gain_db": -6.0
+      },
+      {
+        "preset": "low_accent",
+        "at": 228.1,
+        "gain_db": -8.5
       },
       {
         "preset": "footsteps",
@@ -1992,10 +4157,25 @@
         "dur": 2.0
       },
       {
+        "preset": "low_accent",
+        "at": 358.8,
+        "gain_db": -7.5
+      },
+      {
         "preset": "footsteps",
         "at": 367.02,
         "gain_db": -7,
         "dur": 2.0
+      },
+      {
+        "preset": "counter_tick",
+        "at": 387.36,
+        "gain_db": -6.0
+      },
+      {
+        "preset": "notification",
+        "at": 388.36,
+        "gain_db": -6.0
       },
       {
         "preset": "bank_ting",

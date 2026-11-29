@@ -1,0 +1,748 @@
+{
+  "c00": {
+    "ma": {
+      "blink": {
+        "image": "assets/c00_ma_blink.jpg",
+        "region": [
+          0.67,
+          0.331,
+          0.757,
+          0.411
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c00.jpg",
+        "closed_image": "assets/c00_ma_mouth_closed.jpg",
+        "open_image": "assets/c00_ma_mouth_open.jpg",
+        "round_image": "assets/c00_ma_mouth_round.jpg",
+        "region": [
+          0.675,
+          0.406,
+          0.747,
+          0.48
+        ]
+      }
+    }
+  },
+  "c02": {
+    "ah": {
+      "blink": {
+        "image": "assets/c02_ah_blink.jpg",
+        "region": [
+          0.277,
+          0.151,
+          0.361,
+          0.23
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c02.jpg",
+        "mid_image": "assets/c02_ah_mouth_mid.jpg",
+        "open_image": "assets/c02_ah_mouth_open.jpg",
+        "region": [
+          0.287,
+          0.216,
+          0.357,
+          0.287
+        ]
+      }
+    },
+    "ma": {
+      "blink": {
+        "image": "assets/c02_ma_blink.jpg",
+        "region": [
+          0.723,
+          0.258,
+          0.799,
+          0.339
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c02.jpg",
+        "mid_image": "assets/c02_ma_mouth_mid.jpg",
+        "open_image": "assets/c02_ma_mouth_open.jpg",
+        "region": [
+          0.725,
+          0.326,
+          0.793,
+          0.399
+        ]
+      }
+    }
+  },
+  "c04": {
+    "hanh": {
+      "blink": {
+        "image": "assets/c04_hanh_blink.jpg",
+        "region": [
+          0.333,
+          0.199,
+          0.399,
+          0.274
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c04.jpg",
+        "mid_image": "assets/c04_hanh_mouth_mid.jpg",
+        "open_image": "assets/c04_hanh_mouth_open.jpg",
+        "round_image": "assets/c04_hanh_mouth_round.jpg",
+        "region": [
+          0.335,
+          0.269,
+          0.397,
+          0.344
+        ]
+      }
+    },
+    "ma": {
+      "blink": {
+        "image": "assets/c04_ma_blink.jpg",
+        "region": [
+          0.657,
+          0.269,
+          0.727,
+          0.349
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c04.jpg",
+        "mid_image": "assets/c04_ma_mouth_mid.jpg",
+        "open_image": "assets/c04_ma_mouth_open.jpg",
+        "round_image": "assets/c04_ma_mouth_round.jpg",
+        "region": [
+          0.661,
+          0.339,
+          0.723,
+          0.411
+        ]
+      }
+    }
+  },
+  "c06": {
+    "hanh": {
+      "blink": {
+        "image": "assets/c06_hanh_blink.jpg",
+        "region": [
+          0.501,
+          0.232,
+          0.583,
+          0.321
+        ]
+      }
+    }
+  },
+  "c08": {
+    "ah": {
+      "blink": {
+        "image": "assets/c08_ah_blink.jpg",
+        "region": [
+          0.226,
+          0.186,
+          0.313,
+          0.27
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c08.jpg",
+        "closed_image": "assets/c08_ah_mouth_closed.jpg",
+        "open_image": "assets/c08_ah_mouth_open.jpg",
+        "round_image": "assets/c08_ah_mouth_round.jpg",
+        "region": [
+          0.227,
+          0.255,
+          0.316,
+          0.377
+        ]
+      }
+    }
+  },
+  "c09": {
+    "ah": {
+      "blink": {
+        "image": "assets/c09_ah_blink.jpg",
+        "region": [
+          0.189,
+          0.131,
+          0.273,
+          0.214
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c09.jpg",
+        "closed_image": "assets/c09_ah_mouth_closed.jpg",
+        "open_image": "assets/c09_ah_mouth_open.jpg",
+        "region": [
+          0.195,
+          0.203,
+          0.263,
+          0.283
+        ]
+      }
+    },
+    "ma": {
+      "blink": {
+        "image": "assets/c09_ma_blink.jpg",
+        "region": [
+          0.781,
+          0.258,
+          0.863,
+          0.339
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c09.jpg",
+        "mid_image": "assets/c09_ma_mouth_mid.jpg",
+        "open_image": "assets/c09_ma_mouth_open.jpg",
+        "region": [
+          0.789,
+          0.326,
+          0.859,
+          0.399
+        ]
+      }
+    }
+  },
+  "c10": {
+    "ah": {
+      "blink": {
+        "image": "assets/c10_ah_blink.jpg",
+        "region": [
+          0.304,
+          0.202,
+          0.392,
+          0.264
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c10.jpg",
+        "closed_image": "assets/c10_ah_mouth_closed.jpg",
+        "open_image": "assets/c10_ah_mouth_open.jpg",
+        "round_image": "assets/c10_ah_mouth_round.jpg",
+        "region": [
+          0.297,
+          0.217,
+          0.389,
+          0.371
+        ]
+      }
+    },
+    "ma": {
+      "blink": {
+        "image": "assets/c10_ma_blink.jpg",
+        "region": [
+          0.707,
+          0.276,
+          0.787,
+          0.366
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c10.jpg",
+        "mid_image": "assets/c10_ma_mouth_mid.jpg",
+        "open_image": "assets/c10_ma_mouth_open.jpg",
+        "round_image": "assets/c10_ma_mouth_round.jpg",
+        "region": [
+          0.712,
+          0.343,
+          0.806,
+          0.452
+        ]
+      }
+    }
+  },
+  "c11": {
+    "ma": {
+      "blink": {
+        "image": "assets/c11_ma_blink.jpg",
+        "region": [
+          0.338,
+          0.333,
+          0.424,
+          0.422
+        ]
+      }
+    },
+    "ah": {
+      "blink": {
+        "image": "assets/c11_ah_blink.jpg",
+        "region": [
+          0.613,
+          0.219,
+          0.694,
+          0.301
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c11.jpg",
+        "mid_image": "assets/c11_ah_mouth_mid.jpg",
+        "open_image": "assets/c11_ah_mouth_open.jpg",
+        "region": [
+          0.616,
+          0.227,
+          0.688,
+          0.379
+        ]
+      }
+    }
+  },
+  "c12": {
+    "ah": {
+      "blink": {
+        "image": "assets/c12_ah_blink.jpg",
+        "region": [
+          0.302,
+          0.255,
+          0.405,
+          0.345
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c12.jpg",
+        "mid_image": "assets/c12_ah_mouth_mid.jpg",
+        "open_image": "assets/c12_ah_mouth_open.jpg",
+        "round_image": "assets/c12_ah_mouth_round.jpg",
+        "region": [
+          0.319,
+          0.336,
+          0.418,
+          0.471
+        ]
+      }
+    },
+    "ch": {
+      "blink": {
+        "image": "assets/c12_ch_blink.jpg",
+        "region": [
+          0.656,
+          0.197,
+          0.773,
+          0.348
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c12.jpg",
+        "mid_image": "assets/c12_ch_mouth_mid.jpg",
+        "open_image": "assets/c12_ch_mouth_open.jpg",
+        "round_image": "assets/c12_ch_mouth_round.jpg",
+        "region": [
+          0.656,
+          0.284,
+          0.745,
+          0.422
+        ]
+      }
+    }
+  },
+  "c13": {
+    "ma": {
+      "blink": {
+        "image": "assets/c13_ma_blink.jpg",
+        "region": [
+          0.189,
+          0.341,
+          0.252,
+          0.404
+        ]
+      }
+    },
+    "ah": {
+      "blink": {
+        "image": "assets/c13_ah_blink.jpg",
+        "region": [
+          0.321,
+          0.205,
+          0.399,
+          0.285
+        ]
+      }
+    },
+    "cb": {
+      "blink": {
+        "image": "assets/c13_cb_blink.jpg",
+        "region": [
+          0.763,
+          0.243,
+          0.829,
+          0.321
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c13.jpg",
+        "closed_image": "assets/c13_cb_mouth_closed.jpg",
+        "open_image": "assets/c13_cb_mouth_open.jpg",
+        "region": [
+          0.763,
+          0.311,
+          0.827,
+          0.387
+        ]
+      }
+    }
+  },
+  "c14": {
+    "ah": {
+      "blink": {
+        "image": "assets/c14_ah_blink.jpg",
+        "region": [
+          0.231,
+          0.174,
+          0.33,
+          0.309
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c14.jpg",
+        "mid_image": "assets/c14_ah_mouth_mid.jpg",
+        "open_image": "assets/c14_ah_mouth_open.jpg",
+        "round_image": "assets/c14_ah_mouth_round.jpg",
+        "region": [
+          0.242,
+          0.242,
+          0.33,
+          0.381
+        ]
+      }
+    },
+    "hanh": {
+      "blink": {
+        "image": "assets/c14_hanh_blink.jpg",
+        "region": [
+          0.689,
+          0.341,
+          0.763,
+          0.462
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c14.jpg",
+        "closed_image": "assets/c14_hanh_mouth_closed.jpg",
+        "open_image": "assets/c14_hanh_mouth_open.jpg",
+        "round_image": "assets/c14_hanh_mouth_round.jpg",
+        "region": [
+          0.704,
+          0.436,
+          0.769,
+          0.537
+        ]
+      }
+    }
+  },
+  "c15": {
+    "ah": {
+      "blink": {
+        "image": "assets/c15_ah_blink.jpg",
+        "region": [
+          0.211,
+          0.218,
+          0.318,
+          0.327
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c15.jpg",
+        "mid_image": "assets/c15_ah_mouth_mid.jpg",
+        "open_image": "assets/c15_ah_mouth_open.jpg",
+        "round_image": "assets/c15_ah_mouth_round.jpg",
+        "region": [
+          0.223,
+          0.328,
+          0.309,
+          0.412
+        ]
+      }
+    },
+    "long": {
+      "blink": {
+        "image": "assets/c15_long_blink.jpg",
+        "region": [
+          0.709,
+          0.209,
+          0.807,
+          0.33
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c15.jpg",
+        "mid_image": "assets/c15_long_mouth_mid.jpg",
+        "open_image": "assets/c15_long_mouth_open.jpg",
+        "round_image": "assets/c15_long_mouth_round.jpg",
+        "region": [
+          0.708,
+          0.27,
+          0.789,
+          0.421
+        ]
+      }
+    }
+  },
+  "c18": {
+    "ah": {
+      "blink": {
+        "image": "assets/c18_ah_blink.jpg",
+        "region": [
+          0.36,
+          0.194,
+          0.437,
+          0.274
+        ]
+      }
+    },
+    "ch": {
+      "blink": {
+        "image": "assets/c18_ch_blink.jpg",
+        "region": [
+          0.641,
+          0.145,
+          0.734,
+          0.281
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c18.jpg",
+        "mid_image": "assets/c18_ch_mouth_mid.jpg",
+        "open_image": "assets/c18_ch_mouth_open.jpg",
+        "region": [
+          0.618,
+          0.215,
+          0.733,
+          0.343
+        ]
+      }
+    }
+  },
+  "c19": {
+    "ma": {
+      "blink": {
+        "image": "assets/c19_ma_blink.jpg",
+        "region": [
+          0.407,
+          0.327,
+          0.474,
+          0.407
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c19.jpg",
+        "mid_image": "assets/c19_ma_mouth_mid.jpg",
+        "open_image": "assets/c19_ma_mouth_open.jpg",
+        "region": [
+          0.399,
+          0.354,
+          0.474,
+          0.481
+        ]
+      }
+    },
+    "ah": {
+      "blink": {
+        "image": "assets/c19_ah_blink.jpg",
+        "region": [
+          0.663,
+          0.136,
+          0.747,
+          0.224
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c19.jpg",
+        "mid_image": "assets/c19_ah_mouth_mid.jpg",
+        "open_image": "assets/c19_ah_mouth_open.jpg",
+        "region": [
+          0.667,
+          0.211,
+          0.739,
+          0.292
+        ]
+      }
+    }
+  },
+  "c19b": {
+    "ma": {
+      "blink": {
+        "image": "assets/c19b_ma_blink.jpg",
+        "region": [
+          0.349,
+          0.303,
+          0.417,
+          0.387
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c19b.jpg",
+        "mid_image": "assets/c19b_ma_mouth_mid.jpg",
+        "open_image": "assets/c19b_ma_mouth_open.jpg",
+        "region": [
+          0.353,
+          0.379,
+          0.417,
+          0.457
+        ]
+      }
+    },
+    "ch": {
+      "blink": {
+        "image": "assets/c19b_ch_blink.jpg",
+        "region": [
+          0.589,
+          0.269,
+          0.659,
+          0.356
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c19b.jpg",
+        "mid_image": "assets/c19b_ch_mouth_mid.jpg",
+        "open_image": "assets/c19b_ch_mouth_open.jpg",
+        "region": [
+          0.593,
+          0.344,
+          0.655,
+          0.421
+        ]
+      }
+    },
+    "ah": {
+      "blink": {
+        "image": "assets/c19b_ah_blink.jpg",
+        "region": [
+          0.699,
+          0.156,
+          0.773,
+          0.245
+        ]
+      }
+    }
+  },
+  "c20": {
+    "ma": {
+      "blink": {
+        "image": "assets/c20_ma_blink.jpg",
+        "region": [
+          0.311,
+          0.249,
+          0.395,
+          0.342
+        ]
+      }
+    },
+    "ch": {
+      "blink": {
+        "image": "assets/c20_ch_blink.jpg",
+        "region": [
+          0.743,
+          0.251,
+          0.813,
+          0.335
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c20.jpg",
+        "mid_image": "assets/c20_ch_mouth_mid.jpg",
+        "open_image": "assets/c20_ch_mouth_open.jpg",
+        "region": [
+          0.747,
+          0.323,
+          0.807,
+          0.397
+        ]
+      }
+    }
+  },
+  "c21b": {
+    "tom": {
+      "blink": {
+        "image": "assets/c21b_tom_blink.jpg",
+        "region": [
+          0.269,
+          0.349,
+          0.381,
+          0.465
+        ]
+      },
+      "mouth": {
+        "default_state": "mid",
+        "mid_image": "assets/c21b.jpg",
+        "closed_image": "assets/c21b_tom_mouth_closed.jpg",
+        "open_image": "assets/c21b_tom_mouth_open.jpg",
+        "round_image": "assets/c21b_tom_mouth_round.jpg",
+        "region": [
+          0.309,
+          0.465,
+          0.381,
+          0.547
+        ]
+      }
+    },
+    "ma": {
+      "blink": {
+        "image": "assets/c21b_ma_blink.jpg",
+        "region": [
+          0.587,
+          0.246,
+          0.701,
+          0.356
+        ]
+      }
+    }
+  },
+  "c21c": {
+    "ma": {
+      "blink": {
+        "image": "assets/c21c_ma_blink.jpg",
+        "region": [
+          0.299,
+          0.249,
+          0.395,
+          0.344
+        ]
+      },
+      "mouth": {
+        "default_state": "closed",
+        "closed_image": "assets/c21c.jpg",
+        "mid_image": "assets/c21c_ma_mouth_mid.jpg",
+        "open_image": "assets/c21c_ma_mouth_open.jpg",
+        "region": [
+          0.307,
+          0.332,
+          0.389,
+          0.414
+        ]
+      }
+    },
+    "ch": {
+      "blink": {
+        "image": "assets/c21c_ch_blink.jpg",
+        "region": [
+          0.769,
+          0.258,
+          0.841,
+          0.345
+        ]
+      }
+    }
+  }
+}

@@ -5,7 +5,7 @@
   "title": "Sau khoản nợ cuối cùng",
   "gate": "GATE_6_PRODUCTION_RELEASE",
   "status": "PRODUCED_READY_FOR_PUBLISH",
-  "released_at": "2026-11-16T22:30:16.658985+07:00",
+  "released_at": "2026-11-29T10:49:12.396618+07:00",
   "master_video": {
     "path": "factory196/production/EP27/EP27_SauKhoanNoCuoiCung_450s.mp4",
     "mirror": "06_RENDERED_VIDEOS/EP27_SauKhoanNoCuoiCung_450s.mp4",
@@ -13,8 +13,8 @@
     "thumbnail_9x16": "factory196/production/EP27/EP27_Thumbnail_9x16.jpg",
     "thumbnail_16x9": "factory196/production/EP27/EP27_Thumbnail_16x9.jpg",
     "thumbnail_sec": 170.82,
-    "size_mb": 176.85,
-    "sha256": "8db228ded8c8908aceb74052c5e03cec9eac2683e0ded2fe7af6213a25e1302a"
+    "size_mb": 178.47,
+    "sha256": "c937bff6797f0d3cab3dba1527de2a4cb4a1587853366c83d1820dc3d824a4ce"
   },
   "youtube_upload": {
     "primary_title": "Ký Giấy 10 Triệu, Cầm Về 8 Triệu 6 – Chuyến Đi Lánh Nợ Bảy Năm Của Má | Bóc Trần Lừa Đảo",
