@@ -1,9 +1,9 @@
 # GÓI XUẤT BẢN YOUTUBE [factory196 · 16:9] – EP13: 10 giây đổi cả vũ trụ: Cú tặc lưỡi đặt cọc mùa lễ & đêm ác mộng đứng đường
 
 ## 📦 1. Các File Cần Dùng Khi Upload
-- **Video Master (MP4 16:9)**: [EP13_MuoiGiayDoiCaVuTru_241s.mp4](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_241s.mp4) (160.69 MB, SHA-256 `d87cc7ae92fd9e6d…`)
-- **Phụ đề chuẩn thời gian (SRT)**: [EP13_MuoiGiayDoiCaVuTru_241s.srt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_241s.srt)
-- **Thumbnail dọc (9:16 — mốc `133.7s`)**: [EP13_Thumbnail_9x16.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_Thumbnail_9x16.jpg)
+- **Video Master (MP4 16:9)**: [EP13_MuoiGiayDoiCaVuTru_242s.mp4](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_242s.mp4) (161.32 MB, SHA-256 `c42128754a6ce10e…`)
+- **Phụ đề chuẩn thời gian (SRT)**: [EP13_MuoiGiayDoiCaVuTru_242s.srt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_242s.srt)
+- **Thumbnail dọc (9:16 — mốc `134.2s`)**: [EP13_Thumbnail_9x16.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_Thumbnail_9x16.jpg)
 - **Thumbnail ngang (16:9)**: [EP13_Thumbnail_16x9.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_Thumbnail_16x9.jpg)
 - **Bộ file `.txt` sẵn sàng Copy–Paste nhanh**:
   - Tiêu đề: [1_TITLE.txt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/youtube_upload/1_TITLE.txt)
@@ -40,7 +40,7 @@ Nhưng tua ngược đúng 10 giây trước lúc bấm chuyển — đổi mộ
 1:02 Hồi 2 – 8 giờ tối không bắt máy, nỗi khổ phụ nữ & áp lực lái xe đêm
 1:57 Hồi 3 – Tai nạn rớt ví, mất sạch giấy tờ & địa ngục 11 giờ đêm
 2:48 Tua ngược 10 giây – Đổi một câu thôi!
-2:54 Hồi 4 – Phép thử gọi video 10 giây: Kẻ gian né cam vs. Chủ thật quay ngay
+2:55 Hồi 4 – Phép thử gọi video 10 giây: Kẻ gian né cam vs. Chủ thật quay ngay
 3:27 Hồi 5 – Phòng mát rượi, nắng sớm bình yên & 5 dấu hiệu nhớ kỹ
 
 Lưu ý: Tình huống trong phim được dựng lại nhằm mục đích cảnh báo cộng đồng. Nhân vật, địa điểm, số điện thoại, tài khoản và số liệu đều là hư cấu.

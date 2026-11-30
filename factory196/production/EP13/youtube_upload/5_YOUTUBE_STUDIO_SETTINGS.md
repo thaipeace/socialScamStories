@@ -1,9 +1,9 @@
 # HƯỚNG DẪN CÀI ĐẶT YOUTUBE STUDIO (EP13 · 16:9)
 
 ## 1. File tải lên (Upload files)
-- **File Video chính (16:9 MP4)**: [EP13_MuoiGiayDoiCaVuTru_241s.mp4](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_241s.mp4)
-- **File Phụ đề (SRT)**: [EP13_MuoiGiayDoiCaVuTru_241s.srt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_241s.srt)
-- **Ảnh Thumbnail 16:9**: [EP13_Thumbnail_16x9.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_Thumbnail_16x9.jpg) (mốc `133.7s`)
+- **File Video chính (16:9 MP4)**: [EP13_MuoiGiayDoiCaVuTru_242s.mp4](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_242s.mp4)
+- **File Phụ đề (SRT)**: [EP13_MuoiGiayDoiCaVuTru_242s.srt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_MuoiGiayDoiCaVuTru_242s.srt)
+- **Ảnh Thumbnail 16:9**: [EP13_Thumbnail_16x9.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_Thumbnail_16x9.jpg) (mốc `134.2s`)
 - **Ảnh Thumbnail 9:16**: [EP13_Thumbnail_9x16.jpg](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP13/EP13_Thumbnail_9x16.jpg)
 
 ## 2. Các ô nội dung Copy – Paste nhanh
@@ -20,5 +20,5 @@
 | **Altered content (Nội dung tổng hợp AI)** | **Yes** *(Có)* | Tuân thủ chính sách minh bạch AI của YouTube |
 | **Automatic chapters & concepts** | **Bật (Allow)** | Đã có sẵn mốc thời gian `00:00` trong Description |
 | **Category (Danh mục)** | `Education (Giáo dục)` | Phù hợp nội dung kỹ năng sống & cảnh báo lừa đảo |
-| **Video language (Ngôn ngữ)** | **Vietnamese (Tiếng Việt)** | Tối ưu phân phối người xem Việt Nam + nạp file `EP13_MuoiGiayDoiCaVuTru_241s.srt` |
+| **Video language (Ngôn ngữ)** | **Vietnamese (Tiếng Việt)** | Tối ưu phân phối người xem Việt Nam + nạp file `EP13_MuoiGiayDoiCaVuTru_242s.srt` |
 | **Visibility (Chế độ hiển thị)** | **Unlisted** → kiểm tra → **Public** | Kiểm tra âm thanh & phụ đề trước khi mở Public |

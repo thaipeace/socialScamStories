@@ -87,173 +87,177 @@ Giờ tám người ngủ đâu?!
 Dạ đêm lễ cháy sạch phòng từ chiều rồi anh ơi!
 
 23
-00:01:19,560 --> 00:01:23,150
-Ráng chút em, anh chạy qua cầu sang khu kia hỏi!
+00:01:19,560 --> 00:01:20,535
+Dạ cảm ơn chị!
 
 24
-00:01:24,480 --> 00:01:28,610
-Chạy vòng gần hai tiếng rồi con, lưng mẹ mỏi nhừ...
+00:01:20,535 --> 00:01:23,670
+Chắc phải chạy qua cầu sang khu kia kiếm thử!
 
 25
-00:01:29,050 --> 00:01:33,840
-Đàn ông sao cũng được, chớ phụ nữ đi cả ngày, chỗ vệ sinh còn không có!
+00:01:25,000 --> 00:01:29,130
+Chạy vòng gần hai tiếng rồi con, lưng mẹ mỏi nhừ...
 
 26
-00:01:34,280 --> 00:01:39,770
-Ba ơi con buồn ngủ quá, con mắc đi vệ sinh...
+00:01:29,570 --> 00:01:34,360
+Đàn ông sao cũng được, chớ phụ nữ đi cả ngày, chỗ vệ sinh còn không có!
 
 27
-00:01:41,800 --> 00:01:45,590
-Hơn chín giờ rồi anh... chạy tới đâu nữa?
+00:01:34,800 --> 00:01:40,290
+Ba ơi con buồn ngủ quá, con mắc đi vệ sinh...
 
 28
-00:01:46,030 --> 00:01:50,470
-Kiếm đại nhà nghỉ nhỏ nào đi con ơi...
+00:01:42,320 --> 00:01:46,110
+Hơn chín giờ rồi anh... chạy tới đâu nữa?
 
 29
-00:01:50,910 --> 00:01:53,510
-Để anh ráng chạy thêm đoạn nữa...
+00:01:46,550 --> 00:01:50,990
+Kiếm đại nhà nghỉ nhỏ nào đi con ơi...
 
 30
-00:01:53,510 --> 00:01:55,480
-đừng rối, anh đang lái...
+00:01:51,430 --> 00:01:54,030
+Để anh ráng chạy thêm đoạn nữa...
 
 31
-00:01:57,280 --> 00:01:58,655
-Chỗ này cũng hết!
+00:01:54,030 --> 00:01:56,000
+đừng rối, anh đang lái...
 
 32
-00:01:58,655 --> 00:02:00,920
-Lên xe lẹ đi, chạy tiếp coi!
+00:01:57,800 --> 00:01:59,175
+Chỗ này cũng hết!
 
 33
-00:02:03,820 --> 00:02:05,831
-Khoan... túi quần trống trơn!
+00:01:59,175 --> 00:02:01,440
+Lên xe lẹ đi, chạy tiếp coi!
 
 34
-00:02:05,831 --> 00:02:06,940
-Cái ví đâu rồi?!
+00:02:04,340 --> 00:02:06,351
+Khoan... túi quần trống trơn!
 
 35
-00:02:07,380 --> 00:02:09,890
-Trời đất ơi! Hồi nãy anh bỏ đâu?
+00:02:06,351 --> 00:02:07,460
+Cái ví đâu rồi?!
 
 36
-00:02:09,890 --> 00:02:10,910
-Coi trong xe!
+00:02:07,900 --> 00:02:10,410
+Trời đất ơi! Hồi nãy anh bỏ đâu?
 
 37
-00:02:12,540 --> 00:02:13,424
-Không có!
+00:02:10,410 --> 00:02:11,430
+Coi trong xe!
 
 38
-00:02:13,424 --> 00:02:17,943
-Tiền mặt cả chuyến, bằng lái, căn cước, thẻ...
+00:02:13,060 --> 00:02:13,944
+Không có!
 
 39
-00:02:17,943 --> 00:02:19,220
-mất sạch rồi!
+00:02:13,944 --> 00:02:18,463
+Tiền mặt cả chuyến, bằng lái, căn cước, thẻ...
 
 40
-00:02:19,660 --> 00:02:23,790
-Mất sạch lấy gì trả phòng, lấy gì chạy xe về anh?!
+00:02:18,463 --> 00:02:19,740
+mất sạch rồi!
 
 41
-00:02:24,230 --> 00:02:27,051
-Rớt chỗ nào trong mấy chỗ hỏi phòng hồi nãy?!
+00:02:20,180 --> 00:02:24,310
+Mất sạch lấy gì trả phòng, lấy gì chạy xe về anh?!
 
 42
-00:02:27,051 --> 00:02:28,180
-Quay xe kiếm liền!
+00:02:24,750 --> 00:02:27,571
+Rớt chỗ nào trong mấy chỗ hỏi phòng hồi nãy?!
 
 43
-00:02:29,880 --> 00:02:33,174
-Mười một giờ đêm bò ngoài đường kiếm ví...
+00:02:27,571 --> 00:02:28,700
+Quay xe kiếm liền!
 
 44
-00:02:33,174 --> 00:02:34,900
-không nổi chỗ vệ sinh!
+00:02:30,400 --> 00:02:33,694
+Mười một giờ đêm bò ngoài đường kiếm ví...
 
 45
-00:02:35,340 --> 00:02:40,640
-Thôi hai đứa đừng cãi nữa, càng rối thêm đó con...
+00:02:33,694 --> 00:02:35,420
+không nổi chỗ vệ sinh!
 
 46
-00:02:41,080 --> 00:02:42,329
-Anh xin lỗi...
+00:02:35,860 --> 00:02:41,160
+Thôi hai đứa đừng cãi nữa, càng rối thêm đó con...
 
 47
-00:02:42,329 --> 00:02:45,720
-lái cả đêm, mất ví, anh rối quá rồi...
+00:02:41,600 --> 00:02:42,849
+Anh xin lỗi...
 
 48
-00:02:49,320 --> 00:02:52,219
-Tua ngược đúng mười giây trước lúc bấm chuyển.
+00:02:42,849 --> 00:02:46,240
+lái cả đêm, mất ví, anh rối quá rồi...
 
 49
-00:02:52,219 --> 00:02:53,290
-Đổi một câu thôi!
+00:02:49,840 --> 00:02:52,739
+Tua ngược đúng mười giây trước lúc bấm chuyển.
 
 50
-00:02:54,740 --> 00:02:59,380
-Em bật gọi video mười giây quay sân với phòng cho dễ tìm đường, xong anh cọc liền!
+00:02:52,739 --> 00:02:53,810
+Đổi một câu thôi!
 
 51
-00:03:00,710 --> 00:03:02,647
-Dạ em đang bận, sóng yếu lắm!
+00:02:55,260 --> 00:02:59,900
+Em bật gọi video mười giây quay sân với phòng cho dễ tìm đường, xong anh cọc liền!
 
 52
-00:03:02,647 --> 00:03:05,052
-Em gửi clip sẵn nha, anh cọc sớm đi!
+00:03:01,230 --> 00:03:03,167
+Dạ em đang bận, sóng yếu lắm!
 
 53
-00:03:05,490 --> 00:03:07,960
-Nhận cọc mà sợ quay mười giây?
+00:03:03,167 --> 00:03:05,572
+Em gửi clip sẵn nha, anh cọc sớm đi!
 
 54
-00:03:07,960 --> 00:03:10,760
-Đòi gửi clip sẵn là lừa! Tắt liền!
+00:03:06,010 --> 00:03:08,480
+Nhận cọc mà sợ quay mười giây?
 
 55
-00:03:11,200 --> 00:03:13,157
-Chủ thật ai chê tiền cọc!
+00:03:08,480 --> 00:03:11,280
+Đòi gửi clip sẵn là lừa! Tắt liền!
 
 56
-00:03:13,157 --> 00:03:14,800
-Tắt máy gọi chỗ khác!
+00:03:11,720 --> 00:03:13,677
+Chủ thật ai chê tiền cọc!
 
 57
-00:03:16,130 --> 00:03:19,804
-Đây nè con, chú vẫy tay ngay sân đậu xe tám chỗ đây!
+00:03:13,677 --> 00:03:15,320
+Tắt máy gọi chỗ khác!
 
 58
-00:03:19,804 --> 00:03:21,782
-Phòng sạch rồi, tới chú đón!
+00:03:16,650 --> 00:03:20,324
+Đây nè con, chú vẫy tay ngay sân đậu xe tám chỗ đây!
 
 59
-00:03:22,220 --> 00:03:25,170
-Dạ thấy rõ chú với sân rồi, con cọc liền nha!
+00:03:20,324 --> 00:03:22,302
+Phòng sạch rồi, tới chú đón!
 
 60
-00:03:27,570 --> 00:03:30,369
-Tắm xong nằm máy lạnh mát rượi...
+00:03:22,740 --> 00:03:25,690
+Dạ thấy rõ chú với sân rồi, con cọc liền nha!
 
 61
-00:03:30,369 --> 00:03:31,980
-sướng thiệt anh ơi!
+00:03:28,090 --> 00:03:30,889
+Tắm xong nằm máy lạnh mát rượi...
 
 62
-00:03:32,420 --> 00:03:36,720
-Nhờ chậm mười giây mà cả nhà ngủ ngon tới sáng!
+00:03:30,889 --> 00:03:32,500
+sướng thiệt anh ơi!
 
 63
-00:03:38,920 --> 00:03:43,170
-Vui quá ba ơi! Ăn xong mình đi chơi lễ nha!
+00:03:32,940 --> 00:03:37,240
+Nhờ chậm mười giây mà cả nhà ngủ ngon tới sáng!
 
 64
-00:03:45,270 --> 00:03:47,462
-Ngoài đời không có nút tua lại.
+00:03:39,440 --> 00:03:43,690
+Vui quá ba ơi! Ăn xong mình đi chơi lễ nha!
 
 65
-00:03:47,462 --> 00:03:51,350
+00:03:45,790 --> 00:03:47,982
+Ngoài đời không có nút tua lại.
+
+66
+00:03:47,982 --> 00:03:51,870
 Đừng đánh cược chuyến đi cả nhà để tiết kiệm mười giây!

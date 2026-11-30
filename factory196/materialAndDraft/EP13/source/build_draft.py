@@ -244,7 +244,7 @@ SCENE_LINES: list[tuple[str, list[tuple[str, str, str, str, dict]]]] = [
     ]),
     ("s07_nha_nghi_nho_chay_phong", [
         ("l13", "chi_tu", "Dạ đêm lễ cháy sạch phòng từ chiều rồi anh ơi!", "chi_tu_reception", {}),
-        ("l14", "anh_hai", "Ráng chút em, anh chạy qua cầu sang khu kia hỏi!", "anh_hai_stressed", {}),
+        ("l14", "anh_hai", "Dạ cảm ơn chị! Chắc phải chạy qua cầu sang khu kia kiếm thử!", "anh_hai_stressed", {}),
     ]),
     ("s08_noi_kho_phu_nu_trong_xe", [
         ("l15", "co_tu", "Chạy vòng gần hai tiếng rồi con, lưng mẹ mỏi nhừ...", "co_tu_tired", {}),
@@ -389,12 +389,12 @@ def build() -> dict:
         return ln_bounds[lid]
 
     def make_blink(img: str, roi_key: str, s: float, e: float, off: float = 1.4, step: float = 3.2,
-                   layer: str | None = None, region_space: str | None = None) -> dict:
+                   layer: str | None = None, region_space: str | None = None, feather: float = 0.008) -> dict:
         fx = {
             "type": "eye_blink",
             "image": img,
             "region": rois[roi_key],
-            "feather": 0.008,
+            "feather": feather,
             "times": blink_times(s, e, off, step),
             "close_dur": 0.055,
             "hold_dur": 0.045,
@@ -407,13 +407,14 @@ def build() -> dict:
         return fx
 
     def make_mouth(speaker: str, line_ids: list[str], roi_key: str, base_img: str, closed_img: str, open_img: str,
-                   round_img: str | None = None, layer: str | None = None, region_space: str | None = None) -> dict:
+                   round_img: str | None = None, layer: str | None = None, region_space: str | None = None,
+                   feather: float = 0.008) -> dict:
         fx = {
             "type": "mouth_sync",
             "speaker": speaker,
             "line_ids": line_ids,
             "region": rois[roi_key],
-            "feather": 0.008,
+            "feather": feather,
             "closed_image": closed_img,
             "mid_image": base_img,
             "open_image": open_img,
@@ -584,11 +585,11 @@ def build() -> dict:
             "detail_fx": [
                 {"type": "ambient_particles", "count": 16, "opacity": 0.22, "color": [255, 232, 185], "drift_dir": "float"},
                 make_blink("assets/s05b_anhhai_blink.jpg", "s05b_anhhai_eye", s05b_s, s05b_e, 1.2, 3.0),
-                make_mouth("anh_hai", ["l10b"], "s05b_anhhai_mouth", "assets/s05b.jpg", "assets/s05b_anhhai_mouth_closed.jpg", "assets/s05b_anhhai_mouth_open.jpg"),
+                make_mouth("anh_hai", ["l10b"], "s05b_anhhai_mouth", "assets/s05b_anhhai_mouth_mid.jpg", "assets/s05b_anhhai_mouth_closed.jpg", "assets/s05b_anhhai_mouth_open.jpg", feather=0.003),
                 make_blink("assets/s05b_betom_blink.jpg", "s05b_betom_eye", s05b_s, s05b_e, 1.8, 2.9),
-                make_mouth("be_tom", ["l10c"], "s05b_betom_mouth", "assets/s05b.jpg", "assets/s05b_betom_mouth_closed.jpg", "assets/s05b_betom_mouth_open.jpg"),
+                make_mouth("be_tom", ["l10c"], "s05b_betom_mouth", "assets/s05b_betom_mouth_mid.jpg", "assets/s05b_betom_mouth_closed.jpg", "assets/s05b_betom_mouth_open.jpg", feather=0.0025),
                 make_blink("assets/s05b_chihai_blink.jpg", "s05b_chihai_eye", s05b_s, s05b_e, 2.4, 3.1),
-                make_mouth("chi_hai", ["l10d"], "s05b_chihai_mouth", "assets/s05b.jpg", "assets/s05b_chihai_mouth_closed.jpg", "assets/s05b_chihai_mouth_open.jpg"),
+                make_mouth("chi_hai", ["l10d"], "s05b_chihai_mouth", "assets/s05b_chihai_mouth_mid.jpg", "assets/s05b_chihai_mouth_closed.jpg", "assets/s05b_chihai_mouth_open.jpg", feather=0.003),
                 {"type": "color_mood", "mood": "warm_daily", "strength": 0.22, "vignette": 0.06, "grain": 0.0},
             ],
             "transition_in": {"type": "dissolve", "dur": 0.30},
@@ -929,13 +930,13 @@ def build() -> dict:
             },
             "detail_fx": [
                 {"type": "ambient_particles", "count": 16, "opacity": 0.22, "color": [255, 244, 210], "drift_dir": "float"},
-                make_blink("assets/s16_chihai_blink.jpg", "s16_chihai_eye", s16_s, s16_e, 1.2, 3.2, layer="fg"),
-                make_mouth("chi_hai", ["l32"], "s16_chihai_mouth", "assets/s16.jpg", "assets/s16_chihai_mouth_closed.jpg", "assets/s16_chihai_mouth_open.jpg", round_img="assets/s16_chihai_mouth_round.jpg", layer="fg"),
-                make_blink("assets/s16_cotu_blink.jpg", "s16_cotu_eye", s16_s, s16_e, 2.2, 3.3, layer="fg"),
-                make_mouth("co_tu", ["l33"], "s16_cotu_mouth", "assets/s16.jpg", "assets/s16_cotu_mouth_closed.jpg", "assets/s16_cotu_mouth_open.jpg", layer="fg"),
+                make_blink("assets/s16_chihai_blink.jpg", "s16_chihai_eye", s16_s, s16_e, 1.2, 3.2, layer="fg", feather=0.004),
+                make_mouth("chi_hai", ["l32"], "s16_chihai_mouth", "assets/s16.jpg", "assets/s16_chihai_mouth_closed.jpg", "assets/s16_chihai_mouth_open.jpg", round_img="assets/s16_chihai_mouth_round.jpg", layer="fg", feather=0.0025),
+                make_blink("assets/s16_cotu_blink.jpg", "s16_cotu_eye", s16_s, s16_e, 2.2, 3.3, layer="fg", feather=0.005),
+                make_mouth("co_tu", ["l33"], "s16_cotu_mouth", "assets/s16.jpg", "assets/s16_cotu_mouth_closed.jpg", "assets/s16_cotu_mouth_open.jpg", layer="fg", feather=0.003),
                 {"type": "color_mood", "mood": "warm_daily", "strength": 0.22, "vignette": 0.06, "grain": 0.0},
             ],
-            "transition_in": {"type": "luma_wipe", "dur": 0.38},
+            "transition_in": {"type": "dissolve", "dur": 0.40},
         },
         {
             "id": "s17_nang_som_an_dac_san",
@@ -1032,7 +1033,7 @@ def build() -> dict:
         "episode_id": "EP13",
         "slug": "MuoiGiayDoiCaVuTru",
         "title": "10 giây đổi cả vũ trụ: Cú tặc lưỡi đặt cọc mùa lễ & đêm ác mộng đứng đường",
-        "version": "v2-level3-real-tts-staging" if has_real_tts else "v2-level3-draft",
+        "version": "v3-level3-real-tts-staging" if has_real_tts else "v3-level3-draft",
         "scam_family": "VAR-COM-02b",
         "motion_upgrade": "level3",
         "duration_sec": total_dur,

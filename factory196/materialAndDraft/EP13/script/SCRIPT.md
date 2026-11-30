@@ -42,7 +42,7 @@
   - `l12` (`chi_hai` · 13 từ): *"Tám giờ rồi! Bị lừa rồi anh ơi! Giờ tám người ngủ đâu?!"*
 - **`s07_nha_nghi_nho_chay_phong`** *(Quầy lễ tân nhà nghỉ nhỏ miền Tây báo cháy phòng)*:
   - `l13` (`chi_tu` · 12 từ): *"Dạ đêm lễ cháy sạch phòng từ chiều rồi anh ơi!"*
-  - `l14` (`anh_hai` · 11 từ): *"Ráng chút em, anh chạy qua cầu sang khu kia hỏi!"*
+  - `l14` (`anh_hai` · 14 từ): *"Dạ cảm ơn chị! Chắc phải chạy qua cầu sang khu kia kiếm thử!"*
 - **`s08_noi_kho_phu_nu_trong_xe`** *(Bên trong xe 8 chỗ đêm tối — Mẹ đau lưng, phụ nữ không có chỗ vệ sinh, con nhỏ khóc)*:
   - `l15` (`co_tu` · 11 từ): *"Chạy vòng gần hai tiếng rồi con, lưng mẹ mỏi nhừ..."*
   - `l16` (`chi_hai` · 16 từ): *"Đàn ông sao cũng được, chớ phụ nữ đi cả ngày, chỗ vệ sinh còn không có!"*
