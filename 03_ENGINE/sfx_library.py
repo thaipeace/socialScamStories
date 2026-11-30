@@ -463,6 +463,60 @@ def fx_counter_tick(dur: float = 0.14, seed: int = 47) -> np.ndarray:
     return normalize_to_dbfs(fade_in_out(stereo_pan(tone + click, 0.0), 0.002, 0.02), -10.5)
 
 
+def fx_tape_rewind(dur: float = 1.45, seed: int = 48) -> np.ndarray:
+    """Tiếng tua băng ngược điện ảnh (cassette/VHS rewind + snap stop) cho cú giật ngược thời gian."""
+    rng = np.random.default_rng(seed)
+    n = max(512, int(SR * dur))
+    tt = _t(n)
+    u = np.clip(tt / max(dur, 1e-3), 0.0, 1.0)
+    # Rapid reverse-pitched warble + tape motor zip
+    motor_f = 520.0 + 2600.0 * (u ** 0.75) * (1.0 - 0.18 * u) + 480.0 * np.sin(2 * np.pi * 24.0 * tt)
+    motor = (
+        np.sin(2 * np.pi * np.cumsum(motor_f) / SR) * 0.48
+        + np.sin(2 * np.pi * np.cumsum(motor_f * 1.97) / SR) * 0.24
+    )
+    # Reverse voice-like chirps (fast upward pitch-grains mimicking reversed tape)
+    chirps = np.zeros(n)
+    tcur = 0.04
+    while tcur < dur - 0.16:
+        glen = rng.uniform(0.045, 0.095)
+        idx = int(tcur * SR)
+        ln = min(n - idx, int(glen * SR))
+        if ln > 32:
+            gt = _t(ln)
+            gu = gt / max(glen, 1e-3)
+            f0 = rng.uniform(650.0, 1500.0)
+            f1 = f0 * rng.uniform(1.8, 3.1)
+            gf = f0 + (f1 - f0) * (gu ** 1.4)
+            grain = np.sin(2 * np.pi * np.cumsum(gf) / SR) * np.sin(np.pi * gu)
+            chirps[idx: idx + ln] += grain * rng.uniform(0.35, 0.75)
+        tcur += glen * rng.uniform(0.65, 0.92)
+    # Tape hiss + rapid flutter
+    flutter = 0.60 + 0.40 * np.sin(2 * np.pi * 38.0 * tt)
+    hiss = fft_bandpass(pink_noise(n, rng), 1100, 7600) * flutter * 0.55
+    body_env = np.sin(np.pi * np.clip((u - 0.02) / 0.88, 0.0, 1.0)) ** 0.55
+    body = (motor + chirps + hiss) * body_env
+
+    # Mechanical start click + sharp stop snap-thump near the end
+    clicks = np.zeros(n)
+    for t0, amp, f_lo, f_hi in [(0.005, 0.75, 1400, 6200), (max(0.08, dur - 0.10), 1.0, 900, 5800)]:
+        idx = int(t0 * SR)
+        ln = min(n - idx, int(0.06 * SR))
+        if ln > 16:
+            ct = _t(ln)
+            clicks[idx: idx + ln] += (
+                fft_bandpass(rng.standard_normal(ln), f_lo, f_hi) * np.exp(-ct * 140.0) * 0.85
+                + np.sin(2 * np.pi * 92.0 * ct) * np.exp(-ct * 42.0) * 0.65
+            ) * amp
+
+    # Pan sweep L -> R during rewind
+    pan = -0.45 + 0.90 * u
+    left = body * np.cos((pan + 1.0) * np.pi / 4.0) + clicks * 0.7
+    right = body * np.sin((pan + 1.0) * np.pi / 4.0) + clicks * 0.7
+    st = add_reverb(np.column_stack([left, right]), wet=0.14, rt60=0.35, seed=seed)
+    return normalize_to_dbfs(fade_in_out(st, 0.004, 0.045), -6.5)
+
+
 # ============================================================================
 # LAYER 3 – BGM (nhạc nền)
 # ============================================================================
@@ -636,6 +690,7 @@ FOLEY: dict[str, Callable[..., np.ndarray]] = {
     "whistle": fx_whistle,
     "school_bell": fx_school_bell,
     "chapter_sting": fx_chapter_sting,
+    "tape_rewind": fx_tape_rewind,
 }
 
 BGM: dict[str, Callable[..., np.ndarray]] = {
@@ -652,6 +707,7 @@ FOLEY_DEFAULT_DUR = {
     "marker_draw": 0.48, "counter_tick": 0.14,
     "door_knock": 1.2, "footsteps": 2.0, "heartbeat": 4.0, "impact": 2.0, "riser": 3.0,
     "glitch": 0.9, "call_end": 1.6, "whistle": 1.6, "school_bell": 3.0, "chapter_sting": 2.2,
+    "tape_rewind": 1.45,
 }
 
 

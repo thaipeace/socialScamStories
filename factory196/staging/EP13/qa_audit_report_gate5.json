@@ -1,0 +1,189 @@
+{
+  "episode_id": "EP13",
+  "factory": "factory196",
+  "gate": "GATE_5_RENDER_AND_QA",
+  "staging_mp4_path": "factory196/staging/EP13/EP13_MuoiGiayDoiCaVuTru_241s_staging.mp4",
+  "file_size_mb": 160.69,
+  "stream_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "241.000000",
+      "size": "168495416"
+    }
+  },
+  "all_8_points_passed": true,
+  "checklist": [
+    {
+      "id": 1,
+      "name": "Không định danh người / tổ chức / số thật",
+      "status": "PASS",
+      "evidence": "Cấm cứng: 0; cảnh báo: 0; SĐT: 0; URL: 0; dãy số TK: 0"
+    },
+    {
+      "id": 2,
+      "name": "Không hướng dẫn thủ đoạn chi tiết (chỉ bóc trần cơ chế tâm lý & dấu hiệu)",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chu kenh. Duyet Staging v2-level3-real-tts-staging (241.0s, 23 canh, 43 cau, 4x 2.5D, 37 blink, 33 mouth_sync, 2 split_screen)"
+    },
+    {
+      "id": 3,
+      "name": "Sạch từ khóa thuật toán (ASR/OCR/metadata)",
+      "status": "PASS",
+      "evidence": "Cấm cứng: 0; cảnh báo: 0"
+    },
+    {
+      "id": 4,
+      "name": "Hình ảnh & chuyển động an toàn: không logo/giao diện/sắc phục thật, không máu me, motion mượt đúng nhịp & giữ continuity (QC 11 điểm)",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chu kenh. Duyet Staging v2-level3-real-tts-staging (241.0s, 23 canh, 43 cau, 4x 2.5D, 37 blink, 33 mouth_sync, 2 split_screen)"
+    },
+    {
+      "id": 5,
+      "name": "Tôn trọng nạn nhân, không kỳ thị vùng miền / dân tộc / nghề nghiệp / tuổi tác",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chu kenh. Duyet Staging v2-level3-real-tts-staging (241.0s, 23 canh, 43 cau, 4x 2.5D, 37 blink, 33 mouth_sync, 2 split_screen)"
+    },
+    {
+      "id": 6,
+      "name": "Âm thanh: thoại rõ, master đúng chuẩn, đã nghe duyệt",
+      "status": "PASS",
+      "evidence": "Master peak -1.13 dBFS / 241.0s; thoại vừa cửa sổ: True; đã nghe duyệt: True"
+    },
+    {
+      "id": 7,
+      "name": "Safe Zone (16:9) + Disclaimer + Thẻ Dấu hiệu nhận biết",
+      "status": "PASS",
+      "evidence": "Overlay trong Safe Zone: True; disclaimer: 1; thẻ dấu hiệu: 5 ý"
+    },
+    {
+      "id": 8,
+      "name": "Nhịp & Hook",
+      "status": "PASS",
+      "evidence": "Hook bắt đầu 0.45s; thời lượng 241.0s (file 241.00s)"
+    }
+  ],
+  "motion_qc": {
+    "motion_version": "level3",
+    "hardware_profile": "dual16gb_cpu_l480",
+    "is_level2": true,
+    "is_level3": true,
+    "effective_level_counts": {
+      "A": 2,
+      "B": 4,
+      "C": 17,
+      "D": 0
+    },
+    "declared_level_counts": {
+      "A": 2,
+      "B": 4,
+      "C": 17,
+      "D": 0
+    },
+    "feature_counts": {
+      "parallax_scenes": 4,
+      "breathing_layers": 5,
+      "rack_focus_layers": 4,
+      "head_tilt_layers": 3,
+      "split_screen_scenes": 2,
+      "eye_blink": 37,
+      "mouth_sync": 33,
+      "mouth_sync_4state": 2,
+      "eye_gaze": 0,
+      "expr_swap": 0,
+      "l2_detail_fx": 9,
+      "l3_fx": 43,
+      "l3_transitions": 8
+    },
+    "min_requirements": {
+      "parallax_scenes": 1,
+      "breathing_layers": 1,
+      "eye_blink": 3,
+      "mouth_sync": 3
+    },
+    "l3_feature_total": 62,
+    "stage_checks": {
+      "check1": {
+        "status": "PASS"
+      },
+      "check2": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      },
+      "check3": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      }
+    },
+    "waivers_used": {},
+    "stale_signoff_reasons": {},
+    "fingerprint": {
+      "episode_version": "v2-level3-real-tts-staging",
+      "motion_upgrade": "level3",
+      "config_sha256": "fd7c4b88d8e9ec96",
+      "timeline_mtime": 1796008036.45
+    },
+    "has_highlights": true,
+    "zoom_repetition_streaks": [],
+    "shake_scenes": 3,
+    "fallbacks": [],
+    "sfx_sync": {
+      "synced": [
+        "s02_hook_freeze:detail_reveal@11.70s",
+        "s02_hook_freeze:red_circle_draw@12.05s",
+        "s02_hook_freeze:chromatic_pulse@10.97s",
+        "s04_moi_nhu_cau_lon:screen_glow@26.49s",
+        "s05_tac_luoi_chuyen_coc:detail_reveal@48.14s",
+        "s06_tam_gio_toi_chan_lien_lac:shake@65.60s",
+        "s06_tam_gio_toi_chan_lien_lac:detail_reveal@65.60s",
+        "s06_tam_gio_toi_chan_lien_lac:red_circle_draw@65.75s",
+        "s06_tam_gio_toi_chan_lien_lac:chromatic_pulse@65.60s",
+        "s08b_ap_luc_lai_xe_dem:chromatic_pulse@101.00s",
+        "s09_tai_nan_rot_vi:detail_reveal@121.17s",
+        "s09_tai_nan_rot_vi:red_circle_draw@121.35s",
+        "s10_phat_hien_mat_vi:shake@124.12s",
+        "s10_phat_hien_mat_vi:chromatic_pulse@124.12s",
+        "s10b_kinh_hoang_luc_xe:shake@132.79s",
+        "s10b_kinh_hoang_luc_xe:chromatic_pulse@132.79s",
+        "s12_tua_nguoc_thoi_gian:chromatic_pulse@167.82s",
+        "s12_tua_nguoc_thoi_gian:detail_reveal@168.87s",
+        "s14_ke_gian_ne_cam_lo_duoi:panel0:screen_glow@180.16s",
+        "s14_ke_gian_ne_cam_lo_duoi:red_circle_draw@190.84s",
+        "s15_chu_that_vay_tay_quay_phong:panel1:detail_reveal@198.13s",
+        "s18_do_hoa_chot_hai_vu_tru:red_circle_draw@225.22s",
+        "s18_do_hoa_chot_hai_vu_tru:detail_reveal@226.77s",
+        "s18_do_hoa_chot_hai_vu_tru:highlighter_sweep@227.02s"
+      ],
+      "unsynced": []
+    },
+    "errors": [],
+    "warnings": [],
+    "point4_human_signed": true,
+    "render_stats": {
+      "hardware_profile": "dual16gb_cpu_l480",
+      "encoder": "libx264",
+      "workers": 4,
+      "has_cv2": true,
+      "elapsed_sec": 135.54,
+      "effective_fps": 53.3
+    }
+  }
+}

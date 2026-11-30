@@ -1,0 +1,3688 @@
+{
+  "episode_id": "EP13",
+  "slug": "MuoiGiayDoiCaVuTru",
+  "title": "10 giây đổi cả vũ trụ: Cú tặc lưỡi đặt cọc mùa lễ & đêm ác mộng đứng đường",
+  "version": "v2-level3-real-tts-staging",
+  "scam_family": "VAR-COM-02b",
+  "motion_upgrade": "level3",
+  "duration_sec": 241.0,
+  "branding": {
+    "series_name": "TÈO CẢNH GIÁC · HỒ SƠ CHUYÊN SÂU"
+  },
+  "hook": {
+    "kicker": "ĐẶT CỌC PHÒNG MÙA LỄ",
+    "title": "Mất 2 triệu cọc chưa phải đau nhất!",
+    "start": 0.45,
+    "end": 5.0
+  },
+  "chapters": [
+    {
+      "kicker": "HỒI 1 · VŨ TRỤ 1",
+      "title": "Chuyến đi cả năm & Cú tặc lưỡi 2 triệu",
+      "start": 15.92,
+      "end": 19.12
+    },
+    {
+      "kicker": "HỒI 2 · VŨ TRỤ 1",
+      "title": "8 giờ tối không bắt máy & Áp lực lái xe đêm",
+      "start": 62.3,
+      "end": 65.5
+    },
+    {
+      "kicker": "HỒI 3 · VŨ TRỤ 1",
+      "title": "Rớt ví mất sạch giấy tờ & Đêm quay vòng tìm kiếm",
+      "start": 116.63,
+      "end": 119.83
+    },
+    {
+      "kicker": "HỒI 4 · VŨ TRỤ 2",
+      "title": "Tua ngược 10 giây: Phép thử lọc kẻ gian",
+      "start": 174.19,
+      "end": 177.39
+    },
+    {
+      "kicker": "HỒI 5 · VŨ TRỤ 2",
+      "title": "Phòng mát rượi & An toàn cả chuyến đi",
+      "start": 206.62,
+      "end": 209.82
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01_hook_tim_vi",
+      "image": "assets/s01.jpg",
+      "start": 0.0,
+      "end": 10.85,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Hook 11h đêm đường hẹp ven kênh miền Tây: Anh Hai soi đèn pin kiếm ví + Chị Hai tựa xe 8 chỗ bật hazard + Living-Char",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.48,
+            0.5
+          ],
+          [
+            0.51,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.2,
+          "repeat": 2
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s01_chihai_blink.jpg",
+          "region": [
+            0.485,
+            0.295,
+            0.53,
+            0.328
+          ],
+          "feather": 0.008,
+          "times": [
+            1.2,
+            4.3,
+            7.4
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l01"
+          ],
+          "region": [
+            0.495,
+            0.33,
+            0.528,
+            0.356
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s01_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s01.jpg",
+          "open_image": "assets/s01_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s01_anhhai_blink.jpg",
+          "region": [
+            0.698,
+            0.468,
+            0.744,
+            0.502
+          ],
+          "feather": 0.008,
+          "times": [
+            2.0,
+            5.3,
+            8.6
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l02"
+          ],
+          "region": [
+            0.704,
+            0.512,
+            0.74,
+            0.542
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s01_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s01.jpg",
+          "open_image": "assets/s01_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.24,
+          "vignette": 0.2,
+          "grain": 0.008
+        }
+      ]
+    },
+    {
+      "id": "s02_hook_freeze",
+      "image": "assets/s02.jpg",
+      "start": 10.85,
+      "end": 15.92,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Chia đôi đối lập hậu quả vs cú bấm 10 giây + detail_reveal + red_circle_draw + chromatic_pulse",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.02
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s02_reveal.jpg",
+          "at": 11.7,
+          "dur": 0.45
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.06,
+            0.14,
+            0.46,
+            0.92
+          ],
+          "at": 12.05,
+          "dur": 0.52,
+          "end": 15.77,
+          "style": "box"
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 10.97,
+          "dur": 0.45,
+          "strength": 0.55
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.2,
+          "vignette": 0.16,
+          "grain": 0.006
+        }
+      ],
+      "transition_in": {
+        "type": "flash_white",
+        "dur": 0.28
+      }
+    },
+    {
+      "id": "s03_khoi_hanh_hao_huc",
+      "image": "assets/s03.jpg",
+      "start": 15.92,
+      "end": 26.49,
+      "beat_type": "normal",
+      "motion_level": "C",
+      "motion_intent": "Hồi 1 sân nhà nắng sáng: bà ngoại Cô Tư và cháu Bé Tom chuẩn bị cùng đại gia đình 8 người lên xe MPV 8 chỗ + Living-Char",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.06,
+          1.06
+        ],
+        "focus": [
+          [
+            0.46,
+            0.5
+          ],
+          [
+            0.54,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 18,
+          "opacity": 0.24,
+          "color": [
+            255,
+            240,
+            200
+          ],
+          "drift_dir": "float"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s03_cotu_blink.jpg",
+          "region": [
+            0.232,
+            0.232,
+            0.296,
+            0.278
+          ],
+          "feather": 0.008,
+          "times": [
+            17.12,
+            20.12,
+            23.12
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l04"
+          ],
+          "region": [
+            0.23,
+            0.305,
+            0.285,
+            0.348
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s03_cotu_mouth_closed.jpg",
+          "mid_image": "assets/s03.jpg",
+          "open_image": "assets/s03_cotu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s03_betom_blink.jpg",
+          "region": [
+            0.346,
+            0.56,
+            0.404,
+            0.608
+          ],
+          "feather": 0.008,
+          "times": [
+            17.92,
+            20.82,
+            23.72
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_tom",
+          "line_ids": [
+            "l05"
+          ],
+          "region": [
+            0.354,
+            0.618,
+            0.402,
+            0.658
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s03_betom_mouth_closed.jpg",
+          "mid_image": "assets/s03.jpg",
+          "open_image": "assets/s03_betom_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.18,
+          "vignette": 0.06,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "flash_white",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s04_moi_nhu_cau_lon",
+      "image": "assets/s04.jpg",
+      "start": 26.49,
+      "end": 36.29,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #1 quán nước dừng chân ven cầu lớn sông rộng miền Tây: Rack Focus + Breathing Anh Hai + phone_waveform + screen_glow",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.05,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.04,
+          1.07
+        ],
+        "shift_x": [
+          -12.0,
+          12.0
+        ],
+        "shift_y": [
+          0.0,
+          -2.0
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.86,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s04_bg.jpg",
+            "depth": 0.38,
+            "blur_from": 0.6,
+            "blur_to": 3.8,
+            "blur_at": 27.49,
+            "blur_dur": 2.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s04_fg.png",
+            "depth": 1.24,
+            "breathe_y": 2.0,
+            "breathe_period": 3.6,
+            "head_tilt_deg": 0.7,
+            "head_pivot": [
+              0.52,
+              0.68
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "phone_waveform",
+          "speaker": "ke_ngot_ngao_nu",
+          "line_ids": [
+            "l06",
+            "l07"
+          ],
+          "pos": [
+            0.18,
+            0.24
+          ],
+          "size": [
+            0.22,
+            0.08
+          ],
+          "color": [
+            255,
+            130,
+            165
+          ],
+          "label": "TƯ VẤN ĐẶT PHÒNG"
+        },
+        {
+          "type": "screen_glow",
+          "region": [
+            0.37,
+            0.51,
+            0.44,
+            0.69
+          ],
+          "color": [
+            125,
+            200,
+            255
+          ],
+          "intensity": 0.22
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s04_anhhai_blink.jpg",
+          "region": [
+            0.476,
+            0.455,
+            0.532,
+            0.498
+          ],
+          "feather": 0.008,
+          "times": [
+            27.89,
+            31.09,
+            34.29
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.16,
+          "vignette": 0.08,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s05_tac_luoi_chuyen_coc",
+      "image": "assets/s05.jpg",
+      "start": 36.29,
+      "end": 49.37,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Quán nước cầu lớn: Chị Hai nhắc nhẹ, Anh Hai cậy kinh nghiệm bấm chuyển cọc 2 triệu + detail_reveal + Living-Char",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.49
+          ],
+          [
+            0.54,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s05_reveal.jpg",
+          "at": 48.14,
+          "dur": 0.35
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s05_chihai_blink.jpg",
+          "region": [
+            0.382,
+            0.338,
+            0.452,
+            0.382
+          ],
+          "feather": 0.008,
+          "times": [
+            37.49,
+            40.59,
+            43.69,
+            46.79
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l08"
+          ],
+          "region": [
+            0.384,
+            0.415,
+            0.436,
+            0.458
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s05_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s05.jpg",
+          "open_image": "assets/s05_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s05_anhhai_blink.jpg",
+          "region": [
+            0.594,
+            0.282,
+            0.668,
+            0.326
+          ],
+          "feather": 0.008,
+          "times": [
+            38.29,
+            41.49,
+            44.69,
+            47.89
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l09",
+            "l10"
+          ],
+          "region": [
+            0.606,
+            0.365,
+            0.665,
+            0.412
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s05_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s05.jpg",
+          "open_image": "assets/s05_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.14,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "s05b_tren_xe_hao_hung",
+      "image": "assets/s05b.jpg",
+      "start": 49.37,
+      "end": 62.3,
+      "beat_type": "normal",
+      "motion_level": "C",
+      "motion_intent": "Đẩy đỉnh hào hứng trong xe 8 chỗ chiều muộn miền Tây: cả nhà cười nói rộn ràng trước khi cắt gắt sang 8h tối gọi không ai bắt máy + Living-Char 3 nhân vật",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.06,
+          1.06
+        ],
+        "focus": [
+          [
+            0.53,
+            0.5
+          ],
+          [
+            0.47,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 16,
+          "opacity": 0.22,
+          "color": [
+            255,
+            232,
+            185
+          ],
+          "drift_dir": "float"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s05b_anhhai_blink.jpg",
+          "region": [
+            0.272,
+            0.318,
+            0.348,
+            0.366
+          ],
+          "feather": 0.008,
+          "times": [
+            50.57,
+            53.57,
+            56.57,
+            59.57
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l10b"
+          ],
+          "region": [
+            0.285,
+            0.398,
+            0.342,
+            0.452
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s05b_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s05b.jpg",
+          "open_image": "assets/s05b_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s05b_betom_blink.jpg",
+          "region": [
+            0.486,
+            0.476,
+            0.542,
+            0.514
+          ],
+          "feather": 0.008,
+          "times": [
+            51.17,
+            54.07,
+            56.97,
+            59.87
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_tom",
+          "line_ids": [
+            "l10c"
+          ],
+          "region": [
+            0.494,
+            0.512,
+            0.538,
+            0.548
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s05b_betom_mouth_closed.jpg",
+          "mid_image": "assets/s05b.jpg",
+          "open_image": "assets/s05b_betom_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s05b_chihai_blink.jpg",
+          "region": [
+            0.692,
+            0.352,
+            0.768,
+            0.398
+          ],
+          "feather": 0.008,
+          "times": [
+            51.77,
+            54.87,
+            57.97,
+            61.07
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l10d"
+          ],
+          "region": [
+            0.706,
+            0.434,
+            0.764,
+            0.484
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s05b_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s05b.jpg",
+          "open_image": "assets/s05b_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.22,
+          "vignette": 0.06,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "s06_tam_gio_toi_chan_lien_lac",
+      "image": "assets/s06.jpg",
+      "start": 62.3,
+      "end": 75.42,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cắt gắt từ đỉnh vui sang 8h tối lạnh buốt: đổ chuông không bắt máy rồi hiện chấm than đỏ chặn liên lạc + detail_reveal + red_circle_draw + Living-Char",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.02
+        ],
+        "focus": [
+          [
+            0.5,
+            0.49
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "shakes": [
+        {
+          "at": 65.6,
+          "amp": 12,
+          "decay": 9.0
+        }
+      ],
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s06_reveal.jpg",
+          "at": 65.6,
+          "dur": 0.35
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.485,
+            0.575,
+            0.615,
+            0.875
+          ],
+          "at": 65.75,
+          "dur": 0.48,
+          "end": 75.27,
+          "style": "circle"
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 65.6,
+          "dur": 0.4,
+          "strength": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s06_anhhai_blink.jpg",
+          "region": [
+            0.364,
+            0.286,
+            0.456,
+            0.344
+          ],
+          "feather": 0.008,
+          "times": [
+            63.6,
+            66.8,
+            70.0,
+            73.2
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l11"
+          ],
+          "region": [
+            0.376,
+            0.398,
+            0.442,
+            0.452
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s06_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s06.jpg",
+          "open_image": "assets/s06_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s06_chihai_blink.jpg",
+          "region": [
+            0.662,
+            0.422,
+            0.742,
+            0.475
+          ],
+          "feather": 0.008,
+          "times": [
+            64.5,
+            67.6,
+            70.7,
+            73.8
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l12"
+          ],
+          "region": [
+            0.68,
+            0.52,
+            0.735,
+            0.568
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s06_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s06.jpg",
+          "open_image": "assets/s06_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.26,
+          "vignette": 0.2,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.26
+      }
+    },
+    {
+      "id": "s07_nha_nghi_nho_chay_phong",
+      "image": "assets/s07.jpg",
+      "start": 75.42,
+      "end": 83.93,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Quầy lễ tân bình dân nhà nghỉ 2-3 tầng miền Tây báo cháy sạch phòng + Living-Char",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.05,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.49
+          ],
+          [
+            0.53,
+            0.49
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s07_letan_blink.jpg",
+          "region": [
+            0.314,
+            0.312,
+            0.362,
+            0.348
+          ],
+          "feather": 0.008,
+          "times": [
+            76.62,
+            79.72,
+            82.82
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l13"
+          ],
+          "region": [
+            0.324,
+            0.372,
+            0.358,
+            0.402
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s07_letan_mouth_closed.jpg",
+          "mid_image": "assets/s07.jpg",
+          "open_image": "assets/s07_letan_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s07_anhhai_blink.jpg",
+          "region": [
+            0.574,
+            0.245,
+            0.618,
+            0.278
+          ],
+          "feather": 0.008,
+          "times": [
+            77.52,
+            80.72
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l14"
+          ],
+          "region": [
+            0.578,
+            0.304,
+            0.614,
+            0.336
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s07_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s07.jpg",
+          "open_image": "assets/s07_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.18,
+          "vignette": 0.14,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.28
+      }
+    },
+    {
+      "id": "s08_noi_kho_phu_nu_trong_xe",
+      "image": "assets/s08.jpg",
+      "start": 83.93,
+      "end": 100.55,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Bên trong xe 8 chỗ đêm tối: Cô Tư mỏi lưng, Chị Hai bật nỗi khổ vệ sinh của phụ nữ, Bé Tom buồn ngủ mè nheo + Living-Char 3 nhân vật",
+      "motion": {
+        "preset": "tense_push",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.49,
+            0.5
+          ],
+          [
+            0.53,
+            0.47
+          ]
+        ],
+        "wobble": "breathe",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.14,
+          "repeat": 2
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s08_cotu_blink.jpg",
+          "region": [
+            0.132,
+            0.395,
+            0.205,
+            0.445
+          ],
+          "feather": 0.008,
+          "times": [
+            85.13,
+            88.43,
+            91.73,
+            95.03,
+            98.33
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l15"
+          ],
+          "region": [
+            0.148,
+            0.468,
+            0.204,
+            0.51
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s08_cotu_mouth_closed.jpg",
+          "mid_image": "assets/s08.jpg",
+          "open_image": "assets/s08_cotu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s08_chihai_blink.jpg",
+          "region": [
+            0.692,
+            0.365,
+            0.768,
+            0.415
+          ],
+          "feather": 0.008,
+          "times": [
+            85.93,
+            89.03,
+            92.13,
+            95.23,
+            98.33
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l16"
+          ],
+          "region": [
+            0.706,
+            0.442,
+            0.762,
+            0.49
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s08_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s08.jpg",
+          "open_image": "assets/s08_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s08_betom_blink.jpg",
+          "region": [
+            0.635,
+            0.712,
+            0.698,
+            0.762
+          ],
+          "feather": 0.008,
+          "times": [
+            86.73,
+            90.13,
+            93.53,
+            96.93
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_tom",
+          "line_ids": [
+            "l17"
+          ],
+          "region": [
+            0.645,
+            0.774,
+            0.694,
+            0.812
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s08_betom_mouth_closed.jpg",
+          "mid_image": "assets/s08.jpg",
+          "open_image": "assets/s08_betom_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.24,
+          "vignette": 0.22,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.34
+      }
+    },
+    {
+      "id": "s08b_ap_luc_lai_xe_dem",
+      "image": "assets/s08b.jpg",
+      "start": 100.55,
+      "end": 116.63,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cận khoang lái đêm tối: Anh Hai bấu chặt vô-lăng mồ hôi trán, đèn pha lóa mắt đường hẹp miền Tây, dồn áp lực vợ kêu mẹ nhắc con khóc + light_sweep + Living-Char",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.08,
+          1.02
+        ],
+        "focus": [
+          [
+            0.54,
+            0.45
+          ],
+          [
+            0.5,
+            0.49
+          ]
+        ],
+        "wobble": "tense",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.28,
+          "repeat": 3
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 101.0,
+          "dur": 0.5,
+          "strength": 0.42
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s08b_chihai_blink.jpg",
+          "region": [
+            0.374,
+            0.365,
+            0.428,
+            0.402
+          ],
+          "feather": 0.008,
+          "times": [
+            101.65,
+            104.75,
+            107.85,
+            110.95,
+            114.05
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l17b"
+          ],
+          "region": [
+            0.382,
+            0.424,
+            0.422,
+            0.456
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s08b_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s08b.jpg",
+          "open_image": "assets/s08b_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s08b_cotu_blink.jpg",
+          "region": [
+            0.546,
+            0.342,
+            0.592,
+            0.375
+          ],
+          "feather": 0.008,
+          "times": [
+            102.35,
+            105.55,
+            108.75,
+            111.95,
+            115.15
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l17c"
+          ],
+          "region": [
+            0.556,
+            0.386,
+            0.592,
+            0.414
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s08b_cotu_mouth_closed.jpg",
+          "mid_image": "assets/s08b.jpg",
+          "open_image": "assets/s08b_cotu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s08b_anhhai_blink.jpg",
+          "region": [
+            0.624,
+            0.278,
+            0.722,
+            0.342
+          ],
+          "feather": 0.008,
+          "times": [
+            102.85,
+            105.85,
+            108.85,
+            111.85,
+            114.85
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l17d"
+          ],
+          "region": [
+            0.642,
+            0.386,
+            0.706,
+            0.44
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s08b_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s08b.jpg",
+          "open_image": "assets/s08b_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.24,
+          "grain": 0.009
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "s09_tai_nan_rot_vi",
+      "image": "assets/s09.jpg",
+      "start": 116.63,
+      "end": 123.27,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "10h đêm trước nhà nghỉ nhỏ đóng cổng đường hẹp miền Tây: rối trí nhảy lên xe làm rớt ví dưới mép lề tối + detail_reveal + red_circle_draw",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.05,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.52
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s09_reveal.jpg",
+          "at": 121.17,
+          "dur": 0.45
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.505,
+            0.86,
+            0.625,
+            0.965
+          ],
+          "at": 121.35,
+          "dur": 0.55,
+          "end": 123.15,
+          "style": "circle"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s09_anhhai_blink.jpg",
+          "region": [
+            0.598,
+            0.295,
+            0.632,
+            0.324
+          ],
+          "feather": 0.008,
+          "times": [
+            117.83,
+            120.93
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l18"
+          ],
+          "region": [
+            0.602,
+            0.332,
+            0.632,
+            0.358
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s09_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s09.jpg",
+          "open_image": "assets/s09_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.22,
+          "vignette": 0.2,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "s10_phat_hien_mat_vi",
+      "image": "assets/s10.jpg",
+      "start": 123.27,
+      "end": 131.69,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Trước quán nước nhỏ ven đường đêm: Anh Hai lật túi quần trống trơn mặt tái mét + shakes + chromatic_pulse + Living-Char",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.49
+          ],
+          [
+            0.47,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "shakes": [
+        {
+          "at": 124.12,
+          "amp": 15,
+          "decay": 8.5
+        }
+      ],
+      "detail_fx": [
+        {
+          "type": "chromatic_pulse",
+          "at": 124.12,
+          "dur": 0.42,
+          "strength": 0.55
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s10_anhhai_blink.jpg",
+          "region": [
+            0.436,
+            0.255,
+            0.482,
+            0.288
+          ],
+          "feather": 0.008,
+          "times": [
+            124.47,
+            127.47,
+            130.47
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l19"
+          ],
+          "region": [
+            0.44,
+            0.304,
+            0.478,
+            0.336
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s10_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s10.jpg",
+          "open_image": "assets/s10_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s10_chihai_blink.jpg",
+          "region": [
+            0.762,
+            0.306,
+            0.818,
+            0.348
+          ],
+          "feather": 0.008,
+          "times": [
+            125.27,
+            128.37
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l20"
+          ],
+          "region": [
+            0.77,
+            0.358,
+            0.806,
+            0.39
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s10_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s10.jpg",
+          "open_image": "assets/s10_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.24,
+          "vignette": 0.22,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "zoom_punch",
+        "dur": 0.26
+      }
+    },
+    {
+      "id": "s10b_kinh_hoang_luc_xe",
+      "image": "assets/s10b.jpg",
+      "start": 131.69,
+      "end": 149.33,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cận khoang xe đèn trần lạnh: Anh Hai tay run lục tung hộc đồ & gầm ghế kinh hoàng mất sạch tiền mặt, bằng lái, căn cước, thẻ + Chị Hai hoảng loạn + shakes + Living-Char",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.06,
+          1.07
+        ],
+        "focus": [
+          [
+            0.53,
+            0.49
+          ],
+          [
+            0.47,
+            0.48
+          ]
+        ],
+        "wobble": "tense",
+        "easing": "smoothstep"
+      },
+      "shakes": [
+        {
+          "at": 132.79,
+          "amp": 16,
+          "decay": 8.0
+        }
+      ],
+      "detail_fx": [
+        {
+          "type": "chromatic_pulse",
+          "at": 132.79,
+          "dur": 0.48,
+          "strength": 0.6
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s10b_anhhai_blink.jpg",
+          "region": [
+            0.448,
+            0.27,
+            0.526,
+            0.33
+          ],
+          "feather": 0.008,
+          "times": [
+            132.99,
+            135.99,
+            138.99,
+            141.99,
+            144.99,
+            147.99
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l21",
+            "l21c"
+          ],
+          "region": [
+            0.468,
+            0.352,
+            0.522,
+            0.412
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s10b_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s10b.jpg",
+          "open_image": "assets/s10b_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s10b_chihai_blink.jpg",
+          "region": [
+            0.726,
+            0.308,
+            0.794,
+            0.368
+          ],
+          "feather": 0.008,
+          "times": [
+            133.89,
+            136.99,
+            140.09,
+            143.19,
+            146.29
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.28,
+          "vignette": 0.24,
+          "grain": 0.009
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.24
+      }
+    },
+    {
+      "id": "s11_dia_nguc_quay_vong_tim_vi",
+      "image": "assets/s11.jpg",
+      "start": 149.33,
+      "end": 167.67,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #2 đỉnh điểm địa ngục 11h đêm quay ngược từng điểm soi đèn kiếm ví: hậu cảnh Anh Hai soi đèn (Rack Focus + light_sweep); tiền cảnh Chị Hai 4-state mouth_sync & Cô Tư rã rời",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.08,
+          1.02
+        ],
+        "focus": [
+          [
+            0.48,
+            0.49
+          ],
+          [
+            0.51,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.02
+        ],
+        "shift_x": [
+          8.0,
+          -8.0
+        ],
+        "shift_y": [
+          -2.0,
+          2.0
+        ],
+        "focus": [
+          0.5,
+          0.49
+        ],
+        "strength": 0.9,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s11_bg.jpg",
+            "depth": 0.36,
+            "blur_from": 4.6,
+            "blur_to": 0.8,
+            "blur_at": 151.33,
+            "blur_dur": 3.2
+          },
+          {
+            "role": "fg",
+            "image": "assets/s11_fg.png",
+            "depth": 1.25,
+            "breathe_y": 2.2,
+            "breathe_period": 3.5,
+            "head_tilt_deg": 0.85,
+            "head_pivot": [
+              0.3,
+              0.65
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.22,
+          "repeat": 3
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s11_chihai_blink.jpg",
+          "region": [
+            0.22,
+            0.228,
+            0.288,
+            0.274
+          ],
+          "feather": 0.008,
+          "times": [
+            150.53,
+            153.53,
+            156.53,
+            159.53,
+            162.53,
+            165.53
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l22"
+          ],
+          "region": [
+            0.228,
+            0.305,
+            0.278,
+            0.346
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s11_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s11.jpg",
+          "open_image": "assets/s11_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "round_image": "assets/s11_chihai_mouth_round.jpg",
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s11_cotu_blink.jpg",
+          "region": [
+            0.455,
+            0.388,
+            0.512,
+            0.428
+          ],
+          "feather": 0.008,
+          "times": [
+            151.53,
+            154.73,
+            157.93,
+            161.13,
+            164.33
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l23"
+          ],
+          "region": [
+            0.46,
+            0.445,
+            0.506,
+            0.482
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s11_cotu_mouth_closed.jpg",
+          "mid_image": "assets/s11.jpg",
+          "open_image": "assets/s11_cotu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.24,
+          "grain": 0.009
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s12_tua_nguoc_thoi_gian",
+      "image": "assets/s12.jpg",
+      "start": 167.67,
+      "end": 174.19,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "CÚ TUA NGƯỢC 10 GIÂY (tape_rewind SFX + glitch + chromatic_pulse + detail_reveal)",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.09,
+          1.02
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "chromatic_pulse",
+          "at": 167.82,
+          "dur": 0.85,
+          "strength": 0.72
+        },
+        {
+          "type": "detail_reveal",
+          "image": "assets/s12_reveal.jpg",
+          "at": 168.87,
+          "dur": 0.45
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.28,
+          "repeat": 1
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.16,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "glitch",
+        "dur": 0.55
+      }
+    },
+    {
+      "id": "s13_cau_hoi_muoi_giay",
+      "image": "assets/s13.jpg",
+      "start": 174.19,
+      "end": 180.16,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Vũ trụ 2 trạm dừng chân cầu lớn nắng ấm: Anh Hai hạ ngón tay hỏi câu gọi video 10 giây + Living-Char",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.06,
+          1.06
+        ],
+        "focus": [
+          [
+            0.53,
+            0.49
+          ],
+          [
+            0.47,
+            0.49
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s13_chihai_blink.jpg",
+          "region": [
+            0.354,
+            0.348,
+            0.422,
+            0.394
+          ],
+          "feather": 0.008,
+          "times": [
+            175.59,
+            178.79
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s13_anhhai_blink.jpg",
+          "region": [
+            0.634,
+            0.308,
+            0.702,
+            0.352
+          ],
+          "feather": 0.008,
+          "times": [
+            176.19,
+            179.29
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_hai",
+          "line_ids": [
+            "l26"
+          ],
+          "region": [
+            0.642,
+            0.384,
+            0.696,
+            0.428
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s13_anhhai_mouth_closed.jpg",
+          "mid_image": "assets/s13.jpg",
+          "open_image": "assets/s13_anhhai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.18,
+          "vignette": 0.06,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.42
+      }
+    },
+    {
+      "id": "s14_ke_gian_ne_cam_lo_duoi",
+      "image": "assets/s14_right.jpg",
+      "start": 180.16,
+      "end": 195.58,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Split-Screen 16:9 #1: Kẻ gian phòng tối né cam đòi gửi clip sẵn vs. Chị Hai & Anh Hai tỉnh táo tắt máy",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "split_screen": {
+        "layout": "vertical",
+        "ratio": 0.48,
+        "divider_width": 6,
+        "inactive_dim": 0.18,
+        "slide_in_dur": 0.35,
+        "panels": [
+          {
+            "image": "assets/s14_left.jpg",
+            "speaker": "ke_ngot_ngao_nu",
+            "line_ids": [
+              "l27"
+            ],
+            "label": "ĐẦU DÂY NÉ GỌI VIDEO",
+            "label_rgb": [
+              230,
+              50,
+              55
+            ],
+            "waveform": true,
+            "waveform_rgb": [
+              255,
+              110,
+              100
+            ],
+            "motion": {
+              "preset": "slow_push_in",
+              "scale": [
+                1.02,
+                1.07
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "screen_glow",
+                "region": [
+                  0.2,
+                  0.35,
+                  0.8,
+                  0.8
+                ],
+                "color": [
+                  90,
+                  165,
+                  255
+                ],
+                "intensity": 0.24
+              }
+            ]
+          },
+          {
+            "image": "assets/s14_right.jpg",
+            "speaker": "chi_hai",
+            "line_ids": [
+              "l28",
+              "l29"
+            ],
+            "label": "PHẢN XẠ TỈNH TÁO",
+            "label_rgb": [
+              45,
+              195,
+              125
+            ],
+            "waveform": true,
+            "waveform_rgb": [
+              105,
+              235,
+              175
+            ],
+            "motion": {
+              "preset": "slow_pull_out",
+              "scale": [
+                1.06,
+                1.02
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "eye_blink",
+                "image": "assets/s14r_chihai_blink.jpg",
+                "region": [
+                  0.21,
+                  0.44,
+                  0.355,
+                  0.486
+                ],
+                "feather": 0.008,
+                "times": [
+                  181.36,
+                  184.46,
+                  187.56,
+                  190.66,
+                  193.76
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085,
+                "region_space": "source"
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "chi_hai",
+                "line_ids": [
+                  "l28"
+                ],
+                "region": [
+                  0.255,
+                  0.505,
+                  0.34,
+                  0.542
+                ],
+                "feather": 0.008,
+                "closed_image": "assets/s14r_chihai_mouth_closed.jpg",
+                "mid_image": "assets/s14_right.jpg",
+                "open_image": "assets/s14r_chihai_mouth_open.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.64,
+                "region_space": "source"
+              },
+              {
+                "type": "eye_blink",
+                "image": "assets/s14r_anhhai_blink.jpg",
+                "region": [
+                  0.672,
+                  0.382,
+                  0.822,
+                  0.428
+                ],
+                "feather": 0.008,
+                "times": [
+                  182.36,
+                  185.56,
+                  188.76,
+                  191.96
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085,
+                "region_space": "source"
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "anh_hai",
+                "line_ids": [
+                  "l29"
+                ],
+                "region": [
+                  0.7,
+                  0.452,
+                  0.798,
+                  0.492
+                ],
+                "feather": 0.008,
+                "closed_image": "assets/s14r_anhhai_mouth_closed.jpg",
+                "mid_image": "assets/s14_right.jpg",
+                "open_image": "assets/s14r_anhhai_mouth_open.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.64,
+                "region_space": "source"
+              }
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.03,
+            0.12,
+            0.46,
+            0.88
+          ],
+          "at": 190.84,
+          "dur": 0.48,
+          "end": 195.43,
+          "style": "box",
+          "color": [
+            235,
+            55,
+            55
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s15_chu_that_vay_tay_quay_phong",
+      "image": "assets/s15_right.jpg",
+      "start": 195.58,
+      "end": 206.62,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Split-Screen 16:9 #2: Bác Chủ Nhà Nghỉ bình dân miền Tây vẫy tay quay sân & phòng sạch + detail_reveal + Living-Char",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "split_screen": {
+        "layout": "vertical",
+        "ratio": 0.45,
+        "divider_width": 6,
+        "inactive_dim": 0.12,
+        "slide_in_dur": 0.32,
+        "panels": [
+          {
+            "image": "assets/s15_left.jpg",
+            "speaker": "anh_hai",
+            "line_ids": [
+              "l31"
+            ],
+            "label": "KIỂM CHỨNG 10 GIÂY",
+            "label_rgb": [
+              55,
+              190,
+              235
+            ],
+            "waveform": true,
+            "waveform_rgb": [
+              125,
+              225,
+              255
+            ],
+            "motion": {
+              "preset": "slow_push_in",
+              "scale": [
+                1.02,
+                1.06
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "eye_blink",
+                "image": "assets/s15l_anhhai_blink.jpg",
+                "region": [
+                  0.34,
+                  0.378,
+                  0.535,
+                  0.428
+                ],
+                "feather": 0.008,
+                "times": [
+                  196.88,
+                  199.88,
+                  202.88,
+                  205.88
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085,
+                "region_space": "source"
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "anh_hai",
+                "line_ids": [
+                  "l31"
+                ],
+                "region": [
+                  0.382,
+                  0.462,
+                  0.512,
+                  0.508
+                ],
+                "feather": 0.008,
+                "closed_image": "assets/s15l_anhhai_mouth_closed.jpg",
+                "mid_image": "assets/s15_left.jpg",
+                "open_image": "assets/s15l_anhhai_mouth_open.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.64,
+                "region_space": "source"
+              }
+            ]
+          },
+          {
+            "image": "assets/s15_right.jpg",
+            "speaker": "ong_bay",
+            "line_ids": [
+              "l30"
+            ],
+            "label": "CHỦ NHÀ NGHỈ QUAY TRỰC TIẾP",
+            "label_rgb": [
+              45,
+              200,
+              120
+            ],
+            "waveform": true,
+            "waveform_rgb": [
+              110,
+              245,
+              165
+            ],
+            "motion": {
+              "preset": "slow_pull_out",
+              "scale": [
+                1.07,
+                1.02
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "detail_reveal",
+                "image": "assets/s15_right_reveal.jpg",
+                "at": 198.13,
+                "dur": 0.5
+              },
+              {
+                "type": "eye_blink",
+                "image": "assets/s15r_chuthat_blink.jpg",
+                "region": [
+                  0.432,
+                  0.455,
+                  0.598,
+                  0.502
+                ],
+                "feather": 0.008,
+                "times": [
+                  197.08,
+                  200.18,
+                  203.28
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085,
+                "region_space": "source"
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "ong_bay",
+                "line_ids": [
+                  "l30"
+                ],
+                "region": [
+                  0.458,
+                  0.525,
+                  0.578,
+                  0.566
+                ],
+                "feather": 0.008,
+                "closed_image": "assets/s15r_chuthat_mouth_closed.jpg",
+                "mid_image": "assets/s15_right.jpg",
+                "open_image": "assets/s15r_chuthat_mouth_open.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.64,
+                "region_space": "source"
+              }
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.16,
+          "vignette": 0.06,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_right",
+        "dur": 0.26
+      }
+    },
+    {
+      "id": "s16_phong_mat_ruoi_tam_rua",
+      "image": "assets/s16.jpg",
+      "start": 206.62,
+      "end": 217.97,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #3 đối xứng 180°: phòng nhà nghỉ sạch mát rượi, thoáng cửa nhà tắm sáng, Bé Tom & Bé Bông cười trên giường (Rack Focus) + Chị Hai 4-state & Cô Tư",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.07
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.49,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "push_in",
+        "dolly": [
+          1.02,
+          1.07
+        ],
+        "shift_x": [
+          -8.0,
+          8.0
+        ],
+        "shift_y": [
+          2.0,
+          -2.0
+        ],
+        "focus": [
+          0.5,
+          0.49
+        ],
+        "strength": 0.86,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s16_bg.jpg",
+            "depth": 0.38,
+            "blur_from": 3.8,
+            "blur_to": 0.6,
+            "blur_at": 207.62,
+            "blur_dur": 2.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s16_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.8,
+            "breathe_period": 3.8,
+            "head_tilt_deg": 0.65,
+            "head_pivot": [
+              0.3,
+              0.68
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 16,
+          "opacity": 0.22,
+          "color": [
+            255,
+            244,
+            210
+          ],
+          "drift_dir": "float"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s16_chihai_blink.jpg",
+          "region": [
+            0.272,
+            0.402,
+            0.334,
+            0.444
+          ],
+          "feather": 0.008,
+          "times": [
+            207.82,
+            211.02,
+            214.22,
+            217.42
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l32"
+          ],
+          "region": [
+            0.282,
+            0.468,
+            0.33,
+            0.51
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s16_chihai_mouth_closed.jpg",
+          "mid_image": "assets/s16.jpg",
+          "open_image": "assets/s16_chihai_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "round_image": "assets/s16_chihai_mouth_round.jpg",
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s16_cotu_blink.jpg",
+          "region": [
+            0.718,
+            0.482,
+            0.778,
+            0.524
+          ],
+          "feather": 0.008,
+          "times": [
+            208.82,
+            212.12,
+            215.42
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_tu",
+          "line_ids": [
+            "l33"
+          ],
+          "region": [
+            0.72,
+            0.546,
+            0.768,
+            0.588
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s16_cotu_mouth_closed.jpg",
+          "mid_image": "assets/s16.jpg",
+          "open_image": "assets/s16_cotu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.22,
+          "vignette": 0.06,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.38
+      }
+    },
+    {
+      "id": "s17_nang_som_an_dac_san",
+      "image": "assets/s17.jpg",
+      "start": 217.97,
+      "end": 224.72,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #4 sáng sớm nắng vàng miền Tây ăn sáng hủ tiếu ven sông + ambient_particles + light_sweep + Living-Char",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.05,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.03,
+          1.06
+        ],
+        "shift_x": [
+          -12.0,
+          12.0
+        ],
+        "shift_y": [
+          1.0,
+          -1.5
+        ],
+        "focus": [
+          0.5,
+          0.49
+        ],
+        "strength": 0.84,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s17_bg.jpg",
+            "depth": 0.36,
+            "blur_from": 0.5,
+            "blur_to": 2.4,
+            "blur_at": 218.77,
+            "blur_dur": 2.6
+          },
+          {
+            "role": "fg",
+            "image": "assets/s17_fg.png",
+            "depth": 1.2,
+            "breathe_y": 1.6,
+            "breathe_period": 3.8
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "ambient_particles",
+          "count": 24,
+          "opacity": 0.3,
+          "color": [
+            255,
+            236,
+            175
+          ],
+          "drift_dir": "up"
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.22,
+          "repeat": 1
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s17_betom_blink.jpg",
+          "region": [
+            0.376,
+            0.566,
+            0.44,
+            0.606
+          ],
+          "feather": 0.008,
+          "times": [
+            219.17,
+            222.07
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_tom",
+          "line_ids": [
+            "l34"
+          ],
+          "region": [
+            0.382,
+            0.616,
+            0.432,
+            0.656
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s17_betom_mouth_closed.jpg",
+          "mid_image": "assets/s17.jpg",
+          "open_image": "assets/s17_betom_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s17_anhhai_blink.jpg",
+          "region": [
+            0.218,
+            0.414,
+            0.252,
+            0.443
+          ],
+          "feather": 0.008,
+          "times": [
+            219.97,
+            223.17
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.24,
+          "vignette": 0.05,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.38
+      }
+    },
+    {
+      "id": "s18_do_hoa_chot_hai_vu_tru",
+      "image": "assets/s18.jpg",
+      "start": 224.72,
+      "end": 232.6,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Đồ họa chốt 2 vũ trụ + detail_reveal + red_circle_draw + highlighter_sweep khiên xanh ngọc",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.07
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.08,
+            0.46,
+            0.43,
+            0.95
+          ],
+          "at": 225.22,
+          "dur": 0.52,
+          "end": 232.45,
+          "style": "circle"
+        },
+        {
+          "type": "detail_reveal",
+          "image": "assets/s18_reveal.jpg",
+          "at": 226.77,
+          "dur": 0.5
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.44,
+            0.34,
+            0.56,
+            0.64
+          ],
+          "at": 227.02,
+          "dur": 0.52,
+          "end": 232.45,
+          "color": [
+            55,
+            225,
+            145
+          ],
+          "opacity": 0.42
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.25,
+          "color": [
+            210,
+            245,
+            230
+          ],
+          "drift_dir": "up"
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s19_the_nho_ky",
+      "image": "assets/s19.jpg",
+      "start": 232.6,
+      "end": 237.6,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Nền sông nước miền Tây nắng sớm hiển thị thẻ NHỚ KỸ",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s20_cat_den_luu_y",
+      "image": "assets/s20_black.jpg",
+      "start": 237.6,
+      "end": 241.0,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cắt đen sâu hiển thị bảng LƯU Ý hư cấu hóa",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "cut",
+        "dur": 0.0
+      }
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l01",
+      "speaker": "chi_hai",
+      "start": 1.15,
+      "window": 5.53,
+      "text": "Mười một giờ rồi... kiếm tới sáng hả anh?! Rã rời hết rồi!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm, trầm vừa, thực tế; giọng thấm mệt, bức bối, gấp và nghẹn lo giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l02",
+      "speaker": "anh_hai",
+      "start": 6.82,
+      "window": 3.55,
+      "text": "Mất sạch tiền với giấy tờ trong đó, bỏ sao được em!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; căng thẳng, thấm mệt, gấp gáp và nghẹt áp lực khi vừa lái xe đêm vừa rối bời vì mất ví giấy tờ, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l03",
+      "speaker": "chi_hai",
+      "start": 11.4,
+      "window": 3.57,
+      "text": "Chỉ tại hồi chiều anh không chậm lại mười giây!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm, trầm vừa, thực tế; giọng thấm mệt, bức bối, gấp và nghẹn lo giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l04",
+      "speaker": "co_tu",
+      "start": 16.47,
+      "window": 5.59,
+      "text": "Cả năm mới đủ tám người đi chơi lễ, ngoại mừng quá chừng luôn!",
+      "style": "Giọng bà ngoại miền Nam khoảng 55 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm áp, hiền hậu, vui mừng trò chuyện với cháu trai, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l05",
+      "speaker": "be_tom",
+      "start": 22.2,
+      "window": 3.81,
+      "text": "Ngoại ơi, tối tới phòng con nhảy lên giường trước nha!",
+      "style": "Giọng cậu bé trai 8 tuổi miền Nam, trong sáng, lễ phép, hồn nhiên reo vui háo hức đi chơi lễ, tốc độ vừa phải, rõ chữ, giữ đúng một tông giọng duy nhất."
+    },
+    {
+      "id": "l06",
+      "speaker": "ke_ngot_ngao_nu",
+      "start": 27.04,
+      "window": 4.43,
+      "text": "Còn đúng căn cuối cho tám người, sân rộng đậu xe tám chỗ luôn anh!",
+      "style": "Giọng nữ miền Nam Sài Gòn 30 tuổi, phát âm chuẩn phương ngữ miền Nam rõ chữ, giữ cố định một âm sắc ngọt ngào, nhiệt tình thúc khách cọc nhanh giữ căn cuối, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương",
+      "af": "phone"
+    },
+    {
+      "id": "l07",
+      "speaker": "ke_ngot_ngao_nu",
+      "start": 31.61,
+      "window": 4.2,
+      "text": "Hai đoàn đang hỏi rồi, anh cọc hai triệu vô tài khoản em giữ liền!",
+      "style": "Giọng nữ miền Nam Sài Gòn 30 tuổi, phát âm chuẩn phương ngữ miền Nam rõ chữ, giữ cố định một âm sắc ngọt ngào, nhiệt tình thúc khách cọc nhanh giữ căn cuối, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương",
+      "af": "phone"
+    },
+    {
+      "id": "l08",
+      "speaker": "chi_hai",
+      "start": 36.84,
+      "window": 3.44,
+      "text": "Chuyển vô tài khoản cá nhân hả anh? Hay hỏi kỹ chút?",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc ấm, trầm vừa, sắc sảo dứt khoát; nói ngắn gọn, rõ chữ, tự nhiên như đời thực, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l09",
+      "speaker": "anh_hai",
+      "start": 40.42,
+      "window": 4.54,
+      "text": "Đi bao năm có sao đâu em! Hỏi nhiều kỳ lắm, mất căn đẹp!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trầm chắc, thẳng tính, hào hứng vui vẻ đời thường, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l10",
+      "speaker": "anh_hai",
+      "start": 45.1,
+      "window": 3.22,
+      "text": "Có hai triệu, chuyển đại cho kịp lễ!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trầm chắc, thẳng tính, hào hứng vui vẻ đời thường, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l10b",
+      "speaker": "anh_hai",
+      "start": 50.12,
+      "window": 4.25,
+      "text": "Sắp tới rồi nha! Phòng đẹp, đậu xe vô sân cái rẹt!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trầm chắc, thẳng tính, hào hứng vui vẻ đời thường, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l10c",
+      "speaker": "be_tom",
+      "start": 54.51,
+      "window": 3.37,
+      "text": "Hoan hô! Tới tắm xong đi ăn liền nha ba!",
+      "style": "Giọng cậu bé trai 8 tuổi miền Nam, trong sáng, lễ phép, hồn nhiên reo vui háo hức đi chơi lễ, tốc độ vừa phải, rõ chữ, giữ đúng một tông giọng duy nhất."
+    },
+    {
+      "id": "l10d",
+      "speaker": "chi_hai",
+      "start": 58.02,
+      "window": 3.48,
+      "text": "Chốt sớm vậy mới khỏe, đỡ lo hết phòng!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc ấm, trầm vừa; tươi tắn, nhẹ nhõm, vui vẻ rạng rỡ đời thường, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l11",
+      "speaker": "anh_hai",
+      "start": 64.45,
+      "window": 5.45,
+      "text": "Ủa... đổ chuông không bắt máy, giờ nhắn hiện chấm than đỏ luôn!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; căng thẳng, thấm mệt, gấp gáp và nghẹt áp lực khi vừa lái xe đêm vừa rối bời vì mất ví giấy tờ, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l12",
+      "speaker": "chi_hai",
+      "start": 70.04,
+      "window": 4.9,
+      "text": "Tám giờ rồi! Bị lừa rồi anh ơi! Giờ tám người ngủ đâu?!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc trầm vừa; hốt hoảng, lo sợ thật sự khi chồng mất sạch tiền và giấy tờ lúc nửa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l13",
+      "speaker": "chi_tu",
+      "start": 75.97,
+      "window": 3.45,
+      "text": "Dạ đêm lễ cháy sạch phòng từ chiều rồi anh ơi!",
+      "style": "Giọng phụ nữ miền Nam khoảng 30 tuổi làm lễ tân nhà nghỉ địa phương, phát âm chuẩn miền Nam, âm sắc dịu nhẹ, lễ phép ái ngại báo cháy phòng, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l14",
+      "speaker": "anh_hai",
+      "start": 79.56,
+      "window": 3.89,
+      "text": "Ráng chút em, anh chạy qua cầu sang khu kia hỏi!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; căng thẳng, thấm mệt, gấp gáp và nghẹt áp lực khi vừa lái xe đêm vừa rối bời vì mất ví giấy tờ, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l15",
+      "speaker": "co_tu",
+      "start": 84.48,
+      "window": 4.43,
+      "text": "Chạy vòng gần hai tiếng rồi con, lưng mẹ mỏi nhừ...",
+      "style": "Giọng người mẹ miền Nam khoảng 55 tuổi, giữ cố định cùng một âm sắc ấm áp, hiền hậu; thấm mệt vì đi xe đường dài đau lưng nhưng vẫn dịu giọng khuyên con bình tĩnh, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l16",
+      "speaker": "chi_hai",
+      "start": 89.05,
+      "window": 5.09,
+      "text": "Đàn ông sao cũng được, chớ phụ nữ đi cả ngày, chỗ vệ sinh còn không có!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm, trầm vừa, thực tế; giọng thấm mệt, bức bối, gấp và nghẹn lo giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l17",
+      "speaker": "be_tom",
+      "start": 94.28,
+      "window": 5.79,
+      "text": "Ba ơi con buồn ngủ quá, con mắc đi vệ sinh...",
+      "style": "Giọng cậu bé trai 8 tuổi miền Nam, giữ đúng cùng một tông giọng trong sáng; buồn ngủ, mệt lả, mè nheo nhẹ tự nhiên của trẻ con ngồi xe đêm."
+    },
+    {
+      "id": "l17b",
+      "speaker": "chi_hai",
+      "start": 101.8,
+      "window": 4.09,
+      "text": "Hơn chín giờ rồi anh... chạy tới đâu nữa?",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm, trầm vừa, thực tế; giọng thấm mệt, bức bối, gấp và nghẹn lo giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l17c",
+      "speaker": "co_tu",
+      "start": 106.03,
+      "window": 4.74,
+      "text": "Kiếm đại nhà nghỉ nhỏ nào đi con ơi...",
+      "style": "Giọng người mẹ miền Nam khoảng 55 tuổi, giữ cố định cùng một âm sắc ấm áp, hiền hậu; thấm mệt vì đi xe đường dài đau lưng nhưng vẫn dịu giọng khuyên con bình tĩnh, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l17d",
+      "speaker": "anh_hai",
+      "start": 110.91,
+      "window": 4.87,
+      "text": "Để anh ráng chạy thêm đoạn nữa... đừng rối, anh đang lái...",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; căng thẳng, thấm mệt, gấp gáp và nghẹt áp lực khi vừa lái xe đêm vừa rối bời vì mất ví giấy tờ, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l18",
+      "speaker": "anh_hai",
+      "start": 117.28,
+      "window": 3.94,
+      "text": "Chỗ này cũng hết! Lên xe lẹ đi, chạy tiếp coi!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; căng thẳng, thấm mệt, gấp gáp và nghẹt áp lực khi vừa lái xe đêm vừa rối bời vì mất ví giấy tờ, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l19",
+      "speaker": "anh_hai",
+      "start": 123.82,
+      "window": 3.42,
+      "text": "Khoan... túi quần trống trơn! Cái ví đâu rồi?!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc; hoảng loạn thật sự, giọng hơi run và gấp gáp khi phát hiện mất sạch tiền mặt và toàn bộ giấy tờ giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l20",
+      "speaker": "chi_hai",
+      "start": 127.38,
+      "window": 3.83,
+      "text": "Trời đất ơi! Hồi nãy anh bỏ đâu? Coi trong xe!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc trầm vừa; hốt hoảng, lo sợ thật sự khi chồng mất sạch tiền và giấy tờ lúc nửa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l21",
+      "speaker": "anh_hai",
+      "start": 132.54,
+      "window": 6.98,
+      "text": "Không có! Tiền mặt cả chuyến, bằng lái, căn cước, thẻ... mất sạch rồi!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc; hoảng loạn thật sự, giọng hơi run và gấp gáp khi phát hiện mất sạch tiền mặt và toàn bộ giấy tờ giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l21b",
+      "speaker": "chi_hai",
+      "start": 139.66,
+      "window": 4.43,
+      "text": "Mất sạch lấy gì trả phòng, lấy gì chạy xe về anh?!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc trầm vừa; hốt hoảng, lo sợ thật sự khi chồng mất sạch tiền và giấy tờ lúc nửa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l21c",
+      "speaker": "anh_hai",
+      "start": 144.23,
+      "window": 4.25,
+      "text": "Rớt chỗ nào trong mấy chỗ hỏi phòng hồi nãy?! Quay xe kiếm liền!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc; hoảng loạn thật sự, giọng hơi run và gấp gáp khi phát hiện mất sạch tiền mặt và toàn bộ giấy tờ giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l22",
+      "speaker": "chi_hai",
+      "start": 149.88,
+      "window": 5.32,
+      "text": "Mười một giờ đêm bò ngoài đường kiếm ví... không nổi chỗ vệ sinh!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm, trầm vừa, thực tế; giọng thấm mệt, bức bối, gấp và nghẹn lo giữa đêm, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l23",
+      "speaker": "co_tu",
+      "start": 155.34,
+      "window": 5.6,
+      "text": "Thôi hai đứa đừng cãi nữa, càng rối thêm đó con...",
+      "style": "Giọng người mẹ miền Nam khoảng 55 tuổi, giữ cố định cùng một âm sắc ấm áp, hiền hậu; thấm mệt vì đi xe đường dài đau lưng nhưng vẫn dịu giọng khuyên con bình tĩnh, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l24",
+      "speaker": "anh_hai",
+      "start": 161.08,
+      "window": 4.94,
+      "text": "Anh xin lỗi... lái cả đêm, mất ví, anh rối quá rồi...",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; căng thẳng, thấm mệt, gấp gáp và nghẹt áp lực khi vừa lái xe đêm vừa rối bời vì mất ví giấy tờ, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l25",
+      "speaker": "nguoi_boc_tran",
+      "start": 169.32,
+      "window": 4.27,
+      "text": "Tua ngược đúng mười giây trước lúc bấm chuyển. Đổi một câu thôi!",
+      "style": "Giọng nam trung niên miền Nam Sài Gòn 40 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trầm ấm, điềm tĩnh, sắc gọn, không giảng đạo."
+    },
+    {
+      "id": "l26",
+      "speaker": "anh_hai",
+      "start": 174.74,
+      "window": 4.94,
+      "text": "Em bật gọi video mười giây quay sân với phòng cho dễ tìm đường, xong anh cọc liền!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; nói lịch sự, thân thiện, gọn tự nhiên và điềm tĩnh khi nhờ gọi video kiểm chứng, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l27",
+      "speaker": "ke_ngot_ngao_nu",
+      "start": 180.71,
+      "window": 4.64,
+      "text": "Dạ em đang bận, sóng yếu lắm! Em gửi clip sẵn nha, anh cọc sớm đi!",
+      "style": "Giọng nữ miền Nam Sài Gòn 30 tuổi, giữ cố định cùng một âm sắc; hơi chột dạ, nói nhanh tìm cớ né tránh gọi video và thúc chuyển cọc, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương",
+      "af": "phone"
+    },
+    {
+      "id": "l28",
+      "speaker": "chi_hai",
+      "start": 185.49,
+      "window": 5.57,
+      "text": "Nhận cọc mà sợ quay mười giây? Đòi gửi clip sẵn là lừa! Tắt liền!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc ấm, trầm vừa, sắc sảo dứt khoát; nói ngắn gọn, rõ chữ, tự nhiên như đời thực, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l29",
+      "speaker": "anh_hai",
+      "start": 191.2,
+      "window": 3.9,
+      "text": "Chủ thật ai chê tiền cọc! Tắt máy gọi chỗ khác!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; nói lịch sự, thân thiện, gọn tự nhiên và điềm tĩnh khi nhờ gọi video kiểm chứng, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l30",
+      "speaker": "ong_bay",
+      "start": 196.13,
+      "window": 5.95,
+      "text": "Đây nè con, chú vẫy tay ngay sân đậu xe tám chỗ đây! Phòng sạch rồi, tới chú đón!",
+      "style": "Giọng bác trai miền Nam khoảng 60 tuổi chủ nhà nghỉ bình dân, hơi khàn ấm, hào sảng, thật thà thân thiện, vui vẻ quay sân đậu xe và phòng cho khách xem, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương",
+      "af": "phone"
+    },
+    {
+      "id": "l31",
+      "speaker": "anh_hai",
+      "start": 202.22,
+      "window": 3.25,
+      "text": "Dạ thấy rõ chú với sân rồi, con cọc liền nha!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định cùng một âm sắc trầm chắc, thẳng tính; nói lịch sự, thân thiện, gọn tự nhiên và điềm tĩnh khi nhờ gọi video kiểm chứng, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l32",
+      "speaker": "chi_hai",
+      "start": 207.57,
+      "window": 4.71,
+      "text": "Tắm xong nằm máy lạnh mát rượi... sướng thiệt anh ơi!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định cùng một âm sắc ấm, trầm vừa; tươi tắn, nhẹ nhõm, vui vẻ rạng rỡ đời thường, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l33",
+      "speaker": "co_tu",
+      "start": 212.42,
+      "window": 4.6,
+      "text": "Nhờ chậm mười giây mà cả nhà ngủ ngon tới sáng!",
+      "style": "Giọng bà ngoại miền Nam khoảng 55 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc ấm áp, hiền hậu, vui mừng trò chuyện với cháu trai, tuyệt đối không giả giọng ông già hay bà già run rẩy, không kéo dài chữ, không cải lương"
+    },
+    {
+      "id": "l34",
+      "speaker": "be_tom",
+      "start": 218.92,
+      "window": 4.55,
+      "text": "Vui quá ba ơi! Ăn xong mình đi chơi lễ nha!",
+      "style": "Giọng cậu bé trai 8 tuổi miền Nam, trong sáng, lễ phép, hồn nhiên reo vui háo hức đi chơi lễ, tốc độ vừa phải, rõ chữ, giữ đúng một tông giọng duy nhất."
+    },
+    {
+      "id": "l35",
+      "speaker": "nguoi_boc_tran",
+      "start": 225.27,
+      "window": 6.38,
+      "text": "Ngoài đời không có nút tua lại. Đừng đánh cược chuyến đi cả nhà để tiết kiệm mười giây!",
+      "style": "Giọng nam trung niên miền Nam Sài Gòn 40 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trầm ấm, điềm tĩnh, sắc gọn, không giảng đạo."
+    }
+  ],
+  "chat_bubbles": [],
+  "notifications": [],
+  "callouts": [],
+  "red_flags": {
+    "start": 232.6,
+    "end": 237.6,
+    "stagger_sec": 0.25,
+    "title": "NHỚ KỸ",
+    "items": [
+      "Mùa lễ kẻ gian dùng ảnh đẹp, hối \"căn cuối cho đoàn đông\" để ép cọc gấp vào tài khoản cá nhân",
+      "Hễ né gọi video trực tiếp (lấy cớ bận, sóng yếu hoặc đòi gửi clip quay sẵn) là dấu hiệu đỏ — dừng ngay",
+      "Mất cọc chỉ là phần nhỏ; tới nơi tối muộn cháy phòng mới gây áp lực lái đêm, rối trí rớt ví mất sạch giấy tờ",
+      "Phụ nữ, người lớn tuổi và trẻ nhỏ đi xa cần nhất chỗ vệ sinh sạch sẽ, kín đáo và ngả lưng ngay khi tới nơi",
+      "Chủ nhà nghỉ thật nghe sắp nhận cọc sẽ sẵn sàng bật gọi video 10 giây vẫy tay quay sân và phòng trực tiếp"
+    ],
+    "action": "Chậm lại 10 giây nhờ gọi video trực tiếp quay sân đậu xe và phòng cho dễ tìm đường (với khách sạn lớn, đặt qua kênh chính thức hoặc đối chiếu tài khoản doanh nghiệp trước khi chuyển)!"
+  },
+  "disclaimer": {
+    "start": 237.6,
+    "end": 241.0,
+    "header": "LƯU Ý",
+    "lines": [
+      "Tình huống trong phim được dựng lại nhằm mục đích cảnh báo cộng đồng.",
+      "Nhân vật, địa điểm, số điện thoại, tài khoản và số liệu đều là hư cấu."
+    ]
+  },
+  "audio": {
+    "duck_ambience_db": -6.5,
+    "ambience": [
+      {
+        "preset": "street",
+        "start": 0.0,
+        "end": 15.92,
+        "gain_db": -8.5
+      },
+      {
+        "preset": "room_tone",
+        "start": 15.92,
+        "end": 26.49,
+        "gain_db": -10.5
+      },
+      {
+        "preset": "street",
+        "start": 26.49,
+        "end": 62.3,
+        "gain_db": -11.0
+      },
+      {
+        "preset": "street",
+        "start": 62.3,
+        "end": 75.42,
+        "gain_db": -7.5
+      },
+      {
+        "preset": "crowd",
+        "start": 75.42,
+        "end": 83.93,
+        "gain_db": -11.0
+      },
+      {
+        "preset": "night_room",
+        "start": 83.93,
+        "end": 100.55,
+        "gain_db": -8.5
+      },
+      {
+        "preset": "street",
+        "start": 100.55,
+        "end": 167.67,
+        "gain_db": -7.2
+      },
+      {
+        "preset": "street",
+        "start": 167.67,
+        "end": 206.62,
+        "gain_db": -11.5
+      },
+      {
+        "preset": "room_tone",
+        "start": 206.62,
+        "end": 217.97,
+        "gain_db": -10.0
+      },
+      {
+        "preset": "crowd",
+        "start": 217.97,
+        "end": 241.0,
+        "gain_db": -12.0
+      }
+    ],
+    "foley": [
+      {
+        "preset": "low_accent",
+        "at": 0.25,
+        "dur": 0.9,
+        "gain_db": -0.5
+      },
+      {
+        "preset": "impact",
+        "at": 10.9,
+        "dur": 1.1,
+        "gain_db": -1.0
+      },
+      {
+        "preset": "marker_draw",
+        "at": 12.05,
+        "dur": 0.48,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "chapter_sting",
+        "at": 15.97,
+        "dur": 1.4,
+        "gain_db": -3.0
+      },
+      {
+        "preset": "notification",
+        "at": 26.69,
+        "dur": 0.65,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "click",
+        "at": 48.06,
+        "dur": 0.18,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "bank_ting",
+        "at": 48.14,
+        "dur": 1.25,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "phone_ring",
+        "at": 62.42,
+        "dur": 2.0,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "call_end",
+        "at": 65.45,
+        "dur": 1.35,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "marker_draw",
+        "at": 65.75,
+        "dur": 0.48,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "low_accent",
+        "at": 84.13,
+        "dur": 0.95,
+        "gain_db": -1.0
+      },
+      {
+        "preset": "low_accent",
+        "at": 100.95,
+        "dur": 1.0,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "heartbeat",
+        "at": 100.75,
+        "dur": 15.68,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "chapter_sting",
+        "at": 116.68,
+        "dur": 1.3,
+        "gain_db": -2.5
+      },
+      {
+        "preset": "low_accent",
+        "at": 121.17,
+        "dur": 1.1,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "marker_draw",
+        "at": 121.35,
+        "dur": 0.5,
+        "gain_db": 0.8
+      },
+      {
+        "preset": "impact",
+        "at": 124.12,
+        "dur": 1.2,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "impact",
+        "at": 132.79,
+        "dur": 1.35,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "heartbeat",
+        "at": 131.99,
+        "dur": 17.24,
+        "gain_db": -1.0
+      },
+      {
+        "preset": "heartbeat",
+        "at": 149.53,
+        "dur": 16.14,
+        "gain_db": -2.0
+      },
+      {
+        "preset": "riser",
+        "at": 165.17,
+        "dur": 2.45,
+        "gain_db": -0.5
+      },
+      {
+        "preset": "tape_rewind",
+        "at": 167.71,
+        "dur": 1.45,
+        "gain_db": 1.6
+      },
+      {
+        "preset": "low_accent",
+        "at": 169.05,
+        "dur": 0.75,
+        "gain_db": -0.5
+      },
+      {
+        "preset": "chapter_sting",
+        "at": 174.24,
+        "dur": 1.35,
+        "gain_db": -3.0
+      },
+      {
+        "preset": "low_accent",
+        "at": 180.28,
+        "dur": 0.8,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "marker_draw",
+        "at": 190.84,
+        "dur": 0.48,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "call_end",
+        "at": 194.85,
+        "dur": 0.95,
+        "gain_db": -0.5
+      },
+      {
+        "preset": "notification",
+        "at": 195.78,
+        "dur": 0.6,
+        "gain_db": -1.2
+      },
+      {
+        "preset": "low_accent",
+        "at": 198.13,
+        "dur": 0.75,
+        "gain_db": -1.8
+      },
+      {
+        "preset": "click",
+        "at": 205.21,
+        "dur": 0.18,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "bank_ting",
+        "at": 205.29,
+        "dur": 1.25,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "chapter_sting",
+        "at": 206.67,
+        "dur": 1.25,
+        "gain_db": -3.5
+      },
+      {
+        "preset": "marker_draw",
+        "at": 225.22,
+        "dur": 0.48,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "low_accent",
+        "at": 226.77,
+        "dur": 0.85,
+        "gain_db": -0.2
+      },
+      {
+        "preset": "marker_draw",
+        "at": 227.02,
+        "dur": 0.48,
+        "gain_db": 0.5
+      }
+    ],
+    "bgm": [
+      {
+        "preset": "tension_drone",
+        "start": 0.0,
+        "end": 15.92,
+        "gain_db": -1.8
+      },
+      {
+        "preset": "warm_outro",
+        "start": 15.92,
+        "end": 26.49,
+        "gain_db": -2.2
+      },
+      {
+        "preset": "investigative_story",
+        "start": 26.49,
+        "end": 49.37,
+        "gain_db": -2.0
+      },
+      {
+        "preset": "warm_outro",
+        "start": 49.37,
+        "end": 62.3,
+        "gain_db": -1.2
+      },
+      {
+        "preset": "suspense_pulse",
+        "start": 62.3,
+        "end": 100.55,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "action_climax",
+        "start": 100.55,
+        "end": 116.63,
+        "gain_db": -2.5
+      },
+      {
+        "preset": "suspense_pulse",
+        "start": 116.63,
+        "end": 131.69,
+        "gain_db": -1.4
+      },
+      {
+        "preset": "tension_drone",
+        "start": 131.69,
+        "end": 167.67,
+        "gain_db": -0.8
+      },
+      {
+        "preset": "investigative_story",
+        "start": 167.67,
+        "end": 195.58,
+        "gain_db": -1.8
+      },
+      {
+        "preset": "warm_outro",
+        "start": 195.58,
+        "end": 237.6,
+        "gain_db": -1.0
+      }
+    ],
+    "duck_extra": []
+  },
+  "forbidden_terms": [],
+  "publish": {
+    "titles": [
+      "10 giây đổi cả vũ trụ: Cú tặc lưỡi đặt cọc mùa lễ & đêm ác mộng đứng đường | Tèo Cảnh Giác",
+      "Mất 2 triệu cọc chưa phải đau nhất — 8h tối không bắt máy, lái xe đêm, rớt sạch ví giấy tờ!",
+      "Chỉ 1 câu gọi video 10 giây lọc sạch bẫy đặt cọc nhà nghỉ mùa lễ hội"
+    ],
+    "description": "🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO · 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.\n\nĐặt phòng đi chơi lễ cho cả gia đình 8 người, trên xe ai cũng hào hứng hết nấc — cho tới 8 giờ tối gọi không ai bắt máy, nhắn tin hiện chấm than đỏ chặn liên lạc giữa đêm cháy phòng. Mất 2 triệu cọc chỉ là phần nhỏ: nỗi khổ phụ nữ không có chỗ vệ sinh ngả lưng, áp lực một mình lái xe đêm đường hẹp giữa tiếng vợ kêu con khóc, rồi rối trí rớt mất cả ví tiền mặt, bằng lái, căn cước, thẻ ngân hàng phải quay ngược xe lúc 11 giờ đêm soi đèn tìm từng điểm cũ...\n\nNhưng tua ngược đúng 10 giây trước lúc bấm chuyển — đổi một câu hỏi lịch sự, cả chuyến đi sang hẳn vũ trụ khác!\n\n⏱️ MỐC THỜI GIAN:\n0:00 Mở màn – 11 giờ đêm quay ngược tìm ví\n0:16 Hồi 1 – Khởi hành 8 người, cú tặc lưỡi 2 triệu & trên xe hào hứng\n1:02 Hồi 2 – 8 giờ tối không bắt máy, nỗi khổ phụ nữ & áp lực lái xe đêm\n1:57 Hồi 3 – Tai nạn rớt ví, mất sạch giấy tờ & địa ngục 11 giờ đêm\n2:48 Tua ngược 10 giây – Đổi một câu thôi!\n2:54 Hồi 4 – Phép thử gọi video 10 giây: Kẻ gian né cam vs. Chủ thật quay ngay\n3:27 Hồi 5 – Phòng mát rượi, nắng sớm bình yên & 5 dấu hiệu nhớ kỹ\n\nLưu ý: Tình huống trong phim được dựng lại nhằm mục đích cảnh báo cộng đồng. Nhân vật, địa điểm, số điện thoại, tài khoản và số liệu đều là hư cấu.",
+    "pinned_comment": "📌 Ai chuẩn bị đưa đại gia đình đi chơi dịp lễ nhớ lưu lại và gửi vào nhóm nhà mình nha! Trước khi chuyển cọc nhà nghỉ hay homestay nhận qua tài khoản cá nhân, hãy nhờ bật gọi video 10 giây có tương tác trực tiếp (vẫy tay, quay cái sân đậu xe với cái phòng cho dễ tìm đường). Hễ ai lấy cớ bận, sóng yếu hoặc đòi gửi clip quay sẵn là dừng ngay! (Lưu ý: không bình luận tên cá nhân, tên cơ sở, SĐT hay STK thật bên dưới nhé.)",
+    "hashtags": [
+      "#tèocảnhgiác",
+      "#bóctrầnlừađảo",
+      "#cảnhgiáclừađảo",
+      "#vạnchuyện"
+    ],
+    "tags": [
+      "lừa đảo đặt cọc phòng nghỉ",
+      "đặt phòng mùa lễ hội",
+      "10 giây đổi cả vũ trụ",
+      "gọi video kiểm chứng đặt phòng",
+      "tèo cảnh giác",
+      "vạn chuyện",
+      "cảnh giác lừa đảo"
+    ],
+    "category": "Education (Giáo dục)",
+    "playlist": "Tèo Cảnh Giác – Hồ Sơ Chuyên Sâu 16:9",
+    "thumbnail_sec": 133.69
+  }
+}
