@@ -102,14 +102,14 @@
 - `l04_minh` **MINH**: Trúng đơn này là dư sức bù tiền sửa sảnh luôn anh. Hồi nãy em dặn bếp kiểm tra kỹ hết rồi.
 - `l05_hung` **HÙNG**: Ừ, giữ lịch phòng kín giúp anh nha Lan. Xong đơn mai là nguyên quý này quán mình nhẹ hẳn.
 
-**`s03_lan_brings_post` · `c03` (Lv C · `pan_left` + Living-Char `Lan/Hùng` + `screen_glow` + `focus_highlight`)** – Hai tiếng sau (`21:48`), quán đã vãn khách. Lan gõ cửa quay lại văn phòng với vẻ lo lắng tự nhiên, đưa điện thoại cho Hùng xem bài đăng ẩn danh **mới lên đúng 18 phút**, chưa ghi tên, mới vài lượt xem, kèm **ảnh góc khuất kho bếp lúc đang dọn cuối ca** và 2 bình luận mồi úp mở tên đường. *(Bong bóng trung tính: "BÀI ĐĂNG ẨN DANH · 18 PHÚT TRƯỚC · Chưa ghi tên quán" · `MỒI NHỬ ĐẦU TIÊN`)*
-- `l06_lan` **LAN**: Anh Hùng coi cái này giùm em. Bài mới đăng chưa ghi tên, nhưng nhìn góc bếp là nhận ra quán mình liền.
-- `l07_lan` **LAN**: Em sợ sáng mai bên chị Trang họ lướt trúng mấy bài kiểu này thì phiền hợp đồng lắm anh.
-- `l08_hung` **HÙNG**: Cảm ơn em báo sớm. Để anh với Minh coi lại.
+**`s03_minh_brings_post` · `c03` (V2 · Lv C · `pan_left` + Living-Char `Minh/Hùng` + `screen_glow` + `focus_highlight`)** – Hai tiếng sau (`21:48`), quán đã vãn khách. **Minh** (KHÔNG có lễ tân) lo lắng cầm điện thoại vào báo Hùng có bài ẩn danh mới đăng hình khu bếp chưa ghi tên quán. *(Bong bóng trung tính: "BÀI ĐĂNG ẨN DANH · Chưa ghi tên quán · Vài lượt xem" · `TỐI TRƯỚC NGÀY KÝ`)*
+- `l06_minh` **MINH**: Anh Hùng coi cái này giùm em. Có bài ẩn danh mới đăng hình khu bếp, chưa ghi tên nhưng nhìn là nhận ra quán mình liền.
+- `l07_minh` **MINH**: Em sợ sáng mai bên chị Trang họ lướt trúng mấy bài kiểu này thì phiền hợp đồng lắm anh.
+- `l08_hung` **HÙNG**: Bình tĩnh đi Minh. Để anh coi kỹ lại đã.
 
-**`s04_office_debate` · `c04` (Lv C · `slow_pull_out` + Living-Char `Minh/Hùng` + `detail_layer` zoom góc kho bếp)** – Lan khép cửa ra quầy lễ tân. Minh cầm điện thoại phóng to tấm ảnh tỏ ra nhẹ nhõm; Hùng nhìn kỹ góc khuất trong khung hình.
-- `l09_minh` **MINH**: Bài này mới đăng chưa tới hai chục phút, có mấy lượt coi à anh. Có ghi tên mình đâu mà lo?
-- `l10_hung` **HÙNG**: Không đơn giản đâu Minh. Góc kho bếp này khách ngồi ngoài sảnh đâu có đi vô chụp được.
+**`s04_office_debate` · `c04` (V2 · Lv C · `slow_pull_out` + Living-Char `Minh/Hùng` + `detail_reveal`)** – Minh nhìn lượt tương tác ít nên hơi nhẹ nhõm; Hùng thận trọng vì bài lên đúng sát ngày ký hợp đồng lớn *(KHÔNG nói lộ chi tiết góc bếp hay nội gián)*.
+- `l09_minh` **MINH**: Mà bài mới lên có mấy lượt coi à anh. Chưa ghi tên mình, chắc cũng không lan nổi đâu ha?
+- `l10_hung` **HÙNG**: Chưa chắc đâu Minh. Sát ngày ký hợp đồng lớn, mấy bài kiểu này hiếm khi tự nhiên xuất hiện lắm.
 
 ---
 
@@ -143,17 +143,17 @@
 
 ### HỒI 4 – BA MẢNH GHÉP, LẬP VI BẰNG & NƯỚC CỜ CHÍN GIỜ NĂM MƯƠI
 
-**`s09_timeline_deduction` · `c09` (Lv C · `zoom_punch` + `slow_push_in` + `red_circle_draw` + `highlighter_sweep` + Living-Char `Hùng/Minh` + `color_mood: noir_evidence`)** – `14:15` cùng chiều trong văn phòng yên tĩnh. Hùng mở máy tính đặt cạnh nhau 3 mảnh chứng cứ: ảnh kho bếp `21:30` & ảnh khu nhập hàng sáng nay; mốc bài đầu mới lên `18 phút` (`highlighter_sweep`); dòng tin nhắc trúng *"tiệc ba trăm khách bên chị Trang"* (`red_circle_draw` + foley `marker_draw`).
-- `l23_hung` **HÙNG**: Minh coi kỹ ba dòng này đi. Tiệc ba trăm khách bên chị Trang… trong quán này chỉ có đúng ba người biết lịch ký.
-- `l24_minh` **MINH**: Ý anh là… hình góc bếp, giờ ký hợp đồng, tới bài mới đăng mười tám phút… có người trong quán tuồn ra ngoài?!
-- `l25_hung` **HÙNG**: Đừng làm lớn chuyện, cũng đừng tự đối chất. Gom hết đường link gốc, tin nhắn với sao kê hai chục triệu đi theo anh liền.
+**`s09_timeline_deduction` · `c09` (V2 · Lv C · `zoom_punch` + `slow_push_in` + `red_circle_draw` + `highlighter_sweep` + Living-Char `Hùng/Minh` + `color_mood: noir_evidence`)** – `14:15` cùng chiều trong văn phòng yên tĩnh. Hùng đối chiếu dữ liệu trên màn hình rồi trầm giọng chỉ ra chi tiết lạnh sống lưng *(không giải thích dài dòng)*:
+- `l23_hung` **HÙNG**: Minh coi kỹ đi. Lịch ký ba trăm khách bên chị Trang… cả quán này chỉ có đúng ba người biết.
+- `l24_minh` **MINH**: Khoan đã… ý anh là trong quán mình…?
+- `l25_hung` **HÙNG**: Đừng đoán, cũng đừng hỏi ai. Gom hết đường link gốc, tin nhắn với sao kê hai chục triệu đi theo anh liền.
 
 **`s10_notary_and_police` · `c10 → c10_police` (Lv C · `pan_right` + `detail_reveal` dấu đỏ `VI BẰNG` + `ambient_particles` + `light_sweep`)** – Nắng chiều (`16:30`): Hùng và Minh bước ra khỏi văn phòng **Thừa phát lại** cầm tập hồ sơ đóng dấu đỏ **`VI BẰNG`** *(ghi nhận nguyên hiện trạng hai bài đăng, ID trang và tin nhắn)*, rồi nối tiếp bước ra khỏi cổng **cơ quan công an** với biên nhận tiếp nhận tin báo. *(Bong bóng trung tính: "16:30 · ĐÃ LẬP VI BẰNG HIỆN TRẠNG & NỘP ĐƠN TRÌNH BÁO" · `CHỐT CHỨNG CỨ HỢP PHÁP`)*
 - `l26_hung` **HÙNG**: Lập vi bằng xong rồi, nộp hồ sơ trình báo cũng xong rồi. Tụi nó có xóa bài cũng hết đường chối.
 
-**`s11_intentional_bait_lan` · `c11` (Lv C · `static_hold` + Living-Char 2.5 `Lan` `eye_gaze` + `eye_blink`/`mouth_sync` `Hùng/Minh/Lan` + `light_shift`)** – `21:50` tối cùng ngày trong văn phòng, cửa kính khép hờ. Thấy bóng **Lan** đi từ hành lang tới ôm sổ chốt bàn, Hùng khẽ ra hiệu Minh, hạ nhẹ màn hình rồi nói đủ rõ ngay lúc Lan gõ cửa bước vào đặt sổ. Ánh mắt Lan khựng đúng nửa giây (`eye_gaze` + `low_accent`) rồi cười lễ phép lui ra.
+**`s11_intentional_bait_lan` · `c11` (V2 · Lv C · `static_hold` + `focus_highlight` + `light_shift` + Living-Char `Hùng/Minh`)** – `21:50` tối cùng ngày trong văn phòng. Lan vừa đặt sổ chốt bàn xong và **đã quay lưng bước tới cửa kính lối ra** (góc nhìn 3/4 từ phía sau, KHÔNG quay mặt lộ liễu). Đúng lúc tay cô đặt lên tay nắm cửa, Hùng điềm tĩnh nói với Minh phía sau; vai và bàn tay Lan khựng cứng cực nhẹ nửa nhịp (*"hơi nhột"*) rồi vẫn điềm nhiên bước ra.
 - `l27_hung` **HÙNG**: Minh ơi, anh không chuyển nữa. Giữ nguyên đường link đi, sáng mai mình ra lập vi bằng rồi báo công an.
-- `l28_lan` **LAN**: Dạ… em gửi sổ chốt bàn tối nay nha anh. Em xin phép ra quầy trước ạ.
+- `l28_lan` **LAN**: Dạ, em xin phép ra quầy trước nha anh.
 - `l29_minh` **MINH**: Ủa anh… hồi chiều mình lập vi bằng với trình báo công an xong hết rồi mà, sao anh nói sáng mai mới đi?
 - `l30_hung` **HÙNG**: Để coi tối nay… hai cái bài đăng kia có tự biến mất không.
 
@@ -172,14 +172,11 @@
 
 ### KẾT MỞ SAU THẺ NHỚ KỸ (CODA – ĐỘC LẬP 100%)
 
-**`s14_coda_front_desk` · `c14` (Lv B · 2.5D `pan_left` + `rack_focus` Lan ↔ mặt kính phản chiếu Hùng + `head_micro_tilt` + `Hùng` `eye_gaze` + Living-Char `Hùng/Lan`)** – Sảnh nhà hàng buổi sáng. Lan đứng sau quầy lễ tân cười tươi đón khách, đinh ninh mọi dấu vết đã xóa kịp đêm qua. Hùng đi ngang qua quầy, dừng lại một nhịp bình thản; đến lúc anh bước đi, hình phản chiếu qua mặt kính quầy lễ tân cho thấy ánh mắt anh lạnh đi đúng một nhịp (`eye_gaze`).
-- `l34_hung` **HÙNG**: Lan này. Cảm ơn em hôm trước báo anh sớm vụ bài đăng nha.
-- `l35_lan` **LAN**: Dạ có gì đâu anh, em chỉ lo ảnh hưởng tới nhà hàng mình thôi ạ.
+**`s14_coda_front_desk` · `c14` (V2 · Lv B · 2.5D `pan_left` + `rack_focus` + `head_micro_tilt` + `Hùng` `eye_gaze` + Living-Char `Hùng/Lan`)** – Sảnh nhà hàng buổi sáng. Lan đứng sau quầy lễ tân điềm tĩnh, chuyên nghiệp như không hề có chuyện gì. Hùng đi ngang qua quầy nói chuyện hoàn toàn bình thường, đến lúc anh rời đi ánh mắt mới lạnh đi đúng một nhịp (`eye_gaze`).
+- `l34_hung` **HÙNG**: Sáng nay sảnh đông quá ha Lan. Lịch tiệc tuần này em giữ kỹ giùm anh nha.
+- `l35_lan` **LAN**: Dạ anh yên tâm, em xếp gọn hết rồi ạ.
 
-**`s15_coda_dark_room_reveal` · `c15 → c15_stamp` (Lv C · `film_burn` + `slow_push_in` + `typing_indicator` + `chat_bubbles` + `phone_waveform` `Admin` + `detail_reveal` dấu đỏ `16:30` + `chromatic_pulse` + `shakes` 1 mốc)** – Cắt nhanh về chiếc điện thoại trên bàn trong căn phòng tối *(nhãn mốc giờ: `22:14 ĐÊM QUA`)*, cuộc trò chuyện trung tính với **`LAN – LỄ TÂN`**:
-- *(Bong bóng cũ, kèm ảnh góc kho bếp):* `"Mai 10h ký tiệc 300 khách bên chị Trang. Chủ quán đang rất lo."`
-- *(Bong bóng gửi lúc `22:14` sau nhịp `typing_indicator`):* `"Ổng không chuyển sáu chục đâu. Sáng mai đi lập vi bằng báo công an. Xóa sạch bài với khóa trang liền đi."`
-- *(Bong bóng trả lời lúc `22:15` khớp giọng trầm lạnh của `Admin` + `phone_waveform`):*
+**`s15_coda_dark_room_reveal` · `c15 → c15_stamp` (V2 Kiểu A · Lv C · `film_burn` + `slow_push_in` + `phone_waveform` `Admin` + `detail_reveal` dấu đỏ `16:30` + `chromatic_pulse` + `shakes` 1 mốc)** – Cắt nhanh về căn phòng tối (`22:15 ĐÊM QUA`) — **KHÔNG hiện khung chat lộ tên `"LAN – LỄ TÂN"`**, chỉ hiện thoáng ánh sáng màn hình điện thoại trên bàn tối cùng giọng trầm lạnh của **Admin**:
 - `l36_admin_p` **ADMIN** *(giọng lạnh gọn)*: Rõ. Đã xóa sạch hai trang. Tạm ngưng chỗ này, yên tâm không lộ đâu.
 - **CHUYỂN CẮT DỨT KHOÁT (`detail_reveal` + `chromatic_pulse` + `shakes`):** Màn hình điện thoại tắt phụt → Cắt thẳng sang cận cảnh dấu đỏ trên tập hồ sơ trong văn phòng Hùng: **`VI BẰNG & TIẾP NHẬN TIN BÁO · 16:30 HÔM QUA`** *(tiếng khép tập hồ sơ + **`impact` TRẦM → CẮT ĐEN ĐỘT NGỘT!**)*.
 
