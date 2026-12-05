@@ -1,21 +1,20 @@
 # -*- coding: utf-8 -*-
 """
 Shared Visual Motion Engine (`03_ENGINE/motion_fx.py`) – Visual Motion Upgrade (Level 3 + Living-Character 2.5)
-với cấu hình an toàn phần cứng (Hardware Safety Profile: `dual16gb_cpu_l480` · ThinkPad L480 · Intel i5-8250U · 16GB Dual-Channel · UHD 620).
+với cơ chế Auto Hardware Profile (`03_ENGINE/hw_profile.py`):
+  * Tự mở khóa toàn lực trên máy mạnh (VD: Apple M5 Max · 18C/32G · 36GB Unified · VideoToolbox đa nhân · sẵn sàng nâng cấp Level 3.5/4/4.5).
+  * Tự hạ cấp an toàn tuyệt đối về `dual16gb_cpu_l480` khi chạy trên ThinkPad L480 (4 worker CPU · Level 3 · không cần sửa `episode.json`).
 
 Hỗ trợ 4 cấp xử lý hình ảnh gọn nhẹ tăng tốc bằng OpenCV (`cv2`) + Pillow + NumPy + FFmpeg:
   * Level A — Static Cinematic Motion (preset đa dạng + easing + static_hold, bỏ zoom lặp máy móc)
-  * Level B — 2.5D Parallax (tối đa 4 lớp BG/Mid/Subject/FG, hỗ trợ Rack Focus `blur_from/blur_to <= 8.0px` + `breathing` + `head_micro_tilt`)
+  * Level B — 2.5D Parallax (tối đa 4–6 lớp tùy máy, hỗ trợ Rack Focus + `breathing` + `head_micro_tilt`)
   * Level C — Object / Detail Motion + Living-Character 2.5 + Atmosphere & Evidence FX:
       - Living-Character: `eye_blink`, `mouth_sync` (3–4 trạng thái gồm âm tròn `round_image`), `eye_gaze`, `expr_swap`
       - Đạo diễn & Vật chứng: `split_screen` (cảnh chia đôi 2 nhân vật), `phone_waveform`, `red_circle_draw`, `highlighter_sweep`, `animated_counter`, `typing_indicator`, `detail_reveal`, `cursor_click`, `focus_highlight`, `detail_layer`
       - Không khí & Màu phim: `screen_glow`, `light_shift`, `rain_layer`, `ambient_particles`, `light_sweep`, `color_mood`, `chromatic_pulse`
-  * Level D — Optional Pre-rendered External Clip (tuyệt đối KHÔNG chạy AI I2V/diffusion cục bộ; luôn có fallback về ảnh tĩnh)
+  * Level D — Pre-rendered / Local AI Clip (trên L480 chỉ phát lại clip `.mp4` sẵn có; luôn có fallback về ảnh tĩnh)
 
-Các hiệu ứng nặng vẫn LOẠI TRỪ trên phần cứng không có GPU rời:
-  * AI video / diffusion / AI lip-sync cục bộ (`local_ai_video`, `local_ai_lipsync`), Blender / 3D rendering thời gian thực.
-
-100% tương thích ngược với mọi tập cũ Level 1 & Level 2.
+100% tương thích ngược với mọi tập cũ Level 1, Level 2 & Level 3 trên cả 2 máy.
 """
 from __future__ import annotations
 
@@ -29,6 +28,7 @@ from typing import Any
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
+import hw_profile
 from motion_fx_l3 import (
     COLOR_MOOD_PRESETS,
     HAS_CV2,
@@ -46,34 +46,48 @@ from motion_fx_l3 import (
 )
 
 # ----------------------------------------------------------------------------
-# Hardware Safety Limits (ThinkPad L480 · i5-8250U · 16GB Dual-Channel · UHD 620)
+# Auto Hardware Safety Limits (`03_ENGINE/hw_profile.py`: M5 Max ↔ ThinkPad L480)
 # ----------------------------------------------------------------------------
 
-HARDWARE_PROFILE = "dual16gb_cpu_l480"
-MAX_PARALLAX_LAYERS = 4         # Tối đa 4 lớp (BG, Mid, Subject, FG) — an toàn trên 16GB RAM
-MAX_PARALLAX_BLUR = 8.0         # Mở khóa Rack Focus / DoF mượt (tính 1 lần lúc nạp cảnh, blend siêu nhẹ)
-PARALLAX_OVERSAMPLE_CAP = 1.25  # Biên dolly/pan/tilt rộng & sắc nét hơn trên 16GB Dual-Channel
-MAX_REVEAL_FEATHER_PX = 14      # Làm mềm biên ROI sạch hơn
-MAX_GLOW_RADIUS_FRAC = 0.36     # Vùng screen_glow linh hoạt
-MAX_BREATHE_AMP_PX = 6.0        # Giới hạn biên độ thở nhẹ trên layer 2.5D
-MAX_BREATHE_SCALE = 0.012       # Giới hạn co giãn nhịp thở nhẹ <= 1.2%
-MAX_HEAD_TILT_DEG = 2.2         # Giới hạn góc nghiêng đầu vi mô (head_micro_tilt <= ±2.2°)
-DEFAULT_RENDER_WORKERS = 4      # Render song song 4 phân đoạn (tối ưu 4C/8T + 16GB Dual-Channel; thực đo 47s vs 88s bản đơn luồng)
+HARDWARE_PROFILE: str = "dual16gb_cpu_l480"
+HARDWARE_TIER: str = "l3_cpu"
+MAX_PARALLAX_LAYERS: int = 4
+MAX_PARALLAX_BLUR: float = 8.0
+PARALLAX_OVERSAMPLE_CAP: float = 1.25
+MAX_REVEAL_FEATHER_PX: int = 14
+MAX_GLOW_RADIUS_FRAC: float = 0.36
+MAX_BREATHE_AMP_PX: float = 6.0
+MAX_BREATHE_SCALE: float = 0.012
+MAX_HEAD_TILT_DEG: float = 2.2
+DEFAULT_RENDER_WORKERS: int = 4
+MAX_RENDER_WORKERS: int = 4
+EXCLUDED_HEAVY_FX: dict[str, str] = {}
 
-EXCLUDED_HEAVY_FX: dict[str, str] = {
-    "local_ai_video": (
-        "Bị loại trừ theo Hardware Safety Profile (không có GPU rời trên ThinkPad L480) "
-        "-> dùng Level D nạp clip dựng ngoài hoặc Level B/C"
-    ),
-    "local_ai_lipsync": (
-        "Bị loại trừ theo Hardware Safety Profile (Wav2Lip/LivePortrait/SadTalker quá chậm & dễ méo mặt trên CPU) "
-        "-> dùng Living-Character 'mouth_sync' (3–4 trạng thái) + 'eye_blink' + 'eye_gaze' qua face_roi_prep.py"
-    ),
-    "blender_3d": (
-        "Bị loại trừ theo Hardware Safety Profile (3D rendering nặng trên i5-8250U iGPU) "
-        "-> dùng Level B 2.5D Parallax + Rack Focus"
-    ),
-}
+
+def sync_hardware_profile(requested: str | None = None) -> dict[str, Any]:
+    """Synchronize motion_fx runtime limits from active Auto Hardware Profile (or explicit override)."""
+    global HARDWARE_PROFILE, HARDWARE_TIER, MAX_PARALLAX_LAYERS, MAX_PARALLAX_BLUR
+    global PARALLAX_OVERSAMPLE_CAP, MAX_REVEAL_FEATHER_PX, MAX_GLOW_RADIUS_FRAC
+    global MAX_BREATHE_AMP_PX, MAX_BREATHE_SCALE, MAX_HEAD_TILT_DEG
+    global DEFAULT_RENDER_WORKERS, MAX_RENDER_WORKERS, EXCLUDED_HEAVY_FX
+    prof = hw_profile.refresh_active_profile(requested) if requested is not None else hw_profile.ACTIVE_PROFILE
+    HARDWARE_PROFILE = str(prof["id"])
+    HARDWARE_TIER = str(prof["tier"])
+    MAX_PARALLAX_LAYERS = int(prof["max_parallax_layers"])
+    MAX_PARALLAX_BLUR = float(prof["max_parallax_blur"])
+    PARALLAX_OVERSAMPLE_CAP = float(prof["parallax_oversample_cap"])
+    MAX_REVEAL_FEATHER_PX = int(prof["max_reveal_feather_px"])
+    MAX_GLOW_RADIUS_FRAC = float(prof["max_glow_radius_frac"])
+    MAX_BREATHE_AMP_PX = float(prof["max_breathe_amp_px"])
+    MAX_BREATHE_SCALE = float(prof["max_breathe_scale"])
+    MAX_HEAD_TILT_DEG = float(prof["max_head_tilt_deg"])
+    DEFAULT_RENDER_WORKERS = int(prof["default_workers"])
+    MAX_RENDER_WORKERS = int(prof["max_workers"])
+    EXCLUDED_HEAVY_FX = dict(prof.get("excluded_heavy_fx") or {})
+    return prof
+
+
+sync_hardware_profile()
 
 # ----------------------------------------------------------------------------
 # Taxonomy & Presets (Level 2 Standard)
@@ -1403,12 +1417,16 @@ def infer_motion_level(sc: dict) -> str:
 
 def audit_episode_motion(ep) -> dict[str, Any]:
     """Audit episode Visual Motion Plan with strict Cumulative Inheritance (CHECK 1 -> CHECK 2 -> CHECK 3)
-    and Hardware Safety (`dual16gb_cpu_l480`) standards across both factories (`16:9` & `9:16`)."""
+    and active Auto Hardware Profile (`m5max` / `dual16gb_cpu_l480`) across both factories (`16:9` & `9:16`)."""
     cfg = ep.cfg
     mu_raw = str(cfg.get("motion_upgrade", "")).strip().lower()
-    is_level3 = mu_raw in ("level3", "v3", "3")
+    is_level4 = mu_raw in ("level4", "v4", "4", "level3.5", "v3.5", "3.5")
+    is_level3 = is_level4 or mu_raw in ("level3", "v3", "3")
     is_level2 = is_level3 or mu_raw in ("level2", "v2", "2") or bool(cfg.get("motion_plan"))
-    motion_version = "level3" if is_level3 else ("level2" if is_level2 else "legacy")
+    motion_version = (
+        ("level4" if mu_raw in ("level4", "v4", "4") else "level3.5") if is_level4
+        else ("level3" if is_level3 else ("level2" if is_level2 else "legacy"))
+    )
     fmt_key = "landscape" if getattr(ep, "is_landscape", True) else "portrait"
     min_req = dict(INHERITANCE_MIN_REQUIREMENTS[fmt_key])
     scenes = sorted(cfg.get("scenes", []), key=lambda s: float(s.get("start", 0.0)))
@@ -1561,7 +1579,7 @@ def audit_episode_motion(ep) -> dict[str, Any]:
                 if pn.get("detail_fx"):
                     panel_fx_names.extend(audit_detail_fx_list(f"{sid}:panel{pidx}", pn["detail_fx"], sc))
 
-        # Validate Level B parallax + Hardware Safety caps (max 4 layers, blur <= 8.0px, head_tilt <= 2.2°)
+        # Validate Level B parallax + Auto Hardware Safety caps (graceful cross-machine clamp on L480!)
         px = sc.get("parallax")
         if px:
             layers = px.get("layers") or []
@@ -1569,9 +1587,14 @@ def audit_episode_motion(ep) -> dict[str, Any]:
                 warnings.append(f"Cảnh {sid}: parallax có < 2 lớp -> sẽ tự hạ cấp về Level A")
             else:
                 feature_counts["parallax_scenes"] += 1
-            if len(layers) > MAX_PARALLAX_LAYERS:
+            if len(layers) > hw_profile.ABSOLUTE_MAX_PARALLAX_LAYERS:
                 errors.append(
-                    f"Cảnh {sid}: parallax có {len(layers)} lớp (vượt giới hạn an toàn phần cứng tối đa {MAX_PARALLAX_LAYERS} lớp)"
+                    f"Cảnh {sid}: parallax có {len(layers)} lớp (vượt trần dự án tối đa {hw_profile.ABSOLUTE_MAX_PARALLAX_LAYERS} lớp)"
+                )
+            elif len(layers) > MAX_PARALLAX_LAYERS:
+                warnings.append(
+                    f"Cảnh {sid}: parallax có {len(layers)} lớp (vượt ngưỡng profile '{HARDWARE_PROFILE}' = {MAX_PARALLAX_LAYERS} lớp) "
+                    f"-> tự hạ cấp an toàn lấy {MAX_PARALLAX_LAYERS} lớp đầu"
                 )
             for idx, ly in enumerate(layers[:MAX_PARALLAX_LAYERS]):
                 lp = ly.get("image")
@@ -1756,6 +1779,7 @@ def audit_episode_motion(ep) -> dict[str, Any]:
 
     return {
         "hardware_profile": HARDWARE_PROFILE,
+        "hardware_info": hw_profile.hardware_summary(),
         "has_cv2": HAS_CV2,
         "motion_version": motion_version,
         "is_level2": is_level2,

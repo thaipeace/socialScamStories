@@ -16,15 +16,16 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 from core import FFMPEG, Episode, GateError, load_json, rel, save_json
+import hw_profile
+import motion_fx
 from motion_fx import (
-    DEFAULT_RENDER_WORKERS,
-    HARDWARE_PROFILE,
     HAS_CV2,
     apply_post_camera_fx,
     apply_pre_camera_fx,
@@ -646,7 +647,7 @@ def _validate_scene_paths(ep: Episode, sc: dict) -> None:
     has_vid = bool(sc.get("video")) and sc.get("video_enabled", True) and ep.resolve_asset(sc["video"]).is_file()
     px_layers = (sc.get("parallax") or {}).get("layers") or []
     has_px = len(px_layers) >= 2 and all(
-        bool(ly.get("image")) and ep.resolve_asset(ly["image"]).is_file() for ly in px_layers[:4]
+        bool(ly.get("image")) and ep.resolve_asset(ly["image"]).is_file() for ly in px_layers[:motion_fx.MAX_PARALLAX_LAYERS]
     )
     sp_panels = (sc.get("split_screen") or {}).get("panels") or []
     has_sp = len(sp_panels) == 2 and all(
@@ -684,11 +685,15 @@ def _load_scene_runtime(ep: Episode, sc: dict, W: int, H: int, FPS: int, oversam
             sc["_effective_level"] = "A"
             return
 
+    def flush_detail_warnings() -> None:
+        if sc.get("_detail_warnings") and not logged:
+            for w_msg in sc["_detail_warnings"]:
+                print(f"    [motion warn · {sid}] {w_msg}")
+                detail_warnings.append({"scene_id": sid, "warning": w_msg})
+        sc["_detail_warnings"] = []
+
     sc["_detail_fx"] = prepare_detail_fx(ep, sc, W, H, oversample)
-    if sc.get("_detail_warnings") and not logged:
-        for w_msg in sc["_detail_warnings"]:
-            print(f"    [motion warn · {sid}] {w_msg}")
-            detail_warnings.append({"scene_id": sid, "warning": w_msg})
+    flush_detail_warnings()
 
     # Level D — External pre-rendered clip
     video_enabled = sc.get("video_enabled", True)
@@ -707,6 +712,7 @@ def _load_scene_runtime(ep: Episode, sc: dict, W: int, H: int, FPS: int, oversam
     # Level 3 — Dynamic 2-panel Split-Screen
     if sc.get("split_screen"):
         sp_rt = prepare_split_screen_scene(ep, sc, W, H, oversample)
+        flush_detail_warnings()
         if sp_rt is not None:
             sc["_split_screen"] = sp_rt
             sc["_effective_level"] = "C"
@@ -714,9 +720,10 @@ def _load_scene_runtime(ep: Episode, sc: dict, W: int, H: int, FPS: int, oversam
         elif sc.get("_motion_fallback"):
             record_fb(sc["_motion_fallback"])
 
-    # Level B — 2–4 layer 2.5D parallax (+ Rack Focus + Head Micro-Tilt)
+    # Level B — 2–6 layer 2.5D parallax (+ Rack Focus + Head Micro-Tilt; auto-clamped to 4 on L480)
     if sc.get("parallax"):
         px_rt = prepare_parallax(ep, sc, W, H, oversample)
+        flush_detail_warnings()
         if px_rt is not None:
             sc["_parallax"] = px_rt
             sc["_effective_level"] = "B"
@@ -814,22 +821,37 @@ def _paste_rgba_crop(dst_rgb: Image.Image, crop_rgba: Image.Image, pos: tuple[in
 
 
 # ----------------------------------------------------------------------------
-# Encoder detection & Parallel Chunk Render Engine (`dual16gb_cpu_l480`)
+# Encoder detection & Parallel Chunk Render Engine (Auto-Profile: M5 Max ↔ L480)
 # ----------------------------------------------------------------------------
 
 _QSV_PROBE_CACHE: bool | None = None
+_VT_PROBE_CACHE: bool | None = None
 
 
-def detect_video_encoder(preferred: str = "auto", workers: int = 1) -> str:
-    """Detect fastest reliable H.264 encoder:
-      - Multi-worker (`workers > 1`): uses `libx264` by default (Intel UHD 620 QSV hardware engine
-        stalls severely under concurrent multi-process QSV sessions; benchmarked on ThinkPad L480).
-      - Single-worker (`workers == 1`) or explicit `--encoder qsv`: probes `h264_qsv`, falls back to `libx264`."""
-    pref = str(preferred or "auto").strip().lower()
-    if pref in ("x264", "libx264", "cpu"):
-        return "libx264"
-    if pref == "auto" and workers > 1:
-        return "libx264"
+def _probe_vt_encoder() -> bool:
+    global _VT_PROBE_CACHE
+    if _VT_PROBE_CACHE is None:
+        if sys.platform != "darwin":
+            _VT_PROBE_CACHE = False
+        else:
+            try:
+                r = subprocess.run(
+                    [
+                        FFMPEG, "-y", "-v", "error", "-f", "lavfi",
+                        "-i", "testsrc=duration=0.2:size=640x360:rate=30",
+                        "-c:v", "h264_videotoolbox", "-profile:v", "high",
+                        "-q:v", "68", "-allow_sw", "1", "-pix_fmt", "yuv420p",
+                        "-f", "null", "-",
+                    ],
+                    capture_output=True, text=True, timeout=8,
+                )
+                _VT_PROBE_CACHE = (r.returncode == 0)
+            except Exception:  # noqa: BLE001
+                _VT_PROBE_CACHE = False
+    return bool(_VT_PROBE_CACHE)
+
+
+def _probe_qsv_encoder() -> bool:
     global _QSV_PROBE_CACHE
     if _QSV_PROBE_CACHE is None:
         try:
@@ -846,10 +868,36 @@ def detect_video_encoder(preferred: str = "auto", workers: int = 1) -> str:
             _QSV_PROBE_CACHE = (r.returncode == 0)
         except Exception:  # noqa: BLE001
             _QSV_PROBE_CACHE = False
-    if _QSV_PROBE_CACHE:
+    return bool(_QSV_PROBE_CACHE)
+
+
+def detect_video_encoder(preferred: str = "auto", workers: int = 1) -> str:
+    """Detect fastest reliable H.264 encoder for active Hardware Profile:
+      - Apple Silicon (`apple_silicon_max` / `apple_silicon_pro`): prioritizes `h264_videotoolbox`
+        across both single-worker and multi-worker renders (~212 fps @ 10w on M5 Max).
+      - ThinkPad L480 / Intel CPU (`dual16gb_cpu_l480`): multi-worker uses `libx264` (avoids UHD 620
+        concurrent QSV stall); single-worker or explicit `--encoder qsv` probes `h264_qsv`."""
+    pref = str(preferred or "auto").strip().lower()
+    if pref in ("x264", "libx264", "cpu"):
+        return "libx264"
+    if pref in ("vt", "videotoolbox", "h264_videotoolbox", "metal"):
+        if _probe_vt_encoder():
+            return "h264_videotoolbox"
+        print("    [encoder warn] h264_videotoolbox không khả dụng trên máy này -> fallback an toàn sang libx264")
+        return "libx264"
+    if pref in ("qsv", "h264_qsv"):
+        if _probe_qsv_encoder():
+            return "h264_qsv"
+        print("    [encoder warn] h264_qsv không khả dụng trên máy này -> fallback an toàn sang libx264")
+        return "libx264"
+
+    # Automatic mode (`auto`) follows active Hardware Profile
+    if hw_profile.can_use("videotoolbox") and _probe_vt_encoder():
+        return "h264_videotoolbox"
+    if workers > 1 and not hw_profile.ACTIVE_PROFILE.get("allow_multi_hw_encoder", False):
+        return "libx264"
+    if hw_profile.can_use("qsv") and _probe_qsv_encoder():
         return "h264_qsv"
-    if pref == "qsv":
-        print("    [encoder warn] h264_qsv không khả dụng -> fallback an toàn sang libx264")
     return "libx264"
 
 
@@ -858,6 +906,12 @@ def _build_ffmpeg_cmd(W: int, H: int, FPS: int, out_mp4: Path, encoder: str, thr
         FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-vcodec", "rawvideo",
         "-s", f"{W}x{H}", "-pix_fmt", "rgb24", "-r", str(FPS), "-i", "-", "-an",
     ]
+    if encoder == "h264_videotoolbox":
+        return base + [
+            "-c:v", "h264_videotoolbox", "-profile:v", "high",
+            "-q:v", "68", "-g", str(FPS * 2), "-allow_sw", "1",
+            "-pix_fmt", "yuv420p", str(out_mp4),
+        ]
     if encoder == "h264_qsv":
         return base + [
             "-vf", "format=nv12", "-c:v", "h264_qsv", "-preset", "medium",
@@ -873,6 +927,8 @@ def _build_ffmpeg_cmd(W: int, H: int, FPS: int, out_mp4: Path, encoder: str, thr
 def _render_chunk_worker(task: dict) -> dict:
     """Top-level spawn-safe worker rendering a contiguous frame slice [start_frame, end_frame)."""
     t0_wall = time.perf_counter()
+    if task.get("hw_profile"):
+        motion_fx.sync_hardware_profile(task["hw_profile"])
     ep = Episode(task["episode_id"], task["factory_dir"])
     cv = Canvas(ep)
     W, H, FPS, DUR = ep.width, ep.height, ep.fps, ep.duration
@@ -1014,10 +1070,12 @@ def _render_chunk_worker(task: dict) -> dict:
 # ----------------------------------------------------------------------------
 
 def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
-        workers: int = 0, encoder: str = "auto") -> dict:
+        workers: int = 0, encoder: str = "auto", profile: str | None = None) -> dict:
     t0_total = time.perf_counter()
+    if profile is not None:
+        motion_fx.sync_hardware_profile(profile)
     mode_tag = " · SAFE-MOTION (Level A)" if safe_motion else ""
-    print(f"=== GATE 4: TIMELINE & SAFE ZONE [{ep.factory_name} · {ep.aspect_label}{mode_tag}] – {ep.id} ===")
+    print(f"=== GATE 4: TIMELINE & SAFE ZONE [{ep.factory_name} · {ep.aspect_label} · {motion_fx.HARDWARE_PROFILE}{mode_tag}] – {ep.id} ===")
     cfg = ep.cfg
     cv = Canvas(ep)
     W, H, FPS, DUR = ep.width, ep.height, ep.fps, ep.duration
@@ -1040,7 +1098,7 @@ def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
 
     # --- scenes: validate paths ONLY (lazy sliding-window load keeps max 1–2 scenes per worker in RAM) ---
     mu_raw = str(cfg.get("motion_upgrade", "")).strip().lower()
-    is_level2 = mu_raw in ("level2", "v2", "2", "level3", "v3", "3") or bool(cfg.get("motion_plan"))
+    is_level2 = mu_raw in ("level2", "v2", "2", "level3", "v3", "3", "level3.5", "v3.5", "3.5", "level4", "v4", "4") or bool(cfg.get("motion_plan"))
     scenes = []
     fallbacks: list[dict] = []
     detail_warnings: list[dict] = []
@@ -1214,24 +1272,28 @@ def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
             for sc in scenes:
                 unload_scene_runtime(sc)
     else:
+        max_w = int(motion_fx.MAX_RENDER_WORKERS)
+        def_w = int(motion_fx.DEFAULT_RENDER_WORKERS)
+        max_useful_w = max(1, total_frames // max(1, int(round(FPS * 1.5))))
         if workers is None or int(workers) <= 0:
-            used_workers = DEFAULT_RENDER_WORKERS if total_frames >= FPS * 12 else 1
+            used_workers = min(def_w, max_useful_w) if total_frames >= FPS * 12 else 1
         else:
-            used_workers = max(1, min(4, int(workers)))
+            used_workers = max(1, min(max_w, max_useful_w, int(workers)))
         if total_frames < FPS * 6:
             used_workers = 1
-        # Explicit --encoder qsv runs single-worker to avoid UHD 620 multi-session QSV stall
-        if str(encoder or "auto").strip().lower() == "qsv" and used_workers > 1:
+        # Explicit --encoder qsv runs single-worker on profiles without multi-session HW encode (Intel UHD 620)
+        enc_pref = str(encoder or "auto").strip().lower()
+        if enc_pref in ("qsv", "h264_qsv") and not hw_profile.ACTIVE_PROFILE.get("allow_multi_hw_encoder", False) and used_workers > 1:
             print("    [encoder note] h264_qsv trên UHD 620 chỉ tối ưu 1 phiên -> tự đặt workers=1 (dùng --encoder auto/x264 cho đa nhân)")
             used_workers = 1
-        used_encoder = detect_video_encoder(encoder, workers=used_workers)
+        used_encoder = detect_video_encoder(enc_pref, workers=used_workers)
 
         cpu_cnt = os.cpu_count() or 4
-        threads_pw = max(2, min(4, cpu_cnt // used_workers))
+        threads_pw = max(2, min(4, max(1, cpu_cnt // max(1, used_workers))))
         cv_tag = "cv2" if HAS_CV2 else "PIL"
         print(
             f" -> Render {total_frames} frames ({DUR}s @ {FPS}fps, {W}x{H}) "
-            f"[{used_encoder} · {used_workers} worker(s) · {cv_tag}] -> {out_mp4.name}"
+            f"[{used_encoder} · {used_workers} worker(s) · {cv_tag} · {motion_fx.HARDWARE_PROFILE}] -> {out_mp4.name}"
         )
 
         # Serializable overlay table for workers
@@ -1253,6 +1315,7 @@ def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
             res = _render_chunk_worker({
                 "episode_id": ep.id,
                 "factory_dir": str(ep.factory_dir),
+                "hw_profile": motion_fx.HARDWARE_PROFILE,
                 "chunk_idx": 0,
                 "total_chunks": 1,
                 "start_frame": 0,
@@ -1289,6 +1352,7 @@ def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
                 tasks.append({
                     "episode_id": ep.id,
                     "factory_dir": str(ep.factory_dir),
+                    "hw_profile": motion_fx.HARDWARE_PROFILE,
                     "chunk_idx": wi,
                     "total_chunks": used_workers,
                     "start_frame": f0,
@@ -1368,7 +1432,8 @@ def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
         "preview_only": preview_only,
         "canvas": {"width": W, "height": H, "fps": FPS, "aspect_ratio": ep.aspect_label, "total_frames": total_frames, "total_duration_sec": DUR},
         "render_stats": {
-            "hardware_profile": HARDWARE_PROFILE,
+            "hardware_profile": motion_fx.HARDWARE_PROFILE,
+            "hardware_info": hw_profile.hardware_summary(),
             "encoder": used_encoder,
             "workers": used_workers,
             "has_cv2": HAS_CV2,
@@ -1377,7 +1442,7 @@ def run(ep: Episode, preview_only: bool = False, safe_motion: bool = False,
         },
         "safe_zone_rules": {**ep.safe, "all_overlays_compliant": all(o.get("safe_zone_compliant", True) for o in overlays)},
         "motion_summary": {
-            "hardware_profile": HARDWARE_PROFILE,
+            "hardware_profile": motion_fx.HARDWARE_PROFILE,
             "motion_version": motion_audit["motion_version"],
             "safe_motion_mode": safe_motion,
             "is_level2": is_level2,

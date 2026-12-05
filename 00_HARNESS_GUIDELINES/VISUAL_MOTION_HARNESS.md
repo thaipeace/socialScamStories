@@ -161,24 +161,27 @@ Khi motion có tương tác vật lý hoặc sự kiện rõ ràng, ghép foley 
 ## VI. RÀNG BUỘC AN TOÀN PHẦN CỨNG & NĂNG LỰC KỸ THUẬT (`03_ENGINE`)
 
 > [!TIP]
-> **HARDWARE SAFETY PROFILE (`dual16gb_cpu_l480`) — ThinkPad L480 · Intel i5-8250U (4C/8T) · 16GB Dual-Channel DDR4-2400 · Intel UHD 620 (đã nâng cấp 24/11/2026):**
-> 1. **Đã mở khóa & kiểm chứng thực đo:** Tăng tốc xử lý khung bằng **`opencv-python-headless` (`cv2`)**, **render song song đa nhân (`--workers 4`, mặc định tự động `4` worker cho clip `>= 12s`)** kết hợp cơ chế nạp trượt (sliding-window lazy load: tổng RAM 4 worker + FFmpeg chỉ ~`370–550 MB / 16 GB`), tối đa **4 lớp 2.5D**, **Rack Focus blur `<= 8.0px`** (tính 1 lần lúc nạp cảnh), **`head_micro_tilt <= ±2.2°`**, **`split_screen`**, toàn bộ **Level 3 Nhóm 1 + Nhóm 2 + Living-Character 2.5**.
-> 2. **Quy tắc Bộ mã hóa H.264 (`--encoder auto|x264|qsv`):**
->    - Chế độ đa nhân (`--workers 2..4`, mặc định `--encoder auto`): dùng **`libx264`** (`4 worker`: thực đo **47.0s / 450 frames full Level 3 1080p ~ 9.6 fps** — nhanh hơn gần **2×** bản đơn luồng cũ!).
->    - Chế độ đơn nhân (`--workers 1 --encoder qsv`): dùng **`h264_qsv`** (Intel Quick Sync, nhanh hơn `1w x264` ~18%, file gọn hơn ~23%). **KHÔNG chạy nhiều worker `h264_qsv` cùng lúc** (UHD 620 bị nghẽn phiên phần cứng khi >1 phiên song song — engine đã tự chặn).
-> 3. **Vẫn CẤM dùng cục bộ (do không có GPU rời):** AI image-to-video / diffusion / AI lip-sync cục bộ (`Wav2Lip`, `LivePortrait`, `SadTalker`, `MuseTalk`), PyTorch nặng, Blender / 3D rendering thời gian thực.
-> 4. **Fallback bắt buộc:** Mọi hiệu ứng nâng cao đều tùy chọn; hạ cấp tức thì về Level A bằng `"video_enabled": false` hoặc cờ `--safe-motion`.
-> 5. **Lộ trình mở rộng sau này (Phase 2 — sẵn sàng khi cần):** Khi cần tách lớp 2.5D tự động hàng loạt, có thể bổ sung tool chuẩn bị asset ngoại tuyến bằng `onnxruntime` CPU + `isnet-anime` (~170MB) hoặc `Depth Anything V2 Small` (~100MB) — hoàn toàn tách khỏi vòng lặp render Gate 4.
+> **AUTO HARDWARE PROFILE (`03_ENGINE/hw_profile.py` · cập nhật 05/12/2026) — Tự nhận diện song song 2 máy (`apple_silicon_max` ↔ `dual16gb_cpu_l480`):**
+> 1. **Máy chính MacBook Pro Apple M5 Max (`apple_silicon_max` · 18C CPU · 32C GPU Metal 4 · 36GB Unified Memory):**
+>    - Tự động chạy **`10 workers`** (tối đa `16`), bộ mã hóa phần cứng **`h264_videotoolbox`** đa phiên (thực đo **2.12s / 450 frames full Level 3 1080p ~ 212.0 fps** — nhanh gấp **~22×** ThinkPad L480!), mở trần 2.5D tối đa **6 lớp**, Rack Focus blur `<= 16.0px`, `oversample_cap = 1.35`, và mở khóa sẵn các cờ năng lực (`gpu_fx`, `depth_3d`, `local_ai_lipsync`, `local_ai_video`, `blender_3d`) cho lộ trình nâng cấp Level 3.5 / Level 4 / Level 4.5 các tập sau.
+>    - `PreventSleep` hỗ trợ cả Windows (`SetThreadExecutionState`) và macOS (`caffeinate -i -s -w <pid>`).
+> 2. **Máy phụ ThinkPad L480 (`dual16gb_cpu_l480` · Intel i5-8250U 4C/8T · 16GB Dual-Channel · Intel UHD 620 — TỰ ĐỘNG HẠ CẤP AN TOÀN):**
+>    - Khi kéo cùng repo sang L480 và chạy lệnh `run.py gate <EP> 4` bình thường (hoặc thử ngay trên Mac bằng `--profile l480`), engine **tự động nhận diện và lùi sạch về chuẩn L480**: `4 workers`, `libx264` đa nhân (chặn QSV đa phiên UHD 620; dùng `--workers 1 --encoder qsv` cho đơn nhân), tự giới hạn 2.5D về **4 lớp đầu** + blur `<= 8.0px` (chỉ cảnh báo, không báo lỗi chặn Gate 0/4/5), và bỏ qua an toàn các FX GPU/AI nặng (`local_ai_video`, `local_ai_lipsync`, `blender_3d`, `gpu_depth_3d`).
+>    - Nếu tập đã sinh sẵn clip `.mp4` (Level D) trên M5 Max rồi lưu trong `assets/`, L480 vẫn phát lại trực tiếp cực nhẹ mà **giữ nguyên chất lượng hình ảnh** như M5 Max.
+> 3. **Quy tắc Bộ mã hóa H.264 (`--encoder auto|vt|qsv|x264` · `--profile auto|l480|apple_max|apple_pro|workstation`):**
+>    - `auto`: ưu tiên **`h264_videotoolbox`** trên Apple Silicon (cả đơn nhân lẫn đa nhân); trên L480 ưu tiên **`libx264`** khi đa nhân (`2..4w`) và **`h264_qsv`** khi đơn nhân (`1w`).
+>    - Fallback bắt buộc: mọi hiệu ứng nâng cao đều tùy chọn; hạ cấp tức thì về Level A bằng `"video_enabled": false` hoặc cờ `--safe-motion`.
 
-### Kết quả Benchmark thực đo trên ThinkPad L480 (16GB Dual-Channel · 15s @ 1920×1080 30fps · 100% cảnh nhồi đầy Level 3 FX)
-| Chế độ | Encoder | Workers | Thời gian | Tốc độ thực | Khung hình | Ghi chú |
+### Kết quả Benchmark thực đo (15s @ 1920×1080 30fps · 450 frames full Level 3 FX)
+| Máy / Profile | Encoder | Workers | Thời gian | Tốc độ thực | Khung hình | Ghi chú |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| Đơn nhân CPU | `libx264` | 1 | 77.85s | 5.8 fps | 450/450 (`yuv420p`) | Baseline sau tối ưu `cv2` |
-| Đơn nhân QSV | `h264_qsv` | 1 | 65.77s | 6.8 fps | 450/450 (`yuv420p`) | File nhẹ hơn (~22.7 MB), chỉ chạy 1 worker |
-| Đa nhân 3w | `libx264` | 3 | 54.28s | 8.3 fps | 450/450 (`yuv420p`) | Ổn định, tổng RAM ~370 MB |
-| **Đa nhân 4w (Mặc định)** | **`libx264`** | **4** | **46.99s** | **9.6 fps** | **450/450 (`yuv420p`)** | **Nhanh nhất (~1.9×), tổng RAM < 550 MB / 16 GB** |
+| ThinkPad L480 (`dual16gb_cpu_l480`) | `libx264` | 1 | 77.85s | 5.8 fps | 450/450 (`yuv420p`) | Baseline CPU đơn nhân |
+| ThinkPad L480 (`dual16gb_cpu_l480`) | `h264_qsv` | 1 | 65.77s | 6.8 fps | 450/450 (`yuv420p`) | Chỉ chạy 1 worker (UHD 620) |
+| **ThinkPad L480 (Mặc định L480)** | **`libx264`** | **4** | **46.99s** | **9.6 fps** | **450/450 (`yuv420p`)** | **An toàn L480, tổng RAM < 550 MB / 16 GB** |
+| MacBook Pro M5 Max (`apple_silicon_max`) | `libx264` | 10 | 4.36s | 103.2 fps | 450/450 (`yuv420p`) | Nhanh gấp ~10.8× L480 |
+| **MacBook Pro M5 Max (Mặc định M5 Max)** | **`h264_videotoolbox`** | **10** | **2.12s** | **212.0 fps** | **450/450 (`yuv420p`)** | **Nhanh gấp ~22.2× L480, file gọn hơn ~12%** |
 
-*(Trên tập thật có xen kẽ Level A/B/C, tốc độ thực tế đạt ~14–22 fps; Short 60s render ~1.5–2 phút, Phim dài 5 phút ~7–9 phút).*
+*(Trên tập thật: ThinkPad L480 đạt ~14–22 fps — Short 60s ~1.5–2 phút, Phim dài 5 phút ~7–9 phút; Apple M5 Max xuất Short 60s chỉ ~8–15 giây, Phim dài 5 phút dưới ~1 phút).*
 
 | Hạng mục | Trạng thái trong `03_ENGINE` | Ghi chú vận hành & Giới hạn kỹ thuật |
 | :--- | :---: | :--- |
@@ -282,7 +285,7 @@ Khi motion có tương tác vật lý hoặc sự kiện rõ ràng, ghép foley 
 }
 ```
 *Xem nhanh toàn bộ preset & cấu hình phần cứng khả dụng bằng:* `python factory196/_engine/run.py presets`  
-*Lệnh render linh hoạt:* `python factory196/_engine/run.py gate <EP> 4 [--workers 4] [--encoder auto|x264|qsv] [--safe-motion]`
+*Lệnh render linh hoạt:* `python factory196/_engine/run.py gate <EP> 4 [--profile auto|l480|apple_max] [--workers 0] [--encoder auto|vt|x264|qsv] [--safe-motion]`
 
 ---
 

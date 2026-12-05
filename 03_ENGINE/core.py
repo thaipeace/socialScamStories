@@ -289,12 +289,15 @@ def episode_fingerprint(ep: Episode) -> dict[str, Any]:
 
 
 class PreventSleep:
-    """Context manager báo cho Windows (SetThreadExecutionState) giữ CPU/hệ thống thức
-    trong suốt lúc đang thu TTS, mix âm thanh hoặc render video; tự nhả về bình thường khi xong."""
+    """Context manager giữ hệ thống thức trong suốt lúc thu TTS, mix âm thanh hoặc render video;
+    hỗ trợ cả Windows (`SetThreadExecutionState`) và macOS (`caffeinate -i -w <pid>`)."""
 
     ES_CONTINUOUS = 0x80000000
     ES_SYSTEM_REQUIRED = 0x00000001
     ES_AWAYMODE_REQUIRED = 0x00000040
+
+    def __init__(self):
+        self._caffeinate_proc = None
 
     def __enter__(self):
         if sys.platform == "win32":
@@ -305,6 +308,18 @@ class PreventSleep:
                 )
             except Exception:
                 pass
+        elif sys.platform == "darwin":
+            caff = shutil.which("caffeinate")
+            if caff:
+                try:
+                    import subprocess
+                    self._caffeinate_proc = subprocess.Popen(
+                        [caff, "-i", "-s", "-w", str(os.getpid())],
+                        stdout=subprocess.DEVNULL,
+                        stderr=subprocess.DEVNULL,
+                    )
+                except Exception:
+                    self._caffeinate_proc = None
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
@@ -314,6 +329,13 @@ class PreventSleep:
                 ctypes.windll.kernel32.SetThreadExecutionState(self.ES_CONTINUOUS)
             except Exception:
                 pass
+        elif self._caffeinate_proc is not None:
+            try:
+                self._caffeinate_proc.terminate()
+                self._caffeinate_proc.wait(timeout=2)
+            except Exception:
+                pass
+            self._caffeinate_proc = None
         return False
 
 

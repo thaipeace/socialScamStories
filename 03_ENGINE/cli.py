@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from core import (Episode, GateError, PreventSleep, episode_fingerprint, load_json, rel, resolve_factory_dir, save_json, utf8_stdout)  # noqa: E402
+import hw_profile  # noqa: E402
 
 utf8_stdout()
 
@@ -214,6 +215,7 @@ def run_gate(ep: Episode, g: int, a) -> None:
             safe_motion=getattr(a, "safe_motion", False),
             workers=getattr(a, "workers", 0),
             encoder=getattr(a, "encoder", "auto"),
+            profile=getattr(a, "profile", None),
         )
     elif g == 5:
         import gate5_render_audit
@@ -286,47 +288,72 @@ def cmd_status(a) -> None:
 def cmd_presets(_a) -> None:
     import motion_fx
     import sfx_library
+    hwi = hw_profile.hardware_summary()
+    caps_on = [k for k, v in (hwi.get("capabilities") or {}).items() if v]
     for k, v in sfx_library.list_presets().items():
         print(f"{k:14}: {', '.join(v)}")
-    print(f"{'hw_profile':14}: {motion_fx.HARDWARE_PROFILE} (cv2={'ON' if motion_fx.HAS_CV2 else 'OFF'}, default_workers={motion_fx.DEFAULT_RENDER_WORKERS})")
+    print(
+        f"{'hw_profile':14}: {motion_fx.HARDWARE_PROFILE} [{hwi['label']}] "
+        f"(cv2={'ON' if motion_fx.HAS_CV2 else 'OFF'}, workers={motion_fx.DEFAULT_RENDER_WORKERS}..{motion_fx.MAX_RENDER_WORKERS}, "
+        f"enc={hwi['preferred_encoder_multi']})"
+    )
+    print(f"{'capabilities':14}: {', '.join(caps_on) if caps_on else 'cpu_only'}")
     print(f"{'motion_lvA':14}: {', '.join(sorted(motion_fx.LEVEL_A_PRESETS))}")
     print(f"{'parallax_cam':14}: {', '.join(sorted(motion_fx.PARALLAX_CAMERA_PRESETS))} (max {motion_fx.MAX_PARALLAX_LAYERS} layers, rack-focus blur <= {motion_fx.MAX_PARALLAX_BLUR}px, head_tilt <= {motion_fx.MAX_HEAD_TILT_DEG}°)")
     print(f"{'transitions':14}: {', '.join(motion_fx.L3_TRANSITIONS)}")
     print(f"{'detail_fx':14}: {', '.join(motion_fx.DETAIL_FX_TYPES)}")
     print(f"{'color_moods':14}: {', '.join(sorted(motion_fx.COLOR_MOOD_PRESETS))}")
-    print(f"{'excluded_fx':14}: {', '.join(sorted(motion_fx.EXCLUDED_HEAVY_FX))} (loại trừ do không có GPU rời)")
+    if motion_fx.EXCLUDED_HEAVY_FX:
+        print(f"{'excluded_fx':14}: {', '.join(sorted(motion_fx.EXCLUDED_HEAVY_FX))} (bị giới hạn trên profile {motion_fx.HARDWARE_PROFILE})")
+    else:
+        print(f"{'excluded_fx':14}: (không — đã mở khóa toàn bộ tầng GPU/AI trên profile {motion_fx.HARDWARE_PROFILE})")
     print(f"{'beat_types':14}: {', '.join(motion_fx.BEAT_TYPES)}")
 
 
 def main(default_factory: str | Path | None = None) -> None:
     p = argparse.ArgumentParser(description="VCH Bóc Trần Lừa Đảo – Shared Production Engine Service (03_ENGINE)")
     p.add_argument("--factory", default=default_factory, help="Nhà máy: 196 (16:9 dài) hoặc 619 (9:16 short)")
+    p.add_argument("--profile", default=None, choices=list(hw_profile.VALID_PROFILE_CHOICES),
+                   help="Auto Hardware Profile (auto=tự nhận diện máy, l480=ép về chuẩn an toàn ThinkPad L480)")
     sp = p.add_subparsers(dest="cmd", required=True)
+
+    def _add_profile_arg(sub) -> None:
+        sub.add_argument("--profile", dest="sub_profile", default=None, choices=list(hw_profile.VALID_PROFILE_CHOICES),
+                         help="Ép hardware profile (auto / l480 / apple_max / apple_pro / workstation)")
 
     s = sp.add_parser("new"); s.add_argument("episode"); s.add_argument("--slug"); s.add_argument("--title")
     s.add_argument("--duration", type=float); s.set_defaults(f=cmd_new)
-    s = sp.add_parser("gate0"); s.add_argument("episode"); s.set_defaults(f=cmd_gate0)
-    s = sp.add_parser("motion-check"); s.add_argument("episode"); s.set_defaults(f=cmd_motion_check)
+    s = sp.add_parser("gate0"); s.add_argument("episode"); _add_profile_arg(s); s.set_defaults(f=cmd_gate0)
+    s = sp.add_parser("motion-check"); s.add_argument("episode"); _add_profile_arg(s); s.set_defaults(f=cmd_motion_check)
     s = sp.add_parser("gate"); s.add_argument("episode"); s.add_argument("number")
     s.add_argument("--placeholder", action="store_true"); s.add_argument("--force", action="store_true")
     s.add_argument("--preview", action="store_true"); s.add_argument("--skip-render", action="store_true")
     s.add_argument("--safe-motion", action="store_true", help="Hạ cấp an toàn toàn bộ về Level A Ken Burns")
-    s.add_argument("--workers", type=int, default=0, help="Số tiến trình render Gate 4 song song (0=tự động, 1..4)")
-    s.add_argument("--encoder", default="auto", choices=["auto", "qsv", "x264"], help="Bộ mã hóa H.264 Gate 4 (auto=ưu tiên Intel QSV)")
+    s.add_argument("--workers", type=int, default=0, help="Số tiến trình render Gate 4 song song (0=tự động theo máy)")
+    s.add_argument("--encoder", default="auto", choices=["auto", "vt", "videotoolbox", "qsv", "x264"],
+                   help="Bộ mã hóa H.264 Gate 4 (auto=VideoToolbox trên Apple Silicon, x264/QSV trên Intel L480)")
+    _add_profile_arg(s)
     s.set_defaults(f=cmd_gate)
     s = sp.add_parser("all"); s.add_argument("episode"); s.add_argument("--from", dest="frm", default=2); s.add_argument("--to", default=5)
     s.add_argument("--placeholder", action="store_true"); s.add_argument("--force", action="store_true")
     s.add_argument("--safe-motion", action="store_true", help="Hạ cấp an toàn toàn bộ về Level A Ken Burns")
-    s.add_argument("--workers", type=int, default=0, help="Số tiến trình render Gate 4 song song (0=tự động, 1..4)")
-    s.add_argument("--encoder", default="auto", choices=["auto", "qsv", "x264"], help="Bộ mã hóa H.264 Gate 4 (auto=ưu tiên Intel QSV)")
+    s.add_argument("--workers", type=int, default=0, help="Số tiến trình render Gate 4 song song (0=tự động theo máy)")
+    s.add_argument("--encoder", default="auto", choices=["auto", "vt", "videotoolbox", "qsv", "x264"],
+                   help="Bộ mã hóa H.264 Gate 4 (auto=VideoToolbox trên Apple Silicon, x264/QSV trên Intel L480)")
+    _add_profile_arg(s)
     s.add_argument("--skip-gate0", action="store_true"); s.set_defaults(f=cmd_all)
     s = sp.add_parser("signoff"); s.add_argument("episode"); s.add_argument("--point", type=int, nargs="*")
     s.add_argument("--status", default="PASS", choices=["PASS", "FAIL", "PENDING"]); s.add_argument("--by", required=True)
     s.add_argument("--note"); s.add_argument("--listen", choices=["PASS", "FAIL"]); s.set_defaults(f=cmd_signoff)
     s = sp.add_parser("status"); s.add_argument("episode"); s.set_defaults(f=cmd_status)
-    s = sp.add_parser("presets"); s.set_defaults(f=cmd_presets)
+    s = sp.add_parser("presets"); _add_profile_arg(s); s.set_defaults(f=cmd_presets)
 
     a = p.parse_args()
+    chosen_prof = getattr(a, "sub_profile", None) or getattr(a, "profile", None)
+    a.profile = chosen_prof
+    if chosen_prof:
+        import motion_fx
+        motion_fx.sync_hardware_profile(chosen_prof)
     try:
         if a.cmd in ("gate", "all"):
             with PreventSleep():

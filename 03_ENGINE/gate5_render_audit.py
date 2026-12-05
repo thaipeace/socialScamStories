@@ -227,7 +227,8 @@ def run(ep: Episode, skip_render: bool = False) -> dict:
     }
     motion_qc = {
         "motion_version": ma.get("motion_version", "level2"),
-        "hardware_profile": ma.get("hardware_profile", "dual16gb_cpu_l480"),
+        "hardware_profile": (tl.get("render_stats") or {}).get("hardware_profile") or ma.get("hardware_profile", "dual16gb_cpu_l480"),
+        "hardware_info": (tl.get("render_stats") or {}).get("hardware_info") or ma.get("hardware_info"),
         "is_level2": ma["is_level2"],
         "is_level3": ma.get("is_level3", False),
         "effective_level_counts": eff,
@@ -318,6 +319,11 @@ def write_md(ep: Episode, r: dict) -> None:
     stale_md = "\n".join(f"- 🔒 **Điểm {k} (chữ ký cũ bị hủy):** {v}" for k, v in stale_r.items())
     engine_notes = "\n".join(p for p in (motion_errs, waiver_md, stale_md, motion_warns) if p) or "- Không có cảnh báo motion tự động."
     fp = mq.get("fingerprint") or {}
+    rs = mq.get("render_stats") or {}
+    rs_note = (
+        f" · Render: `{rs.get('encoder', '—')}` · `{rs.get('workers', '—')}w` · `{rs.get('effective_fps', '—')} fps` ({rs.get('elapsed_sec', '—')}s)"
+        if rs else ""
+    )
 
     md = f"""# BIÊN BẢN KIỂM DUYỆT GATE 5 [{ep.factory_name} · {ep.aspect_label}] – {ep.id}: {ep.title}
 
@@ -340,7 +346,7 @@ def write_md(ep: Episode, r: dict) -> None:
 {rows}
 
 ## KIỂM DUYỆT CHUYỂN ĐỘNG HÌNH ẢNH — VISUAL MOTION QC ({str(mq.get('motion_version', 'level2')).upper()})
-*Phân bổ thực thi: **Level A = {eff.get('A', 0)} · Level B = {eff.get('B', 0)} · Level C = {eff.get('C', 0)} · Level D = {eff.get('D', 0)}** · Profile: `{mq.get('hardware_profile', 'dual16gb_cpu_l480')}` · Chuẩn đối chiếu: [VISUAL_MOTION_HARNESS.md](../../../00_HARNESS_GUIDELINES/VISUAL_MOTION_HARNESS.md)*
+*Phân bổ thực thi: **Level A = {eff.get('A', 0)} · Level B = {eff.get('B', 0)} · Level C = {eff.get('C', 0)} · Level D = {eff.get('D', 0)}** · Profile: `{mq.get('hardware_profile', 'dual16gb_cpu_l480')}`{rs_note} · Chuẩn đối chiếu: [VISUAL_MOTION_HARNESS.md](../../../00_HARNESS_GUIDELINES/VISUAL_MOTION_HARNESS.md)*
 
 - [{chk}] Motion có phục vụ câu chuyện không?
 - [{chk}] Có cảnh nào bị zoom/pan lặp lại quá máy móc không? *(Tự động: {zoom_note})*
