@@ -1,11 +1,11 @@
 {
   "episode_id": "EP22",
   "slug": "HinhTrenMangDungVoiLamAn",
-  "title": "Thấy hình trên mạng, đừng vội lấy làm ăn: Lập vi bằng, dùng AI sửa mẫu vẫn dính luật & NĐ 341!",
-  "version": "v5-level3-teo-canh-giac-real-tts",
+  "title": "Thấy hình trên mạng, đừng vội lấy làm ăn: Lập vi bằng, dùng AI sửa mẫu vẫn dính luật!",
+  "version": "v6-level3-teo-canh-giac-real-tts",
   "scam_family": "VAR-IP-01",
   "motion_upgrade": "level3",
-  "duration_sec": 77.73,
+  "duration_sec": 78.51,
   "branding": {
     "series_name": "TÈO CẢNH GIÁC"
   },
@@ -20,10 +20,10 @@
       "id": "s1_hook_go_bang_hieu_vi_bang",
       "image": "assets/s1.jpg",
       "start": 0.0,
-      "end": 5.67,
+      "end": 5.27,
       "beat_type": "establishing",
       "motion_level": "C",
-      "motion_intent": "Hook mặt tiền tiệm bánh mì nhỏ: Tùng tái mét cầm tập hồ sơ vi bằng ước lệ, vội kéo gỡ bảng hiệu in hình ngôi sao hư cấu + animated_counter 40tr + red_circle_draw + screen_glow đỏ + Living-Char Tùng",
+      "motion_intent": "Hook mặt tiền tiệm bánh mì nhỏ: Tùng tái mét cầm tập hồ sơ vi bằng ước lệ, vội kéo gỡ bảng hiệu in hình ngôi sao hư cấu + screen_glow đỏ + color_mood + Living-Char Tùng",
       "motion": {
         "preset": "slow_push_in",
         "scale": [
@@ -83,22 +83,6 @@
           "thresh_open": 0.64
         },
         {
-          "type": "animated_counter",
-          "start": 0.4,
-          "end": 5.52,
-          "count_dur": 1.9,
-          "from_val": 0,
-          "to_val": 40000000,
-          "fmt": "vnd",
-          "label": "NĐ 87/2026 · DÙNG HÌNH KHÔNG PHÉP",
-          "pos": [
-            0.5,
-            0.255
-          ],
-          "style": "danger",
-          "easing": "ease_out"
-        },
-        {
           "type": "screen_glow",
           "pos": [
             0.5,
@@ -116,7 +100,7 @@
           "intensity": 0.24,
           "mode": "pulse",
           "start": 0.25,
-          "end": 5.57,
+          "end": 5.17,
           "fade": 0.2
         },
         {
@@ -131,8 +115,8 @@
     {
       "id": "s2_hoi_tuong_khai_truong_chu_quan",
       "image": "assets/s2.jpg",
-      "start": 5.67,
-      "end": 14.54,
+      "start": 5.27,
+      "end": 14.14,
       "beat_type": "information",
       "motion_level": "B",
       "motion_intent": "2.5D Parallax #1 hồi tưởng khai trương: hậu cảnh bảng hiệu vàng–đỏ hình ngôi sao hư cấu (Rack Focus), tiền cảnh Anh Hai nhắc coi chừng dính luật, Tùng cười khẩy chủ quan + Breathing + Head Micro-Tilt + Living-Char Anh Hai & Tùng",
@@ -182,7 +166,7 @@
             "depth": 0.4,
             "blur_from": 0.4,
             "blur_to": 3.8,
-            "blur_at": 6.77,
+            "blur_at": 6.37,
             "blur_dur": 2.2
           },
           {
@@ -215,9 +199,9 @@
           ],
           "feather": 0.008,
           "times": [
-            6.77,
-            9.87,
-            12.97
+            6.37,
+            9.47,
+            12.57
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -256,9 +240,9 @@
           ],
           "feather": 0.008,
           "times": [
-            7.47,
-            10.37,
-            13.27
+            7.07,
+            9.97,
+            12.87
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -302,8 +286,8 @@
     {
       "id": "s3_split_tiem_toc_va_be_na_tho_may_ai",
       "image": "assets/s3_bot.jpg",
-      "start": 14.54,
-      "end": 21.29,
+      "start": 14.14,
+      "end": 20.89,
       "beat_type": "suspicion",
       "motion_level": "C",
       "motion_intent": "Level 3 split_screen trên–dưới: Panel trên tiệm tóc kế bên dán kín kính ảnh mẫu trên mạng + Panel dưới Bé Na thợ may (Hệ A2 + thước dây vàng) tải mẫu thiết kế nhờ AI sửa màu chút rồi may bán + Living-Char Bé Na + red_circle_draw + typing_indicator",
@@ -383,16 +367,16 @@
                 "type": "eye_blink",
                 "image": "assets/s3_bot_bena_blink.jpg",
                 "region": [
-                  0.38,
-                  0.25,
-                  0.6,
-                  0.345
+                  0.442,
+                  0.21,
+                  0.707,
+                  0.334
                 ],
                 "region_space": "source",
                 "feather": 0.008,
                 "times": [
-                  15.74,
-                  18.64
+                  15.34,
+                  18.24
                 ],
                 "close_dur": 0.055,
                 "hold_dur": 0.045,
@@ -405,10 +389,10 @@
                   "l4"
                 ],
                 "region": [
-                  0.42,
-                  0.365,
-                  0.57,
-                  0.45
+                  0.475,
+                  0.316,
+                  0.689,
+                  0.439
                 ],
                 "region_space": "source",
                 "feather": 0.008,
@@ -427,14 +411,14 @@
         {
           "type": "red_circle_draw",
           "region": [
-            0.15,
-            0.62,
-            0.56,
-            0.88
+            0.055,
+            0.745,
+            0.45,
+            0.96
           ],
-          "at": 17.56,
+          "at": 17.16,
           "dur": 0.48,
-          "end": 21.14,
+          "end": 20.74,
           "style": "circle",
           "color": [
             238,
@@ -444,8 +428,8 @@
         },
         {
           "type": "typing_indicator",
-          "start": 14.94,
-          "end": 17.71,
+          "start": 14.54,
+          "end": 17.31,
           "pos": [
             0.24,
             0.56
@@ -461,8 +445,8 @@
     {
       "id": "s4a_cam_thua_phat_lai_chup_vi_bang",
       "image": "assets/s4a.jpg",
-      "start": 21.29,
-      "end": 23.89,
+      "start": 20.89,
+      "end": 23.49,
       "beat_type": "suspicion",
       "motion_level": "C",
       "motion_intent": "Cảnh câm 2.6s lạnh gáy: hai người thường phục công sở sau vai giơ máy âm thầm chụp bảng hiệu ngôi sao lập vi bằng + detail_reveal chớp flash + red_circle_draw khung ngắm",
@@ -489,20 +473,20 @@
         {
           "type": "detail_reveal",
           "image": "assets/s4a_reveal.jpg",
-          "at": 22.64,
+          "at": 22.24,
           "dur": 0.22
         },
         {
           "type": "red_circle_draw",
           "region": [
-            0.22,
-            0.14,
-            0.78,
-            0.44
+            0.292,
+            0.438,
+            0.44,
+            0.588
           ],
-          "at": 21.99,
+          "at": 21.59,
           "dur": 0.45,
-          "end": 23.79,
+          "end": 23.39,
           "style": "box",
           "color": [
             238,
@@ -526,8 +510,8 @@
     {
       "id": "s4b_tung_bang_hoang_nhan_vi_bang",
       "image": "assets/s4b.jpg",
-      "start": 23.89,
-      "end": 29.68,
+      "start": 23.49,
+      "end": 29.28,
       "beat_type": "climax",
       "motion_level": "C",
       "motion_intent": "Tùng tái mặt bàng hoàng tại quầy khi tập hồ sơ vi bằng đặt xuống & máy báo gỡ bài đỏ + 4-state mouth_sync Tùng #1 + detail_reveal + chromatic_pulse + shakes",
@@ -554,22 +538,22 @@
         {
           "type": "detail_reveal",
           "image": "assets/s4b_reveal.jpg",
-          "at": 24.17,
+          "at": 23.77,
           "dur": 0.24
         },
         {
           "type": "eye_blink",
           "image": "assets/s4b_tung_blink.jpg",
           "region": [
-            0.38,
-            0.27,
-            0.61,
-            0.355
+            0.419,
+            0.192,
+            0.657,
+            0.274
           ],
           "feather": 0.008,
           "times": [
-            25.04,
-            27.84
+            24.64,
+            27.44
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -582,10 +566,10 @@
             "l5"
           ],
           "region": [
-            0.42,
-            0.37,
-            0.575,
-            0.445
+            0.443,
+            0.261,
+            0.649,
+            0.346
           ],
           "feather": 0.008,
           "closed_image": "assets/s4b.jpg",
@@ -598,7 +582,7 @@
         },
         {
           "type": "chromatic_pulse",
-          "at": 24.17,
+          "at": 23.77,
           "dur": 0.3,
           "shift_px": 7,
           "zoom_blur": 0.02
@@ -613,7 +597,7 @@
       ],
       "shakes": [
         {
-          "at": 24.17,
+          "at": 23.77,
           "amp": 14
         }
       ],
@@ -625,8 +609,8 @@
     {
       "id": "s5_cam_ho_so_vi_bang_dong_tui_giay",
       "image": "assets/s5.jpg",
-      "start": 29.68,
-      "end": 32.28,
+      "start": 29.28,
+      "end": 31.88,
       "beat_type": "aftermath",
       "motion_level": "C",
       "motion_intent": "Cảnh câm 2.6s (film_burn): cận hồ sơ vi bằng ước lệ tối giản bên đống túi giấy/tờ rơi bỏ không + detail_reveal màn hình khóa bài đỏ + red_circle_draw + light_sweep chiều tà",
@@ -653,20 +637,20 @@
         {
           "type": "detail_reveal",
           "image": "assets/s5_reveal.jpg",
-          "at": 30.83,
+          "at": 30.43,
           "dur": 0.34
         },
         {
           "type": "red_circle_draw",
           "region": [
-            0.62,
-            0.68,
-            0.89,
-            0.83
+            0.53,
+            0.69,
+            0.97,
+            0.93
           ],
-          "at": 30.99,
+          "at": 30.59,
           "dur": 0.44,
-          "end": 32.18,
+          "end": 31.78,
           "style": "circle",
           "color": [
             238,
@@ -696,11 +680,11 @@
     {
       "id": "s6_chi_ba_chan_tay_be_na_cai_ai",
       "image": "assets/s6.jpg",
-      "start": 32.28,
-      "end": 45.18,
+      "start": 31.88,
+      "end": 45.32,
       "beat_type": "information",
       "motion_level": "B",
-      "motion_intent": "2.5D Parallax #2 chiều muộn trong tiệm: hậu cảnh bảng hiệu cũ đã tháo dựa tường (Rack Focus), tiền cảnh Chị Ba chặn tay Tùng định xóa bài (phạt 20–40tr) & Bé Na ôm váy cãi chuyện nhờ AI chỉnh màu + Breathing + Head Micro-Tilt + Living-Char Chị Ba, Bé Na, Tùng",
+      "motion_intent": "2.5D Parallax #2 chiều muộn trong tiệm: hậu cảnh bảng hiệu cũ đã tháo dựa tường (Rack Focus), tiền cảnh Chị Ba chặn tay Tùng định xóa bài & Bé Na ôm váy cãi chuyện nhờ AI chỉnh màu + Breathing + Head Micro-Tilt + Living-Char Chị Ba, Bé Na, Tùng",
       "motion": {
         "preset": "slow_pull_out",
         "scale": [
@@ -747,7 +731,7 @@
             "depth": 0.42,
             "blur_from": 3.6,
             "blur_to": 0.8,
-            "blur_at": 39.03,
+            "blur_at": 39.17,
             "blur_dur": 2.0
           },
           {
@@ -773,17 +757,17 @@
           "type": "eye_blink",
           "image": "assets/s6_chiba_blink.jpg",
           "region": [
-            0.14,
-            0.34,
-            0.34,
-            0.415
+            0.171,
+            0.468,
+            0.293,
+            0.503
           ],
           "feather": 0.008,
           "times": [
-            33.48,
-            36.48,
-            39.48,
-            42.48
+            33.08,
+            36.08,
+            39.08,
+            42.08
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -797,10 +781,10 @@
             "l6"
           ],
           "region": [
-            0.175,
-            0.43,
-            0.315,
-            0.495
+            0.198,
+            0.502,
+            0.28,
+            0.543
           ],
           "feather": 0.008,
           "closed_image": "assets/s6_chiba_mouth_closed.jpg",
@@ -815,17 +799,17 @@
           "type": "eye_blink",
           "image": "assets/s6_tung_blink.jpg",
           "region": [
-            0.41,
-            0.35,
-            0.59,
-            0.425
+            0.428,
+            0.476,
+            0.574,
+            0.521
           ],
           "feather": 0.008,
           "times": [
-            34.28,
-            37.48,
-            40.68,
-            43.88
+            33.88,
+            37.08,
+            40.28,
+            43.48
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -836,17 +820,17 @@
           "type": "eye_blink",
           "image": "assets/s6_bena_blink.jpg",
           "region": [
-            0.66,
-            0.355,
-            0.86,
-            0.43
+            0.73,
+            0.484,
+            0.878,
+            0.526
           ],
           "feather": 0.008,
           "times": [
-            33.88,
-            36.78,
-            39.68,
-            42.58
+            33.48,
+            36.38,
+            39.28,
+            42.18
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -860,10 +844,10 @@
             "l7"
           ],
           "region": [
-            0.69,
-            0.44,
-            0.835,
-            0.505
+            0.754,
+            0.524,
+            0.846,
+            0.565
           ],
           "feather": 0.008,
           "closed_image": "assets/s6_bena_mouth_closed.jpg",
@@ -888,13 +872,13 @@
       }
     },
     {
-      "id": "s7_chi_ba_can_trung_thach_mo_luat_nd341",
+      "id": "s7_chi_ba_can_trung_thach_mo_luat",
       "image": "assets/s7.jpg",
-      "start": 45.18,
-      "end": 60.23,
+      "start": 45.32,
+      "end": 61.01,
       "beat_type": "climax",
       "motion_level": "C",
-      "motion_intent": "Cao trào pháp lý 2026: Cận trung Chị Ba thách mở luật + bản quyền tự có + nhờ AI sửa vẫn dính + NĐ 341 phạt tới 50tr & hình sự Đ225 BLHS + 4-state mouth_sync Chị Ba #2 + animated_counter + detail_reveal + highlighter_sweep",
+      "motion_intent": "Cao trào pháp lý: Cận trung Chị Ba thách mở luật + bản quyền tự có + nhờ AI sửa vẫn dính + phạt nặng & ranh giới hình sự + 4-state mouth_sync Chị Ba #2 + detail_reveal + highlighter_sweep",
       "motion": {
         "preset": "pan_right",
         "scale": [
@@ -918,25 +902,25 @@
         {
           "type": "detail_reveal",
           "image": "assets/s7_reveal.jpg",
-          "at": 53.59,
+          "at": 53.73,
           "dur": 0.32
         },
         {
           "type": "eye_blink",
           "image": "assets/s7_chiba_blink.jpg",
           "region": [
-            0.36,
-            0.31,
-            0.62,
-            0.4
+            0.465,
+            0.376,
+            0.696,
+            0.42
           ],
           "feather": 0.008,
           "times": [
-            46.48,
-            49.48,
-            52.48,
-            55.48,
-            58.48
+            46.62,
+            49.62,
+            52.62,
+            55.62,
+            58.62
           ],
           "close_dur": 0.055,
           "hold_dur": 0.045,
@@ -950,10 +934,10 @@
             "l8b"
           ],
           "region": [
-            0.41,
-            0.42,
-            0.58,
-            0.5
+            0.524,
+            0.442,
+            0.659,
+            0.494
           ],
           "feather": 0.008,
           "closed_image": "assets/s7.jpg",
@@ -965,32 +949,16 @@
           "thresh_open": 0.64
         },
         {
-          "type": "animated_counter",
-          "start": 53.24,
-          "end": 60.08,
-          "count_dur": 2.0,
-          "from_val": 20000000,
-          "to_val": 50000000,
-          "fmt": "vnd",
-          "label": "NĐ 341/2025 · Đ225 BLHS",
-          "pos": [
-            0.5,
-            0.195
-          ],
-          "style": "danger",
-          "easing": "ease_out"
-        },
-        {
           "type": "highlighter_sweep",
           "region": [
-            0.14,
-            0.75,
-            0.86,
-            0.795
+            0.495,
+            0.922,
+            0.925,
+            0.956
           ],
-          "at": 53.79,
+          "at": 53.93,
           "dur": 0.5,
-          "end": 60.08,
+          "end": 60.86,
           "color": [
             238,
             65,
@@ -1014,8 +982,8 @@
     {
       "id": "s8_boc_tran_ranh_gioi_ban_quyen",
       "image": "assets/s8.jpg",
-      "start": 60.23,
-      "end": 69.93,
+      "start": 61.01,
+      "end": 70.71,
       "beat_type": "anomaly",
       "motion_level": "C",
       "motion_intent": "Đồ họa bóc trần 1 câu duy nhất: kính lúp đỏ soi cụm tài sản sáng tạo (chân dung/ảnh/mẫu AI/nhạc/video) qua ống kính vi bằng tới ổ khóa đỏ & cán cân pháp lý vs khiên xanh ngọc bóng đèn ý tưởng + detail_reveal + red_circle_draw + highlighter_sweep + ambient_particles",
@@ -1042,20 +1010,20 @@
         {
           "type": "detail_reveal",
           "image": "assets/s8_reveal.jpg",
-          "at": 62.81,
+          "at": 63.59,
           "dur": 0.42
         },
         {
           "type": "red_circle_draw",
           "region": [
-            0.18,
-            0.14,
-            0.82,
-            0.52
+            0.302,
+            0.09,
+            0.728,
+            0.332
           ],
-          "at": 63.13,
+          "at": 63.91,
           "dur": 0.5,
-          "end": 69.78,
+          "end": 70.56,
           "style": "circle",
           "color": [
             238,
@@ -1066,14 +1034,14 @@
         {
           "type": "highlighter_sweep",
           "region": [
-            0.08,
-            0.695,
-            0.92,
-            0.72
+            0.06,
+            0.672,
+            0.94,
+            0.692
           ],
-          "at": 65.54,
+          "at": 66.32,
           "dur": 0.48,
-          "end": 69.78,
+          "end": 70.56,
           "color": [
             45,
             220,
@@ -1102,11 +1070,11 @@
     {
       "id": "s9_red_flags_card",
       "image": "assets/s9.jpg",
-      "start": 69.93,
-      "end": 74.93,
+      "start": 70.71,
+      "end": 75.71,
       "beat_type": "ending",
       "motion_level": "A",
-      "motion_intent": "Nền sáng dịu sáng hôm sau (bảng gỗ tự vẽ, Tùng tự chụp bánh mì & Bé Na tự phác thảo mẫu) hiển thị Thẻ NHỚ KỸ pháp lý 2026 (5.0s, không thoại, không rung)",
+      "motion_intent": "Nền sáng dịu sáng hôm sau (bảng gỗ tự vẽ, Tùng tự chụp bánh mì & Bé Na tự phác thảo mẫu) hiển thị Thẻ NHỚ KỸ an toàn pháp lý (5.0s, không thoại, không rung)",
       "motion": {
         "preset": "static_hold",
         "wobble": "none"
@@ -1119,8 +1087,8 @@
     {
       "id": "s10_black_disclaimer",
       "image": "assets/s10_black.jpg",
-      "start": 74.93,
-      "end": 77.73,
+      "start": 75.71,
+      "end": 78.51,
       "beat_type": "ending",
       "motion_level": "A",
       "motion_intent": "Cắt đen đột ngột hiển thị bảng LƯU Ý hư cấu hóa cuối video",
@@ -1142,8 +1110,8 @@
       "label_short": "TÙNG",
       "speaker_label": "Tùng – chủ tiệm bánh mì nhỏ đầu hẻm (~24 tuổi)",
       "start": 0.42,
-      "window": 5.2,
-      "text": "Gì phạt bốn chục triệu?! Em gỡ bảng hiệu, xóa bài là huề chứ gì?!",
+      "window": 4.8,
+      "text": "Gì phạt mấy chục triệu?! Em gỡ bảng hiệu, xóa bài là huề chứ gì?!",
       "style": "Giọng nam thanh niên miền Nam Sài Gòn 24 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trẻ sáng tự nhiên; đang hốt hoảng, bực dọc và cãi lại vội vàng khi cầm tập hồ sơ trên tay."
     },
     {
@@ -1152,7 +1120,7 @@
       "af": "default",
       "label_short": "ANH HAI",
       "speaker_label": "Anh Hai – người anh tỉnh táo 35 tuổi",
-      "start": 6.03,
+      "start": 5.63,
       "window": 4.22,
       "text": "Lấy hình người nổi tiếng in bảng hiệu không phép, coi chừng dính luật đó!",
       "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, thẳng tính, điềm tĩnh, trầm chắc; nhắc nhở chân thành và nghiêm túc với đàn em."
@@ -1162,7 +1130,7 @@
       "speaker": "thang_tun",
       "af": "default",
       "label_short": "TÙNG",
-      "start": 10.3,
+      "start": 9.9,
       "window": 4.19,
       "text": "Tiệm trong hẻm ai rảnh kiện! Có ai nói thì em gỡ liền!",
       "style": "Giọng nam thanh niên miền Nam Sài Gòn 24 tuổi, giữ cố định cùng âm sắc trẻ sáng như trước; cười xòa chủ quan, coi nhẹ mọi chuyện."
@@ -1173,7 +1141,7 @@
       "af": "default",
       "label_short": "BÉ NA",
       "speaker_label": "Bé Na – thợ may nhỏ bán đồ online (22 tuổi)",
-      "start": 14.9,
+      "start": 14.5,
       "window": 6.34,
       "text": "Tiệm tóc còn lấy ảnh mạng! Em tải mẫu người ta, nhờ AI sửa màu chút rồi may bán cho lẹ!",
       "style": "Giọng cô gái trẻ miền Nam Sài Gòn 22 tuổi, phát âm chuẩn phương ngữ miền Nam rõ chữ, nhanh nhẹn, hồn nhiên và hào hứng khoe mẹo làm nhanh đỡ tốn công."
@@ -1183,7 +1151,7 @@
       "speaker": "thang_tun",
       "af": "default",
       "label_short": "TÙNG",
-      "start": 24.27,
+      "start": 23.87,
       "window": 5.36,
       "text": "Không nhắc tiếng nào, họ chụp bảng hiệu lập vi bằng gửi đơn thẳng luôn?!",
       "style": "Giọng nam thanh niên miền Nam Sài Gòn 24 tuổi, giữ cố định cùng âm sắc trẻ sáng; bàng hoàng, choáng váng và sợ hãi khi nhìn tập hồ sơ vi bằng trên quầy."
@@ -1194,9 +1162,9 @@
       "af": "default",
       "label_short": "CHỊ BA",
       "speaker_label": "Chị Ba – người chị sắc bén, thực tế 35 tuổi",
-      "start": 32.64,
-      "window": 6.34,
-      "text": "Lập vi bằng rồi, xóa cũng muộn! Dùng hình quảng cáo không phép phạt hai tới bốn chục triệu!",
+      "start": 32.24,
+      "window": 6.88,
+      "text": "Lập vi bằng rồi, xóa cũng muộn! Dùng hình quảng cáo không phép là phạt nặng mấy chục triệu đó!",
       "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc rõ chữ, dứt khoát, tỉnh táo và chắc nịch; không la hét, nói thẳng vào sự thật pháp lý."
     },
     {
@@ -1204,7 +1172,7 @@
       "speaker": "be_na",
       "af": "default",
       "label_short": "BÉ NA",
-      "start": 39.03,
+      "start": 39.17,
       "window": 6.1,
       "text": "Ủa, mẫu em lấy trên mạng còn nhờ AI chỉnh lại màu rồi mà, đâu có chép y chang?!",
       "style": "Giọng cô gái trẻ miền Nam Sài Gòn 22 tuổi, giữ cố định đúng âm sắc trẻ trong như câu trước; giật mình ngỡ ngàng và cãi lại vì tưởng nhờ AI chỉnh màu là không vi phạm."
@@ -1214,7 +1182,7 @@
       "speaker": "chi_ba",
       "af": "default",
       "label_short": "CHỊ BA",
-      "start": 45.53,
+      "start": 45.67,
       "window": 7.76,
       "text": "Không tin mở luật ra đọc đi! Bản quyền tự có, không cần đăng ký, nhờ AI sửa lại vẫn dính!",
       "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, giữ cố định đúng âm sắc rõ chữ như câu trước; dứt khoát, đanh thép và cực kỳ chắc nịch như đang chặn đứng sự hoài nghi của người nghe."
@@ -1224,22 +1192,17 @@
       "speaker": "chi_ba",
       "af": "default",
       "label_short": "CHỊ BA",
-      "start": 53.34,
-      "window": 6.84,
-      "text": "Nghị định ba bốn mốt phạt tới năm chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!",
-      "subtitle": [
-        "Nghị định 341 phạt tới 50 triệu,",
-        "bán quy mô lớn còn dính hình sự,",
-        "chưa tính bồi thường!"
-      ],
-      "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, giữ cố định đúng âm sắc rõ chữ, chắc nịch và nghiêm nghị; nhấn mạnh từng con số và cụm dính hình sự, chưa tính bồi thường."
+      "start": 53.48,
+      "window": 7.48,
+      "text": "Xâm phạm bản quyền phạt nặng mấy chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, giữ cố định đúng âm sắc rõ chữ, chắc nịch và nghiêm nghị; nhấn mạnh phạt nặng mấy chục triệu, bán quy mô lớn còn dính hình sự và chưa tính bồi thường."
     },
     {
       "id": "l9",
       "speaker": "nguoi_boc_tran",
       "af": "default",
       "label_short": "BÓC TRẦN",
-      "start": 60.61,
+      "start": 61.39,
       "window": 9.27,
       "text": "Học ý tưởng được, lấy hình, mẫu, video bán hàng là dính luật: chưa rõ quyền dùng thì hỏi hoặc tự làm!",
       "style": "Giọng nam trung niên miền Nam Sài Gòn 40 tuổi, phát âm chuẩn phương ngữ miền Nam, trầm tĩnh, sắc bén và thực tế; nhấn rõ học ý tưởng được và chưa rõ quyền dùng thì hỏi hoặc tự làm."
@@ -1249,20 +1212,20 @@
   "notifications": [],
   "callouts": [],
   "red_flags": {
-    "start": 69.93,
-    "end": 74.93,
+    "start": 70.71,
+    "end": 75.71,
     "stagger_sec": 0.36,
     "title": "NHỚ KỸ",
     "items": [
-      "Lập vi bằng khóa chứng cứ trước khi gửi đơn (NĐ 08/2020): chụp bảng hiệu, mẫu hàng, bài bán online xong thì gỡ muộn cũng không huề",
-      "Bản quyền tự có từ lúc tạo ra, không cần đăng ký (Khoản 1 Điều 6 Luật SHTT) — dùng AI sửa màu, chỉnh nét mẫu thiết kế vẫn vi phạm",
-      "Phạt 20–40 triệu dùng hình quảng cáo không phép (NĐ 87/2026), tới 50 triệu theo NĐ 341/2025 (tổ chức gấp đôi), quy mô lớn bị hình sự (Điều 225 BLHS) và bồi thường riêng"
+      "Lập vi bằng khóa chứng cứ trước khi gửi đơn: chụp bảng hiệu, mẫu hàng, bài bán online xong thì gỡ muộn cũng không huề",
+      "Bản quyền tự có từ lúc tạo ra, không cần đăng ký — dùng AI sửa màu, chỉnh nét mẫu thiết kế người khác vẫn có thể vi phạm",
+      "Dùng hình quảng cáo, sao chép mẫu hay đăng lại video không phép có thể bị phạt hành chính nặng, bán quy mô lớn dễ dính hình sự và bồi thường riêng"
     ],
     "action": "Học ý tưởng, cách làm chung thì được — nhưng chưa rõ quyền dùng thì hỏi người có chuyên môn, xin phép trước hoặc tự thiết kế, tự chụp/tự quay, dùng nguồn có giấy phép thương mại!"
   },
   "disclaimer": {
-    "start": 74.93,
-    "end": 77.73,
+    "start": 75.71,
+    "end": 78.51,
     "header": "LƯU Ý",
     "lines": [
       "Tình huống được dựng lại để cảnh báo rủi ro pháp lý về bản quyền và quyền hình ảnh.",
@@ -1276,19 +1239,19 @@
       {
         "preset": "street",
         "start": 0.0,
-        "end": 23.89,
+        "end": 23.49,
         "gain_db": -8.0
       },
       {
         "preset": "room_tone",
-        "start": 23.89,
-        "end": 69.93,
+        "start": 23.49,
+        "end": 70.71,
         "gain_db": -8.0
       },
       {
         "preset": "street",
-        "start": 69.93,
-        "end": 74.93,
+        "start": 70.71,
+        "end": 75.71,
         "gain_db": -9.0
       }
     ],
@@ -1300,126 +1263,122 @@
         "gain_db": 0.3
       },
       {
-        "preset": "counter_tick",
-        "at": 0.5,
-        "gain_db": -2.0
-      },
-      {
         "preset": "click",
-        "at": 5.97,
+        "at": 5.57,
         "gain_db": -1.2
       },
       {
         "preset": "typing",
-        "at": 14.99,
+        "at": 14.59,
         "dur": 0.75,
         "gain_db": -1.8
       },
       {
         "preset": "marker_draw",
-        "at": 17.56,
+        "at": 17.16,
         "dur": 0.46,
         "gain_db": 0.4
       },
       {
         "preset": "click",
-        "at": 21.84,
+        "at": 21.44,
         "gain_db": 0.6
       },
       {
         "preset": "marker_draw",
-        "at": 21.99,
+        "at": 21.59,
         "dur": 0.44,
         "gain_db": 0.5
       },
       {
         "preset": "click",
-        "at": 22.64,
+        "at": 22.24,
         "gain_db": 0.9
       },
       {
         "preset": "low_accent",
-        "at": 22.79,
+        "at": 22.39,
         "dur": 0.8,
         "gain_db": 0.4
       },
       {
         "preset": "door_knock",
-        "at": 24.01,
+        "at": 23.61,
         "gain_db": 0.2
       },
       {
         "preset": "notification",
-        "at": 24.17,
+        "at": 23.77,
         "gain_db": 0.4
       },
       {
         "preset": "impact",
-        "at": 24.23,
+        "at": 23.83,
         "dur": 0.78,
         "gain_db": 1.1
       },
       {
         "preset": "notification",
-        "at": 30.83,
+        "at": 30.43,
         "gain_db": 0.3
       },
       {
         "preset": "marker_draw",
-        "at": 30.99,
+        "at": 30.59,
         "dur": 0.44,
         "gain_db": 0.5
       },
       {
         "preset": "low_accent",
-        "at": 30.95,
+        "at": 30.55,
         "dur": 0.8,
         "gain_db": 0.4
       },
       {
         "preset": "low_accent",
-        "at": 32.53,
+        "at": 32.13,
         "dur": 0.78,
         "gain_db": 0.1
       },
       {
         "preset": "low_accent",
-        "at": 45.53,
+        "at": 45.67,
         "dur": 0.78,
         "gain_db": 0.2
       },
       {
-        "preset": "counter_tick",
-        "at": 53.44,
-        "gain_db": -1.5
+        "preset": "low_accent",
+        "at": 53.63,
+        "dur": 0.78,
+        "gain_db": 0.3
       },
       {
         "preset": "marker_draw",
-        "at": 53.79,
+        "at": 53.93,
         "dur": 0.46,
         "gain_db": 0.5
       },
       {
         "preset": "glitch",
-        "at": 60.28,
+        "at": 61.06,
         "dur": 0.34,
         "gain_db": 0.8
       },
       {
         "preset": "low_accent",
-        "at": 62.81,
+        "at": 63.59,
         "dur": 0.8,
         "gain_db": 0.4
       },
       {
         "preset": "marker_draw",
-        "at": 63.13,
+        "at": 63.91,
         "dur": 0.46,
         "gain_db": 0.6
       },
       {
         "preset": "marker_draw",
-        "at": 65.54,
+        "at": 66.32,
         "dur": 0.46,
         "gain_db": 0.6
       }
@@ -1428,55 +1387,55 @@
       {
         "preset": "suspense_pulse",
         "start": 0.0,
-        "end": 5.67,
+        "end": 5.27,
         "gain_db": -0.8
       },
       {
         "preset": "investigative_story",
-        "start": 5.67,
-        "end": 14.54,
+        "start": 5.27,
+        "end": 14.14,
         "gain_db": -1.6
       },
       {
         "preset": "suspense_pulse",
-        "start": 14.54,
-        "end": 23.89,
+        "start": 14.14,
+        "end": 23.49,
         "gain_db": -0.7
       },
       {
         "preset": "action_climax",
-        "start": 23.89,
-        "end": 29.68,
+        "start": 23.49,
+        "end": 29.28,
         "gain_db": -0.8
       },
       {
         "preset": "suspense_pulse",
-        "start": 29.68,
-        "end": 32.28,
+        "start": 29.28,
+        "end": 31.88,
         "gain_db": -0.9
       },
       {
         "preset": "investigative_story",
-        "start": 32.28,
-        "end": 45.18,
+        "start": 31.88,
+        "end": 45.32,
         "gain_db": -1.4
       },
       {
         "preset": "suspense_pulse",
-        "start": 45.18,
-        "end": 60.23,
+        "start": 45.32,
+        "end": 61.01,
         "gain_db": -0.5
       },
       {
         "preset": "tension_drone",
-        "start": 60.23,
-        "end": 69.93,
+        "start": 61.01,
+        "end": 70.71,
         "gain_db": 0.2
       },
       {
         "preset": "warm_outro",
-        "start": 69.93,
-        "end": 74.93,
+        "start": 70.71,
+        "end": 75.71,
         "gain_db": -0.2
       }
     ],
@@ -1485,22 +1444,22 @@
   "forbidden_terms": [],
   "publish": {
     "titles": [
-      "Tải mẫu về nhờ AI sửa màu đem may bán: Vẫn dính luật, quy mô lớn bị hình sự! #shorts #tèocảnhgiác",
-      "Lấy hình mạng in bảng hiệu: Xóa bài, gỡ bảng vẫn phạt 40 triệu! #shorts #tèocảnhgiác",
-      "Chưa kịp gỡ bảng đã dính vi bằng: Nghị định 341 phạt tới 50 triệu! #shorts #cảnhgiác"
+      "Lấy Hình Mạng In Bảng Hiệu: Sao Gỡ Rồi Vẫn Dính Luật? #shorts #tèocảnhgiác",
+      "Nhờ AI Sửa Màu Mẫu Trên Mạng May Bán: Thoát Luật Không? #shorts",
+      "Chưa Kịp Gỡ Bảng Đã Dính Vi Bằng: Xóa Bài Có Huề Không? #shorts"
     ],
-    "description": "Lấy hình người nổi tiếng in bảng hiệu bánh mì, lấy ảnh tiệm tóc trên mạng quảng cáo, hay tải mẫu thiết kế về nhờ AI sửa màu chút xíu rồi may bán — đừng tưởng 'tiệm nhỏ ai kiện, nhờ AI chỉnh lại rồi đâu có chép y chang'!\n\nThực tế pháp luật xử lý rất gắt: chủ hình ảnh và tác giả có thể thuê Thừa phát lại âm thầm lập vi bằng chụp bảng hiệu, sản phẩm và bài đăng bán hàng trước khi gửi đơn — lúc nhận giấy mới chạy đi gỡ bảng, xóa bài cũng đã muộn. Thậm chí tại Việt Nam đã có vụ dùng AI sao chép, chỉnh sửa mẫu thiết kế thời trang để bán quy mô thương mại bị truy tố hình sự về tội xâm phạm quyền tác giả.\n\n3 điều pháp lý thực tế 2026 người mở quán, tiệm may và bán hàng online phải nắm:\n- Quyền tác giả tự động phát sinh từ lúc tạo ra (Khoản 1 Điều 6 Luật Sở hữu trí tuệ — không cần đăng ký hay đóng dấu) cho ảnh, mẫu thiết kế, bài viết, nhạc, video và phần mềm; dùng AI chỉnh nhẹ màu sắc/đường nét vẫn có thể vi phạm.\n- Phạt hành chính 20–40 triệu đồng với cá nhân dùng hình ảnh cá nhân quảng cáo không phép (Nghị định 87/2026/NĐ-CP), 5–50 triệu đồng khi sao chép và 30–50 triệu đồng khi đăng lại trái phép trên mạng (Nghị định 341/2025/NĐ-CP; tổ chức gấp đôi), buộc tiêu hủy tang vật và nộp lại lợi bất hợp pháp.\n- Bán quy mô thương mại lớn có thể bị truy cứu trách nhiệm hình sự theo Điều 225 Bộ luật Hình sự, chưa tính bồi thường dân sự riêng.\n\nGửi ngay cho bạn bè đang mở quán, làm tiệm may, tiệm tóc hoặc bán hàng online để đừng tiếc chút công tự làm mà vướng rắc rối pháp lý lớn! (Lưu ý: không bình luận tên thật, tên quán, SĐT hay thông tin cá nhân của bất kỳ ai.)",
-    "pinned_comment": "📌 Đừng tưởng 'dùng AI chỉnh lại màu, sửa chút nét là thoát bản quyền' hay 'bị nhắc thì gỡ bảng xóa bài là huề'! Thực tế pháp luật hiện hành 2026 đã xử lý rất mạnh tay cả hành chính lẫn hình sự: (1) Lập vi bằng khóa chứng cứ trước khi bạn kịp gỡ (Nghị định 08/2020/NĐ-CP): Thừa phát lại chụp bảng hiệu, mẫu hàng, màn hình bài đăng là đủ căn cứ; (2) Bản quyền tự có từ lúc tạo ra, không cần đăng ký hay đóng dấu (Khoản 1 Điều 6 Luật SHTT); phạt hành chính 20–40 triệu dùng hình cá nhân quảng cáo không phép (NĐ 87/2026/NĐ-CP), 5–50 triệu sao chép mẫu/tác phẩm và 30–50 triệu đăng lại trên mạng (NĐ 341/2025/NĐ-CP hiệu lực 15/02/2026; tổ chức gấp đôi) + tiêu hủy hàng vi phạm & nộp lại lợi nhuận; (3) Bán quy mô thương mại lớn có thể bị truy tố hình sự theo Điều 225 Bộ luật Hình sự và bồi thường dân sự riêng (Điều 32 BLDS 2015 & Điều 202 Luật SHTT). Học ý tưởng thì được, nhưng chưa rõ quyền dùng thì hỏi người có chuyên môn, xin phép hoặc tự thiết kế, tự chụp/tự quay cho chắc ăn! (Lưu ý: không nêu tên quán, tên cá nhân hay vụ việc cụ thể dưới phần bình luận nhé.)",
+    "description": "Lấy hình người nổi tiếng in bảng hiệu, lấy ảnh mạng quảng cáo hay nhờ AI sửa màu mẫu thiết kế đem may bán — gỡ bài đi có huề không?\n\nTùng (chủ tiệm bánh mì nhỏ) và Bé Na (thợ may bán online) đều chủ quan nghĩ tiệm nhỏ ai rảnh kiện, có ai nhắc thì gỡ liền hoặc nhờ AI chỉnh lại màu là không sao. Đến lúc hồ sơ vi bằng chụp sẵn hiện trạng gửi tới tận nơi, cả hai mới tá hỏa vì xóa bài lúc này cũng đã muộn.\n\n🔎 3 điều cần nhớ kỹ khi làm ăn, mở quán và bán hàng online:\n- Chủ hình ảnh hoặc tác giả có thể âm thầm lập vi bằng chụp bảng hiệu, mẫu hàng và bài đăng để khóa chứng cứ trước khi gửi đơn.\n- Bản quyền tự động phát sinh từ lúc tạo ra (không cần đăng ký hay đóng dấu) — dùng AI sửa nhẹ màu sắc hay đường nét mẫu của người khác vẫn có thể vi phạm.\n- Xâm phạm bản quyền hay dùng hình quảng cáo không phép có thể bị phạt hành chính nặng, buộc tiêu hủy hàng, bán quy mô lớn còn dính rủi ro hình sự và bồi thường riêng.\n\n👉 Chia sẻ ngay cho bạn bè đang mở quán, làm tiệm may, tiệm tóc hoặc bán hàng online cùng cảnh giác! Khi bình luận, vui lòng không nêu tên thật, tên quán, số điện thoại hay vụ việc cụ thể của bất kỳ ai.",
+    "pinned_comment": "📌 Đừng tưởng 'dùng AI chỉnh lại màu, sửa chút nét là thoát bản quyền' hay 'bị nhắc thì gỡ bảng xóa bài là huề'! 3 điểm thực tế ai mở quán hay bán online cũng nên nhớ kỹ: (1) Họ có thể âm thầm lập vi bằng chụp bảng hiệu, mẫu hàng, màn hình bài đăng khóa chứng cứ trước khi bạn kịp gỡ; (2) Bản quyền tự có từ lúc tạo ra, không cần đăng ký hay đóng dấu — dùng hình quảng cáo hay sao chép mẫu không phép có thể bị phạt hành chính nặng và buộc tiêu hủy hàng vi phạm; (3) Bán quy mô lớn còn có nguy cơ dính trách nhiệm hình sự, chưa tính bồi thường thiệt hại dân sự riêng. Học ý tưởng thì được, nhưng chưa rõ quyền dùng thì hỏi người có chuyên môn, xin phép trước hoặc tự thiết kế, tự chụp/tự quay cho chắc ăn! (Lưu ý: không nêu tên quán, tên cá nhân hay vụ việc cụ thể dưới phần bình luận nhé.)",
     "hashtags": [
+      "#shorts",
       "#tèocảnhgiác",
-      "#cảnhgiác",
       "#bảnquyền"
     ],
     "tags": [
       "thấy hình trên mạng đừng vội lấy làm ăn",
       "vi phạm bản quyền bảng hiệu",
       "dùng AI sao chép mẫu thiết kế",
-      "nghị định 341 bản quyền",
+      "bản quyền tự có không cần đăng ký",
       "lập vi bằng quảng cáo không phép",
       "tèo cảnh giác",
       "vạn chuyện",
@@ -1508,6 +1467,6 @@
     ],
     "category": "Education (Giáo dục)",
     "playlist": "Tèo Cảnh Giác – Kỹ Năng Cảnh Giác & An Toàn Đời Thực",
-    "thumbnail_sec": 24.32
+    "thumbnail_sec": 23.92
   }
 }

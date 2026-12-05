@@ -16,24 +16,24 @@
       "style": "Giọng nam thanh niên miền Nam Sài Gòn 24 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc trẻ sáng tự nhiên; đang hốt hoảng, bực dọc và cãi lại vội vàng khi cầm tập hồ sơ trên tay.",
       "af": "highpass=f=80,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=100:makeup=2dB",
       "engine": "gemini-3.8-flash-tts",
-      "text": "Gì phạt bốn chục triệu?! Em gỡ bảng hiệu, xóa bài là huề chứ gì?!",
+      "text": "Gì phạt mấy chục triệu?! Em gỡ bảng hiệu, xóa bài là huề chứ gì?!",
       "subtitle": null,
       "timeline_start_sec": 0.42,
-      "timeline_end_sec": 5.19,
-      "timeline_window_sec": 5.2,
+      "timeline_end_sec": 4.79,
+      "timeline_window_sec": 4.8,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l1.wav",
       "metrics": {
         "sample_rate": 48000,
         "channels": 1,
-        "duration_sec": 4.77,
+        "duration_sec": 4.37,
         "peak_dbfs": -3.0,
-        "rms_dbfs": -19.16
+        "rms_dbfs": -18.47
       },
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l2",
@@ -46,8 +46,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Lấy hình người nổi tiếng in bảng hiệu không phép, coi chừng dính luật đó!",
       "subtitle": null,
-      "timeline_start_sec": 6.03,
-      "timeline_end_sec": 10.02,
+      "timeline_start_sec": 5.63,
+      "timeline_end_sec": 9.62,
       "timeline_window_sec": 4.22,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l2.wav",
@@ -61,7 +61,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l3",
@@ -74,8 +74,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Tiệm trong hẻm ai rảnh kiện! Có ai nói thì em gỡ liền!",
       "subtitle": null,
-      "timeline_start_sec": 10.3,
-      "timeline_end_sec": 14.12,
+      "timeline_start_sec": 9.9,
+      "timeline_end_sec": 13.72,
       "timeline_window_sec": 4.19,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l3.wav",
@@ -89,7 +89,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l4",
@@ -102,8 +102,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Tiệm tóc còn lấy ảnh mạng! Em tải mẫu người ta, nhờ AI sửa màu chút rồi may bán cho lẹ!",
       "subtitle": null,
-      "timeline_start_sec": 14.9,
-      "timeline_end_sec": 20.81,
+      "timeline_start_sec": 14.5,
+      "timeline_end_sec": 20.41,
       "timeline_window_sec": 6.34,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l4.wav",
@@ -117,7 +117,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l5",
@@ -130,8 +130,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Không nhắc tiếng nào, họ chụp bảng hiệu lập vi bằng gửi đơn thẳng luôn?!",
       "subtitle": null,
-      "timeline_start_sec": 24.27,
-      "timeline_end_sec": 29.2,
+      "timeline_start_sec": 23.87,
+      "timeline_end_sec": 28.8,
       "timeline_window_sec": 5.36,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l5.wav",
@@ -145,7 +145,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l6",
@@ -156,24 +156,24 @@
       "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc rõ chữ, dứt khoát, tỉnh táo và chắc nịch; không la hét, nói thẳng vào sự thật pháp lý.",
       "af": "highpass=f=80,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=100:makeup=2dB",
       "engine": "gemini-3.8-flash-tts",
-      "text": "Lập vi bằng rồi, xóa cũng muộn! Dùng hình quảng cáo không phép phạt hai tới bốn chục triệu!",
+      "text": "Lập vi bằng rồi, xóa cũng muộn! Dùng hình quảng cáo không phép là phạt nặng mấy chục triệu đó!",
       "subtitle": null,
-      "timeline_start_sec": 32.64,
-      "timeline_end_sec": 38.73,
-      "timeline_window_sec": 6.34,
+      "timeline_start_sec": 32.24,
+      "timeline_end_sec": 38.87,
+      "timeline_window_sec": 6.88,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l6.wav",
       "metrics": {
         "sample_rate": 48000,
         "channels": 1,
-        "duration_sec": 6.09,
+        "duration_sec": 6.63,
         "peak_dbfs": -3.0,
-        "rms_dbfs": -16.25
+        "rms_dbfs": -18.3
       },
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l7",
@@ -186,8 +186,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Ủa, mẫu em lấy trên mạng còn nhờ AI chỉnh lại màu rồi mà, đâu có chép y chang?!",
       "subtitle": null,
-      "timeline_start_sec": 39.03,
-      "timeline_end_sec": 44.73,
+      "timeline_start_sec": 39.17,
+      "timeline_end_sec": 44.87,
       "timeline_window_sec": 6.1,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l7.wav",
@@ -201,7 +201,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l8a",
@@ -214,8 +214,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Không tin mở luật ra đọc đi! Bản quyền tự có, không cần đăng ký, nhờ AI sửa lại vẫn dính!",
       "subtitle": null,
-      "timeline_start_sec": 45.53,
-      "timeline_end_sec": 53.06,
+      "timeline_start_sec": 45.67,
+      "timeline_end_sec": 53.2,
       "timeline_window_sec": 7.76,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l8a.wav",
@@ -229,7 +229,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l8b",
@@ -237,31 +237,27 @@
       "speaker_label": "Chị Ba – em gái ruột Anh Hai, nhân viên văn phòng/mẹ bé Tom (35 tuổi; KHÔNG phải vợ Anh Hai)",
       "label_short": "CHỊ BA",
       "voice": "Kore",
-      "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, giữ cố định đúng âm sắc rõ chữ, chắc nịch và nghiêm nghị; nhấn mạnh từng con số và cụm dính hình sự, chưa tính bồi thường.",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, giữ cố định đúng âm sắc rõ chữ, chắc nịch và nghiêm nghị; nhấn mạnh phạt nặng mấy chục triệu, bán quy mô lớn còn dính hình sự và chưa tính bồi thường.",
       "af": "highpass=f=80,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=100:makeup=2dB",
       "engine": "gemini-3.8-flash-tts",
-      "text": "Nghị định ba bốn mốt phạt tới năm chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!",
-      "subtitle": [
-        "Nghị định 341 phạt tới 50 triệu,",
-        "bán quy mô lớn còn dính hình sự,",
-        "chưa tính bồi thường!"
-      ],
-      "timeline_start_sec": 53.34,
-      "timeline_end_sec": 59.71,
-      "timeline_window_sec": 6.84,
+      "text": "Xâm phạm bản quyền phạt nặng mấy chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!",
+      "subtitle": null,
+      "timeline_start_sec": 53.48,
+      "timeline_end_sec": 60.49,
+      "timeline_window_sec": 7.48,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l8b.wav",
       "metrics": {
         "sample_rate": 48000,
         "channels": 1,
-        "duration_sec": 6.37,
+        "duration_sec": 7.01,
         "peak_dbfs": -3.0,
-        "rms_dbfs": -16.6
+        "rms_dbfs": -17.81
       },
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     },
     {
       "line_id": "l9",
@@ -274,8 +270,8 @@
       "engine": "gemini-3.8-flash-tts",
       "text": "Học ý tưởng được, lấy hình, mẫu, video bán hàng là dính luật: chưa rõ quyền dùng thì hỏi hoặc tự làm!",
       "subtitle": null,
-      "timeline_start_sec": 60.61,
-      "timeline_end_sec": 69.41,
+      "timeline_start_sec": 61.39,
+      "timeline_end_sec": 70.19,
       "timeline_window_sec": 9.27,
       "fits_timeline_window": true,
       "wav_path": "factory619/materialAndDraft/EP22/audio/tts/l9.wav",
@@ -289,7 +285,7 @@
       "qa_status": "PASS",
       "human_listen_check": "PASS",
       "listen_by": "Antigravity Audio QA",
-      "listen_at": "2026-12-05T14:58:19+07:00"
+      "listen_at": "2026-12-05T21:44:58+07:00"
     }
   ],
   "note": "Bắt buộc nghe lại từng câu (dấu thanh, cảm xúc). Đặt human_listen_check = PASS sau khi duyệt."

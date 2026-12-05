@@ -1,14 +1,14 @@
-# KỊCH BẢN EP22 (V5 — LEVEL 3 FULL · TÈO CẢNH GIÁC PHÁP LÝ 2026 · THẤY HÌNH TRÊN MẠNG, ĐỪNG VỘI LẤY LÀM ĂN: VI BẰNG, DÙNG AI SỬA MẪU VẪN DÍNH LUẬT & NĐ 341 / ĐIỀU 225 BLHS!) (~69–72 GIÂY)
+# KỊCH BẢN EP22 (V6 — LEVEL 3 FULL · TÈO CẢNH GIÁC · THẤY HÌNH TRÊN MẠNG, ĐỪNG VỘI LẤY LÀM ĂN: VI BẰNG, DÙNG AI SỬA MẪU VẪN DÍNH LUẬT!) (~75–78 GIÂY)
 
 - **Mã tập:** `EP22` (`HinhTrenMangDungVoiLamAn`) · **Nhà máy:** `factory619` (`9:16` · `1080×1920` · `30fps`) · **Nhãn góc:** `TÈO CẢNH GIÁC` · **Chuẩn Motion:** `HRN-MOTION-L3.0` (`"motion_upgrade": "level3"` — Check 1 → 2 → 3 đầy đủ)
-- **Định hướng đạo diễn chốt V5 (05/12/2026 — Không dạy đời, bám sát thực tiễn xử lý pháp luật thật tại Việt Nam 2026, khử định danh 100%):**
+- **Định hướng đạo diễn chốt V6 (Không dạy đời, bỏ số hiệu nghị định/điều luật và mức phạt chính xác cho an toàn pháp lý bền vững, bám sát thực tế xử lý tại Việt Nam, khử định danh 100%):**
   - **3 tuyến kinh doanh nhỏ đời thực trong cùng khu phố:**
-    1. **Tùng (chủ tiệm bánh mì đầu hẻm):** Lấy hình ngôi sao nổi tiếng trên mạng in bảng hiệu, túi giấy, tờ rơi → dính cơ chế **lập vi bằng âm thầm** (`Nghị định 08/2020/NĐ-CP`) & phạt dùng hình quảng cáo không phép (`20–40 triệu` · `Nghị định 87/2026/NĐ-CP`, hiệu lực `15/05/2026`).
+    1. **Tùng (chủ tiệm bánh mì đầu hẻm):** Lấy hình ngôi sao nổi tiếng trên mạng in bảng hiệu, túi giấy, tờ rơi → dính cơ chế **lập vi bằng âm thầm** & phạt nặng vì dùng hình quảng cáo không phép.
     2. **Tiệm tóc kế bên (`s3_top`):** Dán kín kính ảnh mẫu đẹp lấy trên mạng để quảng cáo.
-    3. **Bé Na (thợ may bán đồ online — `s3_bot`, `s6`):** Tải ảnh mẫu thiết kế áo/váy của người khác trên mạng rồi **nhờ AI vẽ lại, chỉnh sửa nhẹ màu sắc/đường nét** đem may bán — tưởng *"đâu có chép y chang"* là thoát luật → thực tế tại Việt Nam đã có vụ dùng AI sao chép, chỉnh nhẹ màu/nét mẫu thiết kế để sản xuất kinh doanh quy mô thương mại bị **khởi tố, truy tố hình sự về Tội xâm phạm quyền tác giả (`Điều 225 Bộ luật Hình sự`)**, bên cạnh chế tài hành chính **`Nghị định 341/2025/NĐ-CP`** và đòi bồi thường dân sự riêng! *(Hư cấu hóa 100%, tuyệt đối không nêu tên cá nhân, thương hiệu, vụ án hay tên công cụ AI thật nào.)*
-  - **Cảnh cận chốt pháp lý chắc nịch không chối cãi được (`s7` · `~11.6s` · `l8a` + `l8b` = 43 từ):**
-    1. **Thách mở luật + bảo hộ tự động + đập tan ảo tưởng "nhờ AI sửa màu là thoát" (`Khoản 1 Điều 6 Luật SHTT`):** *"Không tin mở luật ra đọc đi! Bản quyền tự có, không cần đăng ký, nhờ AI sửa lại vẫn dính!"*
-    2. **Gọi thẳng `Nghị định 341` + cảnh báo ranh giới hình sự (`Điều 225 BLHS`) + bồi thường riêng:** *"Nghị định ba bốn mốt phạt tới năm chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!"* *(phụ đề hiển thị rõ **`Nghị định 341`** kèm `animated_counter` **`NĐ 341/2025 · 50.000.000đ · Đ225 BLHS`**!)*
+    3. **Bé Na (thợ may bán đồ online — `s3_bot`, `s6`):** Tải ảnh mẫu thiết kế áo/váy của người khác trên mạng rồi **nhờ AI vẽ lại, chỉnh sửa nhẹ màu sắc/đường nét** đem may bán — tưởng *"đâu có chép y chang"* là thoát luật → thực tế dùng AI sửa lại vẫn có thể dính vi phạm bản quyền, phạt hành chính nặng, bán quy mô lớn còn có nguy cơ **dính hình sự** và **bồi thường riêng**! *(Hư cấu hóa 100%, tuyệt đối không nêu tên cá nhân, thương hiệu, vụ án hay tên công cụ AI thật nào.)*
+  - **Cảnh cận chốt chắc nịch không chối cãi được (`s7` · `l8a` + `l8b` = 41 từ):**
+    1. **Thách mở luật + bảo hộ tự động + đập tan ảo tưởng "nhờ AI sửa màu là thoát":** *"Không tin mở luật ra đọc đi! Bản quyền tự có, không cần đăng ký, nhờ AI sửa lại vẫn dính!"*
+    2. **Phạt nặng + cảnh báo ranh giới hình sự + bồi thường riêng (không đọc số hiệu nghị định hay mức phạt cứng):** *"Xâm phạm bản quyền phạt nặng mấy chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!"*
 
 ---
 
@@ -66,17 +66,17 @@
 
 ---
 
-## 2. LỜI THOẠI CHỐT V5 (10 CÂU · 182 TỪ ≤ 185 · MAX 22 TỪ/CÂU ≤ 22 · 5 VOICE ĐỘC LẬP 100%)
+## 2. LỜI THOẠI CHỐT V6 (10 CÂU · 181 TỪ ≤ 185 · MAX 22 TỪ/CÂU ≤ 22 · 5 VOICE ĐỘC LẬP 100%)
 
-1. **`l1` (`thang_tun` · `TÙNG` · `Puck` · 15 từ):** *"Gì phạt bốn chục triệu?! Em gỡ bảng hiệu, xóa bài là huề chứ gì?!"*
+1. **`l1` (`thang_tun` · `TÙNG` · `Puck` · 15 từ):** *"Gì phạt mấy chục triệu?! Em gỡ bảng hiệu, xóa bài là huề chứ gì?!"*
 2. **`l2` (`anh_hai` · `ANH HAI` · `Orus` · 15 từ):** *"Lấy hình người nổi tiếng in bảng hiệu không phép, coi chừng dính luật đó!"*
 3. **`l3` (`thang_tun` · `TÙNG` · `Puck` · 13 từ):** *"Tiệm trong hẻm ai rảnh kiện! Có ai nói thì em gỡ liền!"*
 4. **`l4` (`be_na` · `BÉ NA` · `Leda` · 21 từ):** *"Tiệm tóc còn lấy ảnh mạng! Em tải mẫu người ta, nhờ AI sửa màu chút rồi may bán cho lẹ!"*
 5. **`l5` (`thang_tun` · `TÙNG` · `Puck` · 15 từ):** *"Không nhắc tiếng nào, họ chụp bảng hiệu lập vi bằng gửi đơn thẳng luôn?!"*
-6. **`l6` (`chi_ba` · `CHỊ BA` · `Kore` · 19 từ):** *"Lập vi bằng rồi, xóa cũng muộn! Dùng hình quảng cáo không phép phạt hai tới bốn chục triệu!"*
+6. **`l6` (`chi_ba` · `CHỊ BA` · `Kore` · 20 từ):** *"Lập vi bằng rồi, xóa cũng muộn! Dùng hình quảng cáo không phép là phạt nặng mấy chục triệu đó!"*
 7. **`l7` (`be_na` · `BÉ NA` · `Leda` · 19 từ):** *"Ủa, mẫu em lấy trên mạng còn nhờ AI chỉnh lại màu rồi mà, đâu có chép y chang?!"*
 8. **`l8a` (`chi_ba` · `CHỊ BA` · `Kore` · 21 từ):** *"Không tin mở luật ra đọc đi! Bản quyền tự có, không cần đăng ký, nhờ AI sửa lại vẫn dính!"*
-9. **`l8b` (`chi_ba` · `CHỊ BA` · `Kore` · 22 từ · phụ đề hiển thị `Nghị định 341`):** *"Nghị định ba bốn mốt phạt tới năm chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!"*
+9. **`l8b` (`chi_ba` · `CHỊ BA` · `Kore` · 20 từ):** *"Xâm phạm bản quyền phạt nặng mấy chục triệu, bán quy mô lớn còn dính hình sự, chưa tính bồi thường!"*
 10. **`l9` (`nguoi_boc_tran` · `Charon` · 22 từ):** *"Học ý tưởng được, lấy hình, mẫu, video bán hàng là dính luật: chưa rõ quyền dùng thì hỏi hoặc tự làm!"*
 
 ---
@@ -84,10 +84,10 @@
 ## 3. THẺ `NHỚ KỸ` & BẢNG `LƯU Ý`
 
 - **Thẻ `NHỚ KỸ` (`red_flags` · `5.0s` · Không thoại):**
-  1. **Lập vi bằng khóa chứng cứ trước khi gửi đơn (`NĐ 08/2020/NĐ-CP`):** Chủ hình ảnh/tác giả có thể thuê Thừa phát lại âm thầm chụp bảng hiệu, mẫu hàng và bài bán hàng online — nhận giấy rồi mới gỡ bảng, xóa bài cũng đã muộn
-  2. **Bản quyền tự có, không cần đăng ký (`Khoản 1 Điều 6 Luật SHTT`) — dùng AI chỉnh màu/sửa nét sao chép mẫu vẫn vi phạm:** Áp dụng với ảnh, mẫu thiết kế (mỹ thuật ứng dụng), bài viết, nhạc, video và phần mềm trên mạng
-  3. **Chế tài kép & ranh giới hình sự 2026:** Phạt hành chính **20–40 triệu** khi quảng cáo dùng hình cá nhân không phép (*NĐ 87/2026/NĐ-CP*), **5–50 triệu** khi sao chép / đăng lại tác phẩm (*NĐ 341/2025/NĐ-CP*; tổ chức gấp đôi), buộc tiêu hủy tang vật & nộp lại lợi nhuận — **bán quy mô lớn có thể bị truy tố hình sự (`Điều 225 BLHS`)** và **bồi thường dân sự riêng**
-  - **Nên làm (`action`):** *Học ý tưởng, cách làm chung thì được — nhưng chưa rõ quyền dùng thì hỏi người có chuyên môn, xin phép trước hoặc tự thiết kế, tự chụp, tự quay, dùng nguồn có giấy phép thương mại!*
+  1. **Lập vi bằng khóa chứng cứ trước khi gửi đơn:** chụp bảng hiệu, mẫu hàng, bài bán online xong thì gỡ muộn cũng không huề
+  2. **Bản quyền tự có từ lúc tạo ra, không cần đăng ký** — dùng AI sửa màu, chỉnh nét mẫu thiết kế người khác vẫn có thể vi phạm
+  3. **Dùng hình quảng cáo, sao chép mẫu hay đăng lại video không phép** có thể bị phạt hành chính nặng, bán quy mô lớn dễ dính hình sự và bồi thường riêng
+  - **Nên làm (`action`):** *Học ý tưởng, cách làm chung thì được — nhưng chưa rõ quyền dùng thì hỏi người có chuyên môn, xin phép trước hoặc tự thiết kế, tự chụp/tự quay, dùng nguồn có giấy phép thương mại!*
 - **Bảng `LƯU Ý` (`disclaimer` · `2.8s`):**
   - *Tình huống được dựng lại để cảnh báo rủi ro pháp lý về bản quyền và quyền hình ảnh.*
   - *Nhân vật, tiệm quán và tình tiết đều là hư cấu.*
@@ -97,26 +97,26 @@
 
 ## 4. GỢI Ý GÓI XUẤT BẢN (`publish`)
 
-- **3 phương án tiêu đề (3 góc tiếp cận khác biệt thực sự cho A/B test):**
-  1. **Đánh thẳng ảo tưởng AI + ranh giới hình sự 2026 (Ưu tiên dự đoán):** `Tải mẫu về nhờ AI sửa màu đem may bán: Vẫn dính luật, quy mô lớn bị hình sự! #shorts #tèocảnhgiác` *(97 ký tự; phần ý chính 76 ký tự)*
-  2. **Con số thật + bẻ gãy ảo tưởng "xóa là xong":** `Lấy hình mạng in bảng hiệu: Xóa bài, gỡ bảng vẫn phạt 40 triệu! #shorts #tèocảnhgiác` *(84 ký tự; phần ý chính 63 ký tự)*
-  3. **Gọi thẳng NĐ 341 & bản quyền tự có:** `Chưa kịp gỡ bảng đã dính vi bằng: Nghị định 341 phạt tới 50 triệu! #shorts #cảnhgiác` *(84 ký tự; phần ý chính 66 ký tự)*
+- **3 phương án tiêu đề (không nhắc số hiệu nghị định hay mức phạt cứng):**
+  1. `Tải mẫu về nhờ AI sửa màu đem may bán: Vẫn dính luật, quy mô lớn bị hình sự! #shorts #tèocảnhgiác`
+  2. `Lấy hình mạng in bảng hiệu: Xóa bài, gỡ bảng vẫn không huề! #shorts #tèocảnhgiác`
+  3. `Chưa kịp gỡ bảng đã dính vi bằng: Bản quyền tự có, không cần đăng ký! #shorts #cảnhgiác`
 - **Mô tả video (`publish.description` — sẵn sàng cho `episode.json`, Gate 6 tự nối nhãn hư cấu, nhãn AI và 3 hashtags `#tèocảnhgiác #canhgiac #banquyen`):**
   > Lấy hình người nổi tiếng in bảng hiệu bánh mì, lấy ảnh tiệm tóc trên mạng quảng cáo, hay tải mẫu thiết kế về nhờ AI sửa màu chút xíu rồi may bán — đừng tưởng "tiệm nhỏ ai kiện, nhờ AI chỉnh lại rồi đâu có chép y chang"!
   >
-  > Thực tế pháp luật xử lý rất gắt: chủ hình ảnh và tác giả có thể thuê Thừa phát lại âm thầm lập vi bằng chụp bảng hiệu, sản phẩm và bài đăng bán hàng trước khi gửi đơn — lúc nhận giấy mới chạy đi gỡ bảng, xóa bài cũng đã muộn. Thậm chí tại Việt Nam đã có vụ dùng AI sao chép, chỉnh sửa mẫu thiết kế thời trang để bán quy mô thương mại bị truy tố hình sự về tội xâm phạm quyền tác giả.
+  > Thực tế pháp luật xử lý rất gắt: chủ hình ảnh và tác giả có thể thuê lập vi bằng âm thầm chụp bảng hiệu, sản phẩm và bài đăng bán hàng trước khi gửi đơn — lúc nhận giấy mới chạy đi gỡ bảng, xóa bài cũng đã muộn. Thậm chí từng có trường hợp dùng AI sao chép, chỉnh sửa mẫu thiết kế để sản xuất bán quy mô lớn vướng rủi ro xử lý hình sự.
   >
-  > 3 điều pháp lý thực tế 2026 người mở quán, tiệm may và bán hàng online phải nắm:
-  > - Quyền tác giả tự động phát sinh từ lúc tạo ra (Khoản 1 Điều 6 Luật Sở hữu trí tuệ — không cần đăng ký hay đóng dấu) cho ảnh, mẫu thiết kế (mỹ thuật ứng dụng), bài viết, nhạc, video và phần mềm; dùng AI chỉnh nhẹ đường nét/màu sắc vẫn có thể cấu thành hành vi sao chép, làm tác phẩm phái sinh trái phép.
-  > - Phạt hành chính 20–40 triệu đồng với cá nhân dùng hình ảnh cá nhân quảng cáo không phép (Nghị định 87/2026/NĐ-CP), 5–50 triệu đồng khi sao chép và 30–50 triệu đồng khi đăng lại trái phép trên mạng (Nghị định 341/2025/NĐ-CP; tổ chức phạt gấp đôi), buộc tiêu hủy hàng vi phạm và nộp lại lợi bất hợp pháp.
-  > - Bán quy mô thương mại lớn / thu lợi bất chính lớn có thể bị truy cứu trách nhiệm hình sự theo Điều 225 Bộ luật Hình sự (phạt tiền tới 300 triệu – 1 tỷ đồng hoặc phạt tù tới 3 năm), chưa tính bồi thường dân sự riêng.
+  > 3 điều người mở quán, tiệm may và bán hàng online cần nhớ kỹ:
+  > - Bản quyền tác phẩm tự động phát sinh từ lúc tạo ra (không cần đăng ký hay đóng dấu) cho ảnh, mẫu thiết kế, bài viết, nhạc, video và phần mềm; dùng AI chỉnh nhẹ đường nét hay màu sắc vẫn có thể vi phạm.
+  > - Sử dụng hình ảnh cá nhân quảng cáo, sao chép mẫu hay đăng lại video không phép có thể bị phạt hành chính nặng, buộc gỡ bỏ/tiêu hủy hàng vi phạm.
+  > - Nếu khai thác quy mô thương mại lớn còn đối mặt nguy cơ trách nhiệm hình sự và phải bồi thường thiệt hại dân sự riêng.
   >
   > Gửi ngay cho bạn bè đang mở quán, làm tiệm may, tiệm tóc hoặc bán hàng online để đừng tiếc chút công tự làm mà vướng rắc rối pháp lý lớn! (Lưu ý: không bình luận tên thật, tên quán, SĐT hay thông tin cá nhân của bất kỳ ai.)
 - **Bình luận ghim gợi ý:**
-  > 📌 Đừng tưởng *"dùng AI chỉnh lại màu, sửa chút nét là thoát bản quyền"* hay *"bị nhắc thì gỡ bảng xóa bài là huề"*! Thực tế pháp luật hiện hành 2026 đã xử lý rất mạnh tay cả hành chính lẫn hình sự:
-  > 1️⃣ **Lập vi bằng khóa chứng cứ trước khi bạn kịp gỡ** (Nghị định 08/2020/NĐ-CP): Thừa phát lại chụp bảng hiệu, mẫu hàng, màn hình bài đăng là đủ căn cứ, xóa sau cũng không huề.
-  > 2️⃣ **Bản quyền tự có từ lúc tạo ra, không cần đăng ký hay đóng dấu** (Khoản 1 Điều 6 Luật Sở hữu trí tuệ) & **Phạt hành chính:** Dùng hình cá nhân quảng cáo không phép phạt **20–40 triệu** (tổ chức **40–80 triệu** — Nghị định 87/2026/NĐ-CP); sao chép mẫu thiết kế/tác phẩm phạt **5–50 triệu**, đăng lại video/ảnh/nhạc trái phép trên mạng phạt **30–50 triệu** (tổ chức gấp đôi) + buộc tiêu hủy tang vật và nộp lại lợi bất hợp pháp (Nghị định 341/2025/NĐ-CP hiệu lực từ 15/02/2026).
-  > 3️⃣ **Ranh giới hình sự & bồi thường riêng:** Nếu sao chép, phân phối quy mô thương mại lớn (kể cả dùng AI đồ lại, chỉnh sửa mẫu thiết kế của người khác đem sản xuất bán) có thể bị truy tố hình sự theo **Điều 225 Bộ luật Hình sự** (phạt tới 300 triệu – 1 tỷ hoặc phạt tù tới 3 năm), cộng **bồi thường dân sự riêng** (Điều 32 BLDS 2015 & Điều 202 Luật SHTT).
+  > 📌 Đừng tưởng *"dùng AI chỉnh lại màu, sửa chút nét là thoát bản quyền"* hay *"bị nhắc thì gỡ bảng xóa bài là huề"*! 3 điểm thực tế ai làm ăn, mở quán hay bán online cũng nên biết trước:
+  > 1️⃣ **Lập vi bằng khóa chứng cứ trước khi bạn kịp gỡ:** chụp bảng hiệu, mẫu hàng, màn hình bài đăng là đủ căn cứ, xóa sau cũng không huề.
+  > 2️⃣ **Bản quyền tự có từ lúc tạo ra, không cần đăng ký hay đóng dấu:** dùng hình quảng cáo hay sao chép mẫu không phép có thể bị phạt hành chính nặng và buộc tiêu hủy hàng vi phạm.
+  > 3️⃣ **Ranh giới hình sự & bồi thường riêng:** nếu sao chép, phân phối quy mô thương mại lớn còn có nguy cơ dính trách nhiệm hình sự, chưa tính bồi thường thiệt hại dân sự riêng.
   > Học ý tưởng thì được, nhưng chưa rõ quyền dùng thì hỏi người có chuyên môn, xin phép hoặc tự thiết kế, tự chụp/tự quay cho chắc ăn! (Lưu ý: không nêu tên quán, tên cá nhân hay vụ việc cụ thể dưới phần bình luận nhé.)
 
 ---
@@ -127,5 +127,5 @@
 - [x] **Không dạy vi phạm (`L2`):** Không hướng dẫn cách dùng AI sao chép mẫu hay lách quét bản quyền; chỉ cảnh báo rõ rằng nhờ AI chỉnh màu/sửa nét vẫn vi phạm pháp luật.
 - [x] **Không giả mạo (`L4`):** Không logo thương hiệu thời trang/AI/mạng xã hội thật, không chân dung người thật, không sắc phục công an/cơ quan nhà nước; người lập vi bằng mặc thường phục công sở quay sau vai không lộ mặt; tập hồ sơ vi bằng ở `s1`/`s4_reveal`/`s5`/`s6`/`s7` thiết kế ước lệ tối giản (0 chữ đọc được, 0 số, 0 con dấu đỏ, 0 quốc huy).
 - [x] **Tôn trọng nhân vật & Không kỳ thị (`L5`):** Khắc họa đúng tâm lý chủ quan phổ biến của người mở tiệm nhỏ & thợ may bán online mà không miệt thị, không lên giọng dạy đời đạo đức; chuyển sang giải pháp thực dụng tự làm an toàn.
-- [x] **Khuyến nghị đúng & cập nhật pháp lý 2026 (`L7`/`L8`):** Khớp 100% quy định hiện hành năm 2026 (`Nghị định 08/2020/NĐ-CP`, `Điều 32 Bộ luật Dân sự 2015`, `Khoản 1 Điều 6 & Điều 14, 202 Luật Sở hữu trí tuệ`, `Nghị định 341/2025/NĐ-CP` hiệu lực `15/02/2026`, `Nghị định 87/2026/NĐ-CP` hiệu lực `15/05/2026`, `Điều 225 Bộ luật Hình sự`).
+- [x] **An toàn pháp lý bền vững (`L7`/`L8`):** Không đọc số hiệu nghị định, điều luật cụ thể hay mức tiền phạt cứng trong lời thoại/thẻ/metadata để tránh rủi ro sai lệch khi luật thay đổi; vẫn giữ đúng nguyên tắc thực thi cốt lõi (vi bằng, bản quyền phát sinh tự động, phạt hành chính nặng, nguy cơ hình sự khi bán quy mô lớn và bồi thường dân sự riêng).
 - [x] **Sạch từ khóa `policy_wordlists.json`:** **0** `identity_hard_block`, **0** `identity_soft_warn`, **0** `asr_ocr_hard_block`, **0** `asr_ocr_soft_warn`.
