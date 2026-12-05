@@ -48,10 +48,10 @@
           "type": "eye_blink",
           "image": "assets/s1_tung_blink.jpg",
           "region": [
-            0.38,
-            0.34,
-            0.6,
-            0.42
+            0.644,
+            0.429,
+            0.912,
+            0.516
           ],
           "feather": 0.008,
           "times": [
@@ -69,10 +69,10 @@
             "l1"
           ],
           "region": [
-            0.42,
-            0.435,
-            0.57,
-            0.505
+            0.68,
+            0.489,
+            0.884,
+            0.576
           ],
           "feather": 0.008,
           "closed_image": "assets/s1_tung_mouth_closed.jpg",
@@ -208,10 +208,10 @@
           "type": "eye_blink",
           "image": "assets/s2_anhhai_blink.jpg",
           "region": [
-            0.22,
-            0.36,
-            0.42,
-            0.435
+            0.226,
+            0.398,
+            0.454,
+            0.487
           ],
           "feather": 0.008,
           "times": [
@@ -231,10 +231,10 @@
             "l2"
           ],
           "region": [
-            0.25,
-            0.445,
-            0.39,
-            0.51
+            0.249,
+            0.463,
+            0.434,
+            0.544
           ],
           "feather": 0.008,
           "closed_image": "assets/s2_anhhai_mouth_closed.jpg",
@@ -249,10 +249,10 @@
           "type": "eye_blink",
           "image": "assets/s2_tung_blink.jpg",
           "region": [
-            0.58,
-            0.37,
-            0.78,
-            0.445
+            0.629,
+            0.427,
+            0.88,
+            0.516
           ],
           "feather": 0.008,
           "times": [
@@ -272,10 +272,10 @@
             "l3"
           ],
           "region": [
-            0.61,
-            0.455,
-            0.75,
-            0.52
+            0.647,
+            0.489,
+            0.852,
+            0.581
           ],
           "feather": 0.008,
           "closed_image": "assets/s2_tung_mouth_closed.jpg",
