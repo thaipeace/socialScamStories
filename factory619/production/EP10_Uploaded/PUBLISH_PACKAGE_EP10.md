@@ -12,38 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP10/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP10/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Hai mạng Wi-Fi trùng tên khách sạn: Máy tự mở ngân hàng điền số tiền chỉ vì bấm miễn phí cho lẹ! #shorts #bóctrầnlừađảo` (119/100 ký tự)
-2. `Vào khách sạn, sân bay thấy 2 Wi-Fi trùng tên: Bấm cái không mật khẩu coi chừng dính app chạy ngầm! #shorts #cảnhgiáclừađảo` (123/100 ký tự)
-3. `Máy bỗng tự mở ngân hàng điền số tiền: Tắt nguồn liền, nhận phòng xong đi sửa máy & 4 giây cuối! #shorts #vạnchuyện` (115/100 ký tự)
+1. `Bắt Wi-Fi Khách Sạn Miễn Phí: Máy Đơ Cứng, Tự Điền Tiền! #shorts` (64/100 ký tự)
+2. `Vào Khách Sạn Thấy 2 Mạng Wi-Fi Giống Hệt Nhau: Coi Chừng! #shorts` (66/100 ký tự)
+3. `Bắt Wi-Fi Miễn Phí Tốn 200K Gỡ App — Coi Kỹ 4 Giây Cuối! #shorts` (64/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Hai mạng Wi-Fi trùng tên khách sạn: Máy tự mở ngân hàng điền số tiền chỉ vì bấm miễn phí cho lẹ! #shorts #bóctrầnlừađảo
+Bắt Wi-Fi Khách Sạn Miễn Phí: Máy Đơ Cứng, Tự Điền Tiền! #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Đi du lịch hay công tác, vừa bước vào sảnh khách sạn, sân bay hay siêu thị mở danh sách Wi-Fi thấy hai mạng trùng hệt tên địa điểm — một mạng có ổ khóa, một mạng miễn phí không mật khẩu, sóng lại căng đầy — rất nhiều người sẽ chọn cái không mật khẩu cho lẹ khỏi hỏi quầy.
+Vào sảnh khách sạn thấy hai mạng Wi-Fi trùng hệt tên, bấm đại cái không mật khẩu cho lẹ — vì sao điện thoại bỗng đơ cứng rồi tự mở ứng dụng ngân hàng?
 
-Đó chính là kẽ hở kẻ gian hay đặt thiết bị phát Wi-Fi giả ngay gần đó. Vừa kết nối xong, điện thoại tự nhảy sang trang web chào mừng giả bắt bấm "Đồng ý" cài một "gói kết nối" — thực chất là ứng dụng chạy ngầm chiếm quyền điều khiển máy. Đáng sợ nhất là lúc màn hình đơ cứng, tự nhảy rồi tự mở thẳng ứng dụng ngân hàng điền số tiền chuyển khoản ngay trước mắt bạn!
+Chỉ từ một cú bấm "Đồng ý" tải gói kết nối lạ trên trang chào mừng giả, máy của Tùng lập tức bị chiếm quyền chạy ngầm ngay trước mắt Chị Hai. May mắn xử lý tắt nguồn kịp thời và mang sang tiệm kỹ thuật gỡ sạch, nhưng chi tiết 4 giây cuối lại khiến người xem phải giật mình suy ngẫm.
 
-✅ Cách phòng tránh và xử lý thực tế:
-1. Thấy hai mạng trùng tên: Hỏi quầy lễ tân đúng tên mạng và mật khẩu chính chủ, không bấm bừa mạng mở không mật khẩu.
-2. Vừa kết nối Wi-Fi công cộng mà tự nhảy sang trang web bắt bấm đồng ý tải, cài thêm gói kết nối hay tệp lạ: Bỏ ngay và ngắt kết nối lập tức.
-3. Khi mở ứng dụng ngân hàng, chuyển tiền: Tắt hẳn Wi-Fi công cộng, bật mạng 4G / 5G riêng của chính mình.
-4. Nếu máy bỗng đơ, màn hình tự chạy hay tự mở ứng dụng ngân hàng: Đè cứng nút nguồn tắt máy ngay lập tức, tuyệt đối không bật lại mà đem thẳng ra tiệm kỹ thuật uy tín gỡ sạch hoặc khôi phục máy!
+🔎 Dấu hiệu & cách phòng tránh:
+- Thấy hai mạng Wi-Fi trùng tên tại khách sạn, sân bay hay nơi công cộng, luôn hỏi quầy đúng tên mạng và mật khẩu chính chủ.
+- Vừa kết nối Wi-Fi công cộng mà tự nhảy sang trang web bắt bấm đồng ý tải hoặc cài thêm "gói kết nối": ngắt kết nối và thoát ngay lập tức.
+- Khi mở ứng dụng ngân hàng chuyển tiền, tắt Wi-Fi công cộng và dùng 4G/5G riêng; nếu máy bỗng đơ hoặc tự nhảy màn hình, đè cứng nút nguồn tắt máy ngay rồi mang đi kiểm tra tại nơi uy tín.
+
+👉 Chia sẻ ngay cho người thân hay đi du lịch, công tác cùng cảnh giác. Khi bình luận trao đổi, vui lòng không đăng tên thật, địa chỉ cụ thể, số điện thoại hay số tài khoản cá nhân.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

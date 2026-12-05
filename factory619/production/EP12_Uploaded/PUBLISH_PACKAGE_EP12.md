@@ -12,38 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP12/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP12/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Ai cũng biết chuyển trước là lừa — sao mở trai trúng 1 tỷ 7 vẫn cố tin? Và 7 giây cuối! #shorts #bóctrầnlừađảo` (110/100 ký tự)
-2. `Lỡ chụp vội 1 tấm ảnh khay ngọc: Ông sếp đập bàn chặn máy... nhưng đã trễ 1 giây! #shorts #cảnhgiáclừađảo` (105/100 ký tự)
-3. `Từ 399 ngàn lên 4 triệu rồi 14 triệu: Bẫy tâm lý livestream mở trai tìm ngọc! #shorts #vạnchuyện` (96/100 ký tự)
+1. `Bỏ 399K Mở Trai Trên Live: Biết Lừa Sao Vẫn Chuyển Tiền? #shorts` (64/100 ký tự)
+2. `Chụp Vội 1 Tấm Ảnh Khay Ngọc: Sếp Đập Bàn Vẫn Không Kịp! #shorts` (64/100 ký tự)
+3. `Bẫy Mở Trai 4 Triệu Lên 14 Triệu: Cú Lật Ở 7 Giây Cuối! #shorts` (63/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Ai cũng biết chuyển trước là lừa — sao mở trai trúng 1 tỷ 7 vẫn cố tin? Và 7 giây cuối! #shorts #bóctrầnlừađảo
+Bỏ 399K Mở Trai Trên Live: Biết Lừa Sao Vẫn Chuyển Tiền? #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Hầu như ai cũng thuộc lòng câu "bắt chuyển tiền trước là lừa" — vậy tại sao nhiều người vẫn bấm chuyển hàng triệu, hàng chục triệu trên các phiên livestream mở trai tìm ngọc, cắt đá trúng thưởng?
+Ai cũng nghe dặn "bắt chuyển tiền trước là lừa", vậy sao bỏ 399 ngàn mở trai trúng 1 tỷ 7 trên livestream mà vẫn bấm chuyển 4 triệu?
 
-Điểm đáng sợ nằm ở bẫy tâm lý trước khoảnh khắc chuyển tiền: bỏ số tiền rất nhỏ, tự tay chọn số, tận mắt thấy tách sống trước camera, cộng thêm bình luận tranh mua khiến nạn nhân tin chắc viên ngọc là tài sản của chính mình. Khi kẻ gian đổi vỏ thành "ký quỹ mở hạn mức thu mua" rồi đẻ tiếp "phí đổi ngoại tệ", nỗi sợ tiếc cơ hội đổi đời dễ dàng đánh gục lý trí.
+Tự tay chọn số, tận mắt thấy tách sống 4 viên ngọc trước camera cộng thêm tiếng tranh mua khiến Cô Tư tin chắc viên ngọc là tài sản của mình. Khi đầu dây đòi ký quỹ 4 triệu rồi tiếp tục đẻ thêm 14 triệu phí đổi ngoại tệ, chỉ một câu yêu cầu "chụp liền khay ngọc" lại mở ra cú lật bất ngờ ở 7 giây cuối.
 
-✅ Nhớ kỹ để không sập bẫy:
-1. Trúng thưởng hay thu mua thật luôn trừ thẳng vào tiền trả — không bao giờ bắt người trúng chuyển tiền túi trước.
-2. Tuyệt đối không chuyển phí dưới mọi tên gọi (ký quỹ, thanh khoản, đổi ngoại tệ...).
-3. Lỡ chuyển đợt đầu phải dừng cắt lỗ ngay, lưu tin nhắn và biên lai để trình báo cơ quan công an.
-4. Cảnh giác bẫy lừa lần hai từ các tài khoản tự xưng "hỗ trợ lấy lại tiền".
+🔎 Dấu hiệu & cách phòng tránh:
+- Trúng thưởng hay thu mua thật luôn trừ thẳng vào tiền trả, tuyệt đối không bao giờ bắt người trúng chuyển tiền túi trước dưới mọi tên gọi (ký quỹ, mở hạn mức, đổi ngoại tệ).
+- Đừng để cảm giác "tự chọn, thấy tận mắt" hay sợ tiếc cơ hội đổi đời đánh gục lý trí.
+- Lỡ chuyển đợt đầu phải dừng cắt lỗ ngay, lưu lại tin nhắn và biên lai để trình báo cơ quan công an; không tự chuyển tiền thử ngoài đời và cảnh giác bẫy "hỗ trợ lấy lại tiền".
+
+👉 Gửi ngay cho bố mẹ và người thân hay xem livestream buổi tối cùng cảnh giác. Khi bình luận, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ cá nhân nào.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

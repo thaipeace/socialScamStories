@@ -12,34 +12,39 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP04/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP04/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Khách đã trừ tiền mà chủ quán không nhận được: Bẫy dán đè mã QR ban đêm! #shorts #lừađảomãqr` (92/100 ký tự)
-2. `Hai kẻ gian dán đè mã QR lừa 86 khách mua hàng: Nhìn kỹ tên người nhận! #shorts #lừađảomãqr` (91/100 ký tự)
-3. `Suýt cãi nhau to vì bảng mã QR của quán bị dán đè giữa đêm! #shorts #cảnhgiáclừađảo` (83/100 ký tự)
+1. `Khách Trừ Tiền, Chủ Quán Không Nhận Được: Lỗi Tại Ai? #shorts` (61/100 ký tự)
+2. `Quét Mã QR Quán Quen: Suýt Cãi To Vì Tiền Bay Đi Đâu? #shorts` (61/100 ký tự)
+3. `Chủ Quán Để Bảng QR Ngoài Quầy Ban Đêm Và Cái Kết Sáng Hôm Sau #shorts` (70/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Khách đã trừ tiền mà chủ quán không nhận được: Bẫy dán đè mã QR ban đêm! #shorts #lừađảomãqr
+Khách Trừ Tiền, Chủ Quán Không Nhận Được: Lỗi Tại Ai? #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Tình huống tái dựng từ vụ án thực tế: Lợi dụng đêm khuya vắng người, kẻ gian đi dọc phố dùng decal mã QR tài khoản cá nhân dán đè lên bảng mã QR thanh toán của hàng chục quán ăn, cửa hàng. Sáng hôm sau, hàng chục lượt khách quét mã báo đã trừ tiền thành công nhưng tài khoản chủ quán vẫn trống trơn, dẫn đến hiểu lầm căng thẳng giữa chủ quán và khách hàng. Chỉ đến khi một vị khách trẻ nhìn kỹ tên người thụ hưởng lạ hoắc và phát hiện lớp decal dán chồng trên bảng mã thì sự thật mới phơi bày!
+Khách ăn sáng quét đúng bảng mã QR trên quầy đã báo trừ tiền, nhưng chủ quán khẳng định suốt sáng chưa nhận được đồng nào — chuyện gì đang xảy ra?
 
-✅ Nguyên tắc phòng tránh:
-- Chủ cửa hàng: Không để bảng mã QR ngoài quầy qua đêm, kiểm tra kỹ bề mặt mã QR mỗi sáng và sử dụng loa thông báo biến động số dư.
-- Người mua hàng: Luôn kiểm tra và hỏi lại chủ quán xem tên chủ tài khoản hiển thị trên màn hình có khớp không trước khi bấm nút xác nhận chuyển tiền!
+Suýt nữa xảy ra hiểu lầm căng thẳng giữa Cô Tư chủ quán và Anh Hai, cho đến khi một vị khách trẻ đứng cạnh quét thử và nhận ra chi tiết bất thường ngay trên bảng mã thanh toán.
+
+🔎 Cách phòng tránh cho cả chủ quán lẫn người mua:
+- Chủ quán không để bảng mã QR ngoài quầy qua đêm, kiểm tra bề mặt mã mỗi sáng xem có dấu hiệu dán chồng, bong mép hay không và cân nhắc dùng hộp kính cùng loa báo số dư.
+- Người mua luôn nhìn kỹ tên người thụ hưởng hiển thị sau khi quét mã và hỏi lại chủ quán nếu thấy tên lạ trước khi bấm chuyển.
+
+👉 Chia sẻ ngay cho người thân đang bán quán, mở cửa hàng hoặc hay quét mã thanh toán hằng ngày. Khi bình luận, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ ai.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #lừađảomãqr #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #lừađảomãqr
 ```
 
 ---

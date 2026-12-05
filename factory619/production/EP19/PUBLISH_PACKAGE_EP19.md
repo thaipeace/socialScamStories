@@ -12,39 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP19/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP19/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Đừng chỉ mua điện thoại cho cha mẹ: Đơn 107 ngàn & bẫy chia sẻ màn hình bay 67 triệu! #shorts #tèocảnhgiác` (106/100 ký tự)
-2. `Gửi ngay cho cha mẹ hay mua hàng mạng: Chuyển khoản giống trả tiền mặt, KHÔNG tự trừ hàng tháng! #shorts #bóctrầnlừađảo` (119/100 ký tự)
-3. `Tại sao cha mẹ trên 60 dễ sập bẫy giao hàng 107 ngàn và bấm cọc 3 triệu hủy gói? #shorts #cảnhgiáclừađảo` (104/100 ký tự)
+1. `Cha Mẹ Trên 60 Mua Hàng Mạng: Đơn 107 Ngàn, Sao Bay 67 Triệu? #shorts` (69/100 ký tự)
+2. `Gửi Ngay Cho Cha Mẹ: Chuyển Khoản Giống Trả Tiền Mặt Ngoài Chợ! #shorts` (71/100 ký tự)
+3. `Mua Điện Thoại Cho Cha Mẹ, Nhớ Cấm Nút Chia Sẻ Màn Hình! #shorts` (64/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Đừng chỉ mua điện thoại cho cha mẹ: Đơn 107 ngàn & bẫy chia sẻ màn hình bay 67 triệu! #shorts #tèocảnhgiác
+Cha Mẹ Trên 60 Mua Hàng Mạng: Đơn 107 Ngàn, Sao Bay 67 Triệu? #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Rất nhiều cha mẹ trên 60 tuổi mới tập mua hàng trên mạng vẫn mang tư duy chợ búa và nỗi sợ công nghệ: thấy người gọi đọc đúng tên, đúng địa chỉ nhà, đơn có 107 ngàn là chuyển liền cho khỏi phiền con cái!
+Cha mẹ trên 60 tuổi mua hàng mạng chỉ trả một đơn giao hàng 107 ngàn — vì sao 5 phút sau lại liên tiếp chuyển tiền rồi bay sạch 67 triệu?
 
-Chỉ 5 phút sau, kẻ giả giao hàng gọi lại hù gửi nhầm số hội viên tối nay tự trừ 7 triệu mỗi tháng. Đánh trúng nỗi sợ máy móc tự trừ, thói quen cọc tạm đối chiếu rồi hoàn lại và mặc cảm mắt mờ tay run hay bấm lộn chữ, chúng khóa tâm lý bằng 6 triệu trước khi đóng vai người bấm giùm, dụ bật chia sẻ màn hình và đọc mã xác thực để rút sạch 61 triệu!
+Nghe đầu dây đọc đúng tên và địa chỉ nhà, Ông Tư (64 tuổi) yên tâm chuyển 107 ngàn cho gọn khỏi phiền con cái. Ngay sau đó, kẻ giả danh người giao hàng gọi lại hù gửi nhầm số hội viên tự trừ 7 triệu mỗi tháng, đánh trúng nỗi sợ công nghệ, thói quen "cọc tạm đối chiếu hoàn liền" và mặc cảm mắt mờ tay run để dụ bật chia sẻ màn hình. Trong tập này, Chị Ba không trách móc mà dịch ngay bản chất chuyển khoản sang cách nói dễ hiểu nhất để ba nhớ mãi.
 
-✅ Con cái nhớ ngồi dặn cha mẹ đúng 3 điều dễ hiểu nhất:
-1. Chuyển khoản giống trả tiền mặt ngoài chợ: đưa 1 lần là xong, KHÔNG BAO GIỜ tự trừ tiền hàng tháng.
-2. Luôn kiểm tra đơn ngay trong ứng dụng mua hàng, xé tem vận đơn trên vỏ hộp trước khi bỏ rác, có gì lạ cứ gọi con liền đừng ngại phiền.
-3. Tuyệt đối KHÔNG chuyển tiền cọc hủy gói, KHÔNG bật chia sẻ màn hình hay đọc mã xác thực cho người lạ. Lỡ dính thì ngắt mạng ngay, gọi tổng đài ngân hàng in sau thẻ khóa tài khoản và trình báo công an!
+🔎 3 điều con cái nhớ ngồi dặn lại cha mẹ:
+- Chuyển khoản giống trả tiền mặt ngoài chợ: đưa một lần là xong, không bao giờ tự trừ tiền hàng tháng.
+- Kiểm tra đơn ngay trong ứng dụng mua hàng, xé bỏ tem vận đơn trên vỏ hộp trước khi vứt; có ai báo "nhầm số hội viên" cứ cúp máy gọi con liền.
+- Tuyệt đối không cọc hủy gói, không bật chia sẻ màn hình hay đọc mã xác thực cho người lạ; lỡ dính thì ngắt mạng ngay, gọi tổng đài ngân hàng in sau thẻ khóa tài khoản và trình báo công an.
 
-Lưu ý: Tình huống được dựng lại để cảnh báo. Nhân vật, tên, số liệu đều là hư cấu. Nội dung nhằm nâng cao nhận thức, không phản ánh hay cáo buộc cá nhân hay tổ chức cụ thể.
+👉 Hãy lưu và gửi video này cho cha mẹ cùng xem! Khi bình luận, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ ai và cảnh giác với các lời mời "hỗ trợ lấy lại tiền".
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #tèocảnhgiác #vạnchuyện
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

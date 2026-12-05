@@ -12,40 +12,52 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP27/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Ký Giấy 10 Triệu, Cầm Về 8 Triệu 6 – Chuyến Đi Lánh Nợ Bảy Năm Của Má | Bóc Trần Lừa Đảo` (88/100 ký tự)
-2. `Sau Khoản Nợ Cuối Cùng: "Bà Nội Ơi, Sao Hồi Con Còn Nhỏ Con Hông Thấy Bà?" | Bóc Trần Lừa Đảo` (93/100 ký tự)
-3. `Tín Dụng Đen Góp Ngày: Lãi Hơn 300% Một Năm Và Cái Giá Bảy Năm Xa Cháu | Bóc Trần Lừa Đảo` (89/100 ký tự)
+1. `Ký Giấy 10 Triệu Chia Đôi Với Người Quen: Cạm Bẫy Tín Dụng Đen` (62/100 ký tự)
+2. `Con Trai Cầm Giấy Nợ Góp Ngày Của Mẹ Ngồi Thẳng Mặt Chủ Nợ` (58/100 ký tự)
+3. `Góp Ngày Lãi Hơn 300%/Năm: Cái Giá Bảy Năm Bà Không Được Gặp Cháu` (65/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Ký Giấy 10 Triệu, Cầm Về 8 Triệu 6 – Chuyến Đi Lánh Nợ Bảy Năm Của Má | Bóc Trần Lừa Đảo
+Ký Giấy 10 Triệu Chia Đôi Với Người Quen: Cạm Bẫy Tín Dụng Đen
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Tập đặc biệt Đêm Giao Thừa Tết Đinh Mùi (05/02/2027). Sau khi con trai vét sạch tiền để dành trả dứt một đợt nợ, Cô Tư tưởng chỉ ráng xoay thêm một bận là êm — rồi sập bẫy người "chị em cùng cảnh" ký giấy mười triệu, cầm về tám triệu sáu, chia đôi. Để cắt đứt bủa vây, tờ mờ sáng hôm ấy bà xách túi rời thành phố về quê xa lánh tạm, hẹn vài tháng sẽ lên thăm đứa cháu nội mới đầy năm. Nhưng phải mất ròng rã bảy năm cày trả nợ và chờ sóng gió bên ngoài lắng hẳn, bà mới có ngày trở về bên mâm cơm Tết bình dị.
+Ký giấy 10 triệu chỉ cầm về 8,6 triệu để chia đôi với người "chị em cùng cảnh", vì sao khoản vay góp ngày lại kéo theo cái giá suốt 7 năm trời?
 
-⏱️ Các hồi trong phim:
-00:00 Mở đầu – Cuộc gọi lúc đêm
-00:25 Hồi 1 – Lần cuối
-00:51 Hồi 2 – Người cùng cảnh ngộ
-01:55 Hồi 3 – Cú sập
-03:31 Hồi 4 – Ngày má rời đi
-06:11 Bảy Năm Ròng Rã – Cái giá phải trả
-06:32 Hồi 5 – Ngày má quay về
-07:10 Nhớ kỹ – Dấu hiệu tín dụng đen & việc nên làm
+Sợ làm phiền vợ chồng con trai sau lần vét sạch tiền tiết kiệm trước đó, Cô Tư âm thầm tìm cách tự xoay rồi nghe lời Cô Hạnh ký giấy vay 10 triệu, thực nhận 8,6 triệu và chia đôi một nửa. Góp được đúng 3 ngày, người "chị em cùng cảnh" cắt liên lạc, để lại khoản góp ngày tính ra hơn 300%/năm cùng những cuộc gọi gây sức ép thẳng lên xưởng làm việc của Anh Hai. Khi mọi giấy tờ và chiếc nhẫn đã cầm được bày lên bàn, cả gia đình mới đối diện sự thật về 7 khoản nợ và cái giá phải trả suốt 84 kỳ trả góp.
+
+🔎 Điểm cảnh giác rút ra từ câu chuyện:
+- Ký mười cầm tám: khoản "phí hồ sơ" bị trừ trước khi giao tiền thực chất là lãi trá hình.
+- Vay góp ngày, phạt trễ hạn khi quy ra lãi năm có thể lên tới hàng trăm phần trăm.
+- Người quen rủ đứng tên vay chia đôi: giấy vay đứng tên ai thì nghĩa vụ pháp lý đổ lên người đó; chính người rủ có khi cũng đang chìm trong vòng xoay nợ để ăn hoa hồng.
+- Khi bị gọi lên chỗ làm hay nhắn cho người thân, hãy bật ghi âm, lưu tin nhắn và trình báo cơ quan công an; khi trả nợ cần chốt rõ số thực nhận, có biên nhận, người làm chứng và thu lại giấy nợ gốc.
+
+⏱️ MỐC THỜI GIAN:
+0:00 Mở đầu – Cuộc gọi lúc đêm
+0:25 Hồi 1 – Lần cuối
+0:51 Hồi 2 – Người cùng cảnh ngộ
+1:55 Hồi 3 – Cú sập
+3:31 Hồi 4 – Lối thoát duy nhất & ngày má rời đi
+5:36 Đối diện chủ nợ & thu hồi giấy nợ gốc
+6:11 Bảy năm ròng rã – 84 kỳ trả góp & cái giá phải trả
+6:32 Hồi 5 – Bảy năm sau & ngày má quay về
+7:10 Nhớ kỹ – 5 dấu hiệu tín dụng đen & việc nên làm
+
+👉 Trước khi ký bất kỳ giấy vay nào, hãy nói với một người thân — và nếu bạn là người thân ấy, hãy lắng nghe trước khi trách. Chia sẻ video cho gia đình cùng cảnh giác; khi bình luận bên dưới, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ ai.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#bóctrầnlừađảo #cảnhgiáclừađảo #vạnchuyện
+#tèocảnhgiác #bóctrầnlừađảo #cảnhgiáclừađảo
 ```
 
 ---

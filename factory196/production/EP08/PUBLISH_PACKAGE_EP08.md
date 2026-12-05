@@ -12,39 +12,50 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory196/production/EP08/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory196/production/EP08/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Thấy Đúng Mặt, Gọi Đúng Số Thật Vẫn Mất 45 Triệu – Bẫy Người Đứng Giữa | Bóc Trần Lừa Đảo` (89/100 ký tự)
-2. `Một Vòng Tiền, Hai Nửa Sự Thật: Khi Sếp Và Nhân Viên Cùng Tự Tay Chuyển Tiền Cho Kẻ Gian | Bóc Trần Lừa Đảo` (107/100 ký tự)
-3. `Nick Mới Nhái Y Chang Cách Nói Chuyện Của Sếp – Gọi Số Thật Sao Vẫn Sập Bẫy? | Bóc Trần Lừa Đảo` (95/100 ký tự)
+1. `Gọi Đúng Số Thật Của Sếp, Sao Nhân Viên Vẫn Tự Tay Chuyển 45 Triệu?` (67/100 ký tự)
+2. `Sếp Ứng 45 Triệu Cho Nhân Viên – Chiều Cùng Ngày Cả Hai Mới Vỡ Lẽ` (65/100 ký tự)
+3. `Ba Năm Tin Nhau Như Anh Em – Cú Lừa Đường Vòng 45 Triệu Giữa Sếp Và Thợ` (71/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Thấy Đúng Mặt, Gọi Đúng Số Thật Vẫn Mất 45 Triệu – Bẫy Người Đứng Giữa | Bóc Trần Lừa Đảo
+Gọi Đúng Số Thật Của Sếp, Sao Nhân Viên Vẫn Tự Tay Chuyển 45 Triệu?
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Thấy đúng mặt sếp qua cuộc gọi hình 3 giây chập chờn, tin nhắn nhái y hệt cách xưng hô thường ngày, rồi chính nhân viên gọi thẳng vào số điện thoại thật của sếp — nhưng 45 triệu đồng vẫn đi trọn một vòng rồi biến mất vào tài khoản lạ.
+Đã thấy mặt sếp qua cuộc gọi hình và gọi thẳng vào số điện thoại thật để xác nhận, vì sao 45 triệu đồng vẫn rời tay nhân viên vào tài khoản lạ?
 
-⏱️ Các hồi trong phim:
+Anh Đạt và Khang gắn bó với nhau ba năm tại một xưởng nội thất nhỏ, tin nhau đến mức chỉ cần vài câu xưng hô quen thuộc là hiểu ý. Khi nhận được lời nhờ giữ bí mật chuyện mua quà kỷ niệm mười năm ngày cưới cho vợ sếp, Khang làm đúng từng bước được dặn mà không ngờ có một "người đứng giữa" đang điều khiển cả hai đầu dây từ phòng tối. Đến lúc sự việc vỡ lẽ vào bốn giờ chiều, thứ mất đi không chỉ là khoản tiền 45 triệu.
+
+🔎 Điểm cần lưu ý để phòng bẫy người đứng giữa:
+- Cứ dính đến tiền mà kèm lời dặn "giữ bí mật, gọi số cũ diễn theo kịch bản", hãy gọi trực tiếp số thật hoặc gặp mặt hỏi thẳng đúng sự việc.
+- Cảnh giác cuộc gọi video mờ giật 2–3 giây rồi cúp đột ngột đổ tại mạng yếu — mặt, giọng lẫn cách xưng hô đều có thể bị giả mạo từ dữ liệu cũ.
+- Không nhận tiền của người quen rồi chuyển tiếp sang tài khoản bên thứ ba khi chưa đối chiếu trực tiếp.
+- Tuyệt đối không bấm bỏ qua cảnh báo đăng nhập từ thiết bị lạ; nếu lỡ chuyển nhầm, gọi ngay tổng đài ngân hàng và gom sao kê, tin nhắn trình báo cơ quan công an.
+
+⏱️ MỐC THỜI GIAN:
 00:00 Mở đầu – Cuộc gọi lần hai & câu hỏi đóng băng
-00:18 Hồi 1 – Cách nói chuyện & kế hoạch phòng tối
-00:57 Hồi 2 – Cuộc gọi hình ghép & nhái giọng sếp
-01:39 Hồi 3 – Dòng tiền đi một vòng
-02:18 Hồi 4 – Nhịp thứ hai & phút vỡ lẽ
-03:08 Hồi 5 – Thứ mất đi không chỉ là tiền
+00:18 Hồi 1 – Cách nói chuyện riêng & kế hoạch phòng tối
+00:57 Hồi 2 – Cuộc gọi hình 3 giây & tin nhắn nhái giọng sếp
+01:39 Hồi 3 – Buổi trưa: Dòng tiền 45 triệu đi một vòng
+02:18 Hồi 4 – Bốn giờ chiều: Nhịp đòi thêm 30 triệu & phút vỡ lẽ
+03:08 Hồi 5 – Chiều hôm sau: Thứ mất đi không chỉ là tiền
 03:27 Nhớ kỹ – 5 nguyên tắc chặn bẫy người đứng giữa
+
+👉 Nếu thấy tình huống này hữu ích, bạn hãy gửi cho đồng nghiệp và người thân cùng cảnh giác. Khi bình luận chia sẻ kinh nghiệm, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ cá nhân nào và cảnh giác mọi lời mời "hỗ trợ lấy lại tiền".
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#bóctrầnlừađảo #cảnhgiáclừađảo #vạnchuyện
+#tèocảnhgiác #bóctrầnlừađảo #cảnhgiáclừađảo
 ```
 
 ---

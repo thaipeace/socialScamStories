@@ -12,37 +12,47 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP03/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory196/production/EP03/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `120 Ngàn – Phút Thứ 89: Tôi Đi Xin Việc, Tại Sao Tôi Phải Chuyển Tiền? | Bóc Trần Lừa Đảo` (89/100 ký tự)
-2. `Đi Phỏng Vấn Được Chuyển Nóng 120 Ngàn, Rồi Đòi Ngược 200 Ngàn Đổi Điểm Bảo An | Bóc Trần Lừa Đảo` (97/100 ký tự)
-3. `Đừng Tặc Lưỡi Bỏ 200 Ngàn “Xem Kịch” Trong Phòng Phỏng Vấn Online | Bóc Trần Lừa Đảo` (84/100 ký tự)
+1. `Tôi Đi Xin Việc, Sao Phải Nạp Tiền? Bẫy Phỏng Vấn Online Phút 89` (64/100 ký tự)
+2. `Bẫy Tuyển Dụng Thả Tiền Mồi 120K: Bước Vào Vòng Xoáy Không Dừng Được` (68/100 ký tự)
+3. `Vừa Bấm Thoát Phút 89, Cả Nhóm Tuyển Dụng Liền Chia Vai Kéo Lại` (63/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-120 Ngàn – Phút Thứ 89: Tôi Đi Xin Việc, Tại Sao Tôi Phải Chuyển Tiền? | Bóc Trần Lừa Đảo
+Tôi Đi Xin Việc, Sao Phải Nạp Tiền? Bẫy Phỏng Vấn Online Phút 89
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Sáng Giáng Sinh 25/12, Hoàng – một lập trình viên có kinh nghiệm – bước vào buổi phỏng vấn trực tuyến cho vị trí kỹ thuật của một "tập đoàn lớn". Sau vòng 1 có trợ lý AI hỗ trợ và hàng loạt ứng viên trả lời siêu tốc, buổi phỏng vấn bất ngờ đổi sang "Quản lý dự án Hệ thống Xã hội Bảo an". Hoàng nhận được 120.000 đồng tiền thật vào tài khoản, trước khi nhận yêu cầu chuyển ngược 200.000 đồng để "kích hoạt điểm bảo an". Phim bóc trần vì sao không bao giờ được tặc lưỡi bỏ 200.000 đồng để "xem kịch".
+Đi phỏng vấn tuyển dụng online lại được chuyển thật 120 ngàn tiền hỗ trợ rồi bị hối chuyển ngược 200 ngàn — vì sao tuyệt đối đừng tặc lưỡi "xem kịch"?
 
-⏱️ Các hồi trong phim:
-00:00 Mở đầu – 120 ngàn tiền thật & lệnh chuyển ngược 200 ngàn
-00:31 Hồi 1 – Phòng phỏng vấn đông người & màn “đổi sếp”
-01:49 Hồi 2 – 120 ngàn tiền thật & lệnh chuyển ngược 200 ngàn
-03:35 Dấu hiệu nhận biết & việc nên làm
-03:44 Hồi 3 – Ly nước 120 ngàn & lệnh chuyển 7 triệu bàn bên
+Trong buổi phỏng vấn trực tuyến cho vị trí lập trình viên, Hoàng (32 tuổi) bất ngờ bị chuyển từ nhân sự vòng 1 sang "Quản lý dự án Hệ thống Xã hội Bảo an". Giữa phòng họp đầy ứng viên hối thúc, tài khoản của Hoàng thực sự nhận 120.000đ tiền thật trước khi xuất hiện lệnh chuyển ngược 200.000đ để "tích điểm bảo an" trong 1 phút. Quyết định dừng lại ở phút thứ 89 đã phơi bày màn chia vai níu kéo của cả phòng họp — và một cảnh tượng đáng suy ngẫm ngay bàn kế bên ở quán nước sau đó.
+
+🔎 Điểm cần lưu ý khi xem:
+- Nhà tuyển dụng thật trả lương cho bạn, không bao giờ yêu cầu ứng viên chuyển khoản để "chứng minh năng lực" hay "kích hoạt điểm hệ thống".
+- Khoản tiền nhỏ chuyển thật ban đầu là tiền mồi nhằm xóa nghi ngờ và kích tâm lý "lỗ vài chục ngàn thử xem sao".
+- Nếu thấy buổi phỏng vấn đột ngột đổi chủ đề sang thao tác tiền bạc, dẫn sang trang web lỗi chính tả hoặc hối thúc đếm ngược, hãy rời cuộc họp và chặn liên hệ ngay.
+
+⏱️ MỐC THỜI GIAN:
+0:00 Mở đầu – 120 ngàn tiền thật & lệnh chuyển ngược 200 ngàn
+0:31 Hồi 1 – Phòng phỏng vấn đông người & màn "đổi sếp"
+1:49 Hồi 2 – Phút 89 quyết định & cả phòng họp chia vai kéo lại
+3:35 Dấu hiệu nhận biết bẫy tuyển dụng online
+3:45 Hồi 3 – Ba ly nước 120 ngàn & bàn bên cạnh
+
+👉 Hãy gửi tập phim này cho người thân, bạn bè hoặc sinh viên đang tìm việc làm trực tuyến cùng cảnh giác. Khi bình luận chia sẻ trải nghiệm bên dưới, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ cá nhân, tổ chức nào.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#bóctrầnlừađảo #cảnhgiáclừađảo #vạnchuyện
+#tèocảnhgiác #bóctrầnlừađảo #cảnhgiáclừađảo
 ```
 
 ---

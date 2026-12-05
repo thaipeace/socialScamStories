@@ -12,36 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP07/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP07/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Giục đóng quỹ ngày hội & cọc tình nguyện viên: Chú Bảy chỉ 1 chỗ lộ ngay! #shorts #bóctrầnlừađảo` (96/100 ký tự)
-2. `Suýt mất tiền oan vì cuộc gọi thu quỹ ngày hội và trang Đêm Văn Hóa giả! #shorts #cảnhgiáclừađảo` (96/100 ký tự)
-3. `2 chiêu mạo danh mùa lễ hội cuối năm: Đừng chuyển vào tài khoản cá nhân! #shorts #vạnchuyện` (91/100 ký tự)
+1. `Đóng Quỹ 500K & Cọc Tình Nguyện Viên: 1 Chi Tiết Lộ Bẫy #shorts` (63/100 ký tự)
+2. `Sắp Chuyển Tiền Quỹ Khu Phố & Phí Sự Kiện: May Có Người Cản! #shorts` (68/100 ký tự)
+3. `Gọi Giục Đóng Quỹ & Thu Cọc Sự Kiện: Chuyển Vào Đâu Mới Đúng? #shorts` (69/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Giục đóng quỹ ngày hội & cọc tình nguyện viên: Chú Bảy chỉ 1 chỗ lộ ngay! #shorts #bóctrầnlừađảo
+Đóng Quỹ 500K & Cọc Tình Nguyện Viên: 1 Chi Tiết Lộ Bẫy #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Cuối năm rộn ràng ngày hội khu phố và các đêm giao lưu văn hóa, kẻ gian lập tức tung 2 cái bẫy đánh thẳng vào lòng tốt của người lớn tuổi và sự nhiệt tình của giới trẻ:
-1️⃣ Gọi điện, nhắn tin giục đóng góp "quỹ ngày hội, quỹ khuyến học" gấp trước giờ khóa sổ.
-2️⃣ Lập trang mạng giả mạo chương trình văn hóa để bán vé ảo hoặc tuyển tình nguyện viên rồi thu "tiền đặt cọc thẻ, phí bảo hiểm".
+Cô Tư sắp chuyển 500 ngàn đóng quỹ ngày hội, còn Bé Na định nộp tiền cọc tình nguyện viên — may Chú Bảy bước vào chỉ đúng 1 chỗ lộ ngay!
 
-May nhờ Chú Bảy tổ trưởng bước tới chỉ thẳng vào TÊN NGƯỜI NHẬN trên cả hai máy: Cả hai đều là TÀI KHOẢN CÁ NHÂN LẠ! Trong khi hoạt động vận động tự nguyện ở khu dân cư thật luôn công khai, minh bạch và tình nguyện viên sự kiện cộng đồng không bao giờ phải đóng tiền cọc cá nhân.
+Mùa lễ hội rộn ràng là lúc nhiều số lạ và trang sự kiện mới lập tranh thủ đánh vào lòng tốt của người lớn tuổi cùng sự nhiệt tình của sinh viên. Nghe Chú Bảy vừa vạch ra điểm bất thường trên màn hình chuyển khoản, kẻ gọi điện lập tức cúp máy.
 
-✅ Nhớ kỹ: Kiểm tra kỹ tên người nhận và hỏi trực tiếp tổ dân phố trước khi chuyển bất kỳ khoản tiền ủng hộ hay phí sự kiện nào!
+🔎 Dấu hiệu cần kiểm tra trước khi chuyển tiền ủng hộ hay phí sự kiện:
+- Gọi điện, nhắn tin giục đóng quỹ ngày hội, khuyến học gấp trước giờ khóa sổ vào tài khoản cá nhân lạ.
+- Trang mạng mới lập giả mạo đêm văn hóa yêu cầu đóng "tiền cọc thẻ" hoặc "phí bảo hiểm" tình nguyện viên.
+- Quỹ khu phố thật luôn thu công khai, minh bạch; hãy kiểm tra kỹ tên người nhận và hỏi trực tiếp tổ dân phố trước khi chuyển.
+
+👉 Chia sẻ ngay cho ba mẹ, ông bà và các bạn sinh viên cùng cảnh giác dịp lễ hội. Khi bình luận, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ cá nhân nào.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

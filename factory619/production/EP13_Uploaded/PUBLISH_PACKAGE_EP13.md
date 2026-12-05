@@ -12,38 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP13/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP13/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Tài liệu ôn thi miễn phí: Bấm tải 1 giây, mất sạch tài khoản lẫn ảnh riêng tư! #shorts #bóctrầnlừađảo` (101/100 ký tự)
-2. `Sao tải đề cương miễn phí lại bắt nhập mật khẩu? Cái bẫy mùa thi đắt giá nhất! #shorts #cảnhgiáclừađảo` (102/100 ký tự)
-3. `Cẩn thận link đề thi miễn phí: Đổi mật khẩu vẫn bị uy hiếp vì mã độc giấu trong tệp! #shorts #vạnchuyện` (103/100 ký tự)
+1. `Tải Bộ Đề Thi Miễn Phí Nửa Đêm: Đá Văng Tài Khoản Tức Thì! #shorts` (66/100 ký tự)
+2. `Đang Dùng App Sao Bấm Link Tài Liệu Lại Bắt Đăng Nhập? #shorts` (62/100 ký tự)
+3. `Đổi Mật Khẩu Vẫn Bị Uy Hiếp Vì 1 Tệp Ôn Thi Miễn Phí! #shorts` (61/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Tài liệu ôn thi miễn phí: Bấm tải 1 giây, mất sạch tài khoản lẫn ảnh riêng tư! #shorts #bóctrầnlừađảo
+Tải Bộ Đề Thi Miễn Phí Nửa Đêm: Đá Văng Tài Khoản Tức Thì! #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Sát ngày thi thấy đường link chia sẻ đề thi, đề cương ôn tập miễn phí, nhiều bạn học sinh, sinh viên chủ quan bấm vào và nhập lại mật khẩu mạng xã hội dù đang mở sẵn ứng dụng trên máy.
+Đang dùng sẵn mạng xã hội lúc ôn thi khuya, sao bấm link tải đề miễn phí lại bắt đăng nhập rồi 3 giây sau mất sạch nick lẫn ảnh riêng tư?
 
-Chi tiết kỹ thuật quan trọng nhiều người chưa biết: các nền tảng mạng xã hội đều áp dụng cơ chế đăng nhập một lần (SSO). Khi bạn đang dùng sẵn ứng dụng trên máy, hệ thống KHÔNG BAO GIỜ mở trang web lạ bắt bạn nhập lại mật khẩu — bạn chỉ đăng nhập lại khi ở trong chính app của mạng xã hội đó! Nguy hiểm hơn, nhiều tệp giả dạng tài liệu còn giấu mã độc chạy ngầm lấy sạch mật khẩu và ảnh riêng tư để uy hiếp ép chuyển tiền.
+Vì sát giờ thi và nghĩ "miễn phí đâu mất tiền", Bé Na nhập mật khẩu vào đường link lạ rồi tải tệp đề thi về máy tính. Tài khoản lập tức bị chiếm quyền nhắn mượn Chị Ba 5 triệu, còn tệp giả tài liệu lại lấy dữ liệu trên máy để quay ngược uy hiếp.
 
-✅ Nhớ kỹ để không sập bẫy mùa thi:
-1. Mạng xã hội đang dùng không bao giờ bắt đăng nhập lại qua link ngoài (cơ chế SSO) — chỉ đăng nhập trong chính app mạng xã hội đó.
-2. Tài liệu sạch không bao giờ đòi nhập mật khẩu hay bắt tải tệp chạy lạ.
-3. Bật xác thực hai lớp (2FA), thường xuyên kiểm tra và đăng xuất thiết bị lạ.
-4. Lỡ mất tài khoản phải báo ngay cho gia đình, nhóm lớp; tuyệt đối không chuyển tiền khi bị uy hiếp — lưu link, tin nhắn làm bằng chứng và trình báo cơ quan công an ngay.
+🔎 Dấu hiệu & cách phòng tránh mùa thi:
+- Mạng xã hội bạn đang dùng áp dụng cơ chế đăng nhập một lần (SSO), không bao giờ mở link ngoài bắt nhập lại mật khẩu — chỉ đăng nhập trong chính ứng dụng gốc.
+- Tài liệu học tập sạch không bao giờ đòi mật khẩu mạng xã hội hay bắt tải tệp chạy lạ.
+- Bật xác thực hai lớp (2FA), thường xuyên đăng xuất thiết bị lạ; nếu lỡ mất tài khoản phải báo ngay cho gia đình, nhóm lớp, tuyệt đối không chuyển tiền khi bị uy hiếp và lưu link, tin nhắn để trình báo cơ quan công an.
+
+👉 Gửi ngay cho con em, bạn học và nhóm lớp trước mùa thi cùng cảnh giác. Khi bình luận chia sẻ, vui lòng không đăng tên thật, đường link lạ, số điện thoại hay số tài khoản cá nhân.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

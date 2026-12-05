@@ -12,38 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP06/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP06/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Trên xe về nhà xem lại ảnh check-in đi biển, mở cổng thấy ổ khóa bị cạy! #shorts #bảomậtthôngtin` (96/100 ký tự)
-2. `Đi du lịch về mới tá hỏa biết nhà suýt mất trộm chỉ vì 1 bức ảnh check-in! #shorts #cảnhgiáclừađảo` (98/100 ký tự)
-3. `Tại sao ảnh đẹp đi du lịch nhất định phải đợi về đến nhà rồi mới đăng? #shorts #bóctrầnlừađảo` (93/100 ký tự)
+1. `Đăng Ảnh Đi Biển 4 Ngày: Về Tới Cổng Thấy Cảnh Này! #shorts` (59/100 ký tự)
+2. `Khoe Ảnh Cả Nhà Đi Biển 4 Ngày: Đêm Đó Chuyện Gì Xảy Ra? #shorts` (64/100 ký tự)
+3. `Ổ Khóa Bị Cạy Xước Lúc Đi Biển: Ai Đã Cứu Cả Căn Nhà? #shorts` (61/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Trên xe về nhà xem lại ảnh check-in đi biển, mở cổng thấy ổ khóa bị cạy! #shorts #bảomậtthôngtin
+Đăng Ảnh Đi Biển 4 Ngày: Về Tới Cổng Thấy Cảnh Này! #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Trên chuyến xe trở về sau 4 ngày đi biển, vợ chồng Anh Hai – Chị Ba vẫn vui vẻ lướt xem lại tấm ảnh check-in "cả nhà đi biển 4 ngày" đăng công khai từ hôm khởi hành với hàng chục lượt thả tim.
+Đăng ảnh check-in "cả nhà đi biển 4 ngày", vừa kéo vali về tới cổng hai vợ chồng tá hỏa thấy ổ khóa bị cạy xước — chuyện gì xảy ra đêm qua?
 
-Vừa bước xuống xe tới cổng nhà, hai vợ chồng tá hỏa phát hiện ổ khóa bị cạy trầy xước! May nhờ tổ an ninh khu phố có kết bạn mạng xã hội với gia đình, thấy bài đăng đi vắng quá sơ hở nên đêm qua đã chủ động rọi đèn tuần tra ngang nhà và thổi còi xua đuổi kẻ trộm kịp lúc!
+Trên chuyến xe trở về, Chị Ba vẫn vui vẻ lướt xem hàng chục lượt thả tim dưới bức ảnh đi chơi đăng từ hôm khởi hành mà không ngờ lịch trình vắng nhà đã lọt vào mắt kẻ gian. Rất may ngay lúc cả hai bàng hoàng trước cổng, một người quen trong khu phố đã bước tới kể lại chuyện đêm qua.
 
-⚠️ 2 điều cần nhớ kỹ:
-1. Đăng công khai "cả nhà đi vắng dài ngày" chẳng khác nào báo cho kẻ gian biết nhà không có ai
-2. Khi đi chơi xa, gia đình thường chỉ biết chuyện khi đã về đến nhà
+🔎 Nguyên tắc bảo mật thông tin khi đi du lịch:
+- Tránh đăng công khai lịch trình "cả nhà đang đi vắng dài ngày" theo thời gian thực lên mạng xã hội.
+- Ảnh đẹp đi chơi nên giữ lại và đợi về đến nhà an toàn rồi hãy đăng kỷ niệm.
+- Nhờ hàng xóm tin cậy hoặc báo tổ an ninh khu phố để ý giúp khi gia đình vắng nhà nhiều ngày.
 
-✅ Việc nên làm: Đi chơi cứ vui hết nấc, nhưng ảnh đẹp thì về nhà hãy đăng & nhớ báo tổ an ninh khu phố khi vắng nhà dài ngày!
+👉 Gửi ngay cho người thân, bạn bè sắp đi du lịch hoặc có thói quen check-in trực tiếp cùng nhớ. Khi bình luận, vui lòng không đăng địa chỉ nhà, tên thật hay thông tin lịch trình cá nhân.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bảomậtthôngtin #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bảomậtthôngtin
 ```
 
 ---

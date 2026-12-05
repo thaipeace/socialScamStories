@@ -7,7 +7,7 @@
 - **Ảnh Thumbnail 9:16**: [EP05_Thumbnail_9x16.jpg](file:///C:/projects/socialScamStories/factory196/production/EP05/EP05_Thumbnail_9x16.jpg)
 
 ## 2. Các ô nội dung Copy – Paste nhanh
-- **Title (Tiêu đề — 89/100 ký tự)**: Mở [1_TITLE.txt](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/1_TITLE.txt) (dòng đầu tiên)
+- **Title (Tiêu đề — 58/100 ký tự)**: Mở [1_TITLE.txt](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/1_TITLE.txt) (dòng đầu tiên)
 - **Description (Mô tả)**: Mở [2_DESCRIPTION.txt](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/2_DESCRIPTION.txt) (`Ctrl+A` → `Ctrl+C`)
 - **Tags (Thẻ từ khóa — 225/500 ký tự)**: Mở [3_TAGS.txt](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/3_TAGS.txt) (`Ctrl+A` → `Ctrl+C`)
 - **Pinned Comment (Bình luận ghim sau khi đăng)**: Mở [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/4_PINNED_COMMENT.txt) (`Ctrl+A` → `Ctrl+C`)

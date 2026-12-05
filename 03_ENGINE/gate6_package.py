@@ -58,7 +58,38 @@ def run(ep: Episode) -> dict:
     thumb_9x16 = prod / f"{ep.id}_Thumbnail_9x16.jpg"
     thumb_16x9 = prod / f"{ep.id}_Thumbnail_16x9.jpg"
 
-    if ep.is_landscape:
+    custom_thumb_dir = ep.material_dir / "thumbnails"
+    custom_16x9 = next((p for p in [custom_thumb_dir / "thumbnail_16x9.jpg", custom_thumb_dir / "thumbnail_16x9.png"] if p.is_file()), None)
+    custom_9x16 = next((p for p in [custom_thumb_dir / "thumbnail_9x16.jpg", custom_thumb_dir / "thumbnail_9x16.png"] if p.is_file()), None)
+
+    def _copy_or_jpg(src, dst):
+        if src.suffix.lower() in (".jpg", ".jpeg"):
+            shutil.copy2(src, dst)
+        else:
+            subprocess.run([FFMPEG, "-y", "-v", "error", "-i", str(src), "-q:v", "2", str(dst)], check=True)
+
+    if custom_16x9 and custom_9x16:
+        _copy_or_jpg(custom_16x9, thumb_16x9)
+        _copy_or_jpg(custom_9x16, thumb_9x16)
+    elif custom_16x9:
+        _copy_or_jpg(custom_16x9, thumb_16x9)
+        subprocess.run([
+            FFMPEG, "-y", "-v", "error", "-i", str(thumb_16x9),
+            "-vf",
+            "split=2[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:4[b];"
+            "[fg]scale=1080:-1[f];[b][f]overlay=0:(H-h)/2",
+            "-q:v", "2", str(thumb_9x16),
+        ], check=True)
+    elif custom_9x16:
+        _copy_or_jpg(custom_9x16, thumb_9x16)
+        subprocess.run([
+            FFMPEG, "-y", "-v", "error", "-i", str(thumb_9x16),
+            "-vf",
+            "split=2[bg][fg];[bg]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=28:4[b];"
+            "[fg]scale=-1:720[f];[b][f]overlay=(W-w)/2:0",
+            "-q:v", "2", str(thumb_16x9),
+        ], check=True)
+    elif ep.is_landscape:
         # Video gốc 16:9 -> trích xuất trực tiếp Thumbnail 16:9, tạo thêm 9:16 mờ nền
         subprocess.run([FFMPEG, "-y", "-v", "error", "-ss", f"{thumb_t:.3f}", "-i", str(mp4), "-frames:v", "1", "-q:v", "2",
                         str(thumb_16x9)], check=True)

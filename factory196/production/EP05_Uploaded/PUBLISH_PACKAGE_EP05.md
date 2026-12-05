@@ -12,40 +12,50 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory196/production/EP05/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Đọc Giùm Dòng Chữ 6 Giây Ngoài Bãi Xe – Đêm Khuya Lộ Diện Chiếc Xe Đen | Bóc Trần Lừa Đảo` (89/100 ký tự)
-2. `Tờ Năm Trăm Tiền Thật, Sáu Giây Nhìn Thẳng & Người Đàn Bà Sau Kính Lão | Bóc Trần Lừa Đảo` (89/100 ký tự)
-3. `Đổi Tiền Mặt Giúp Người Lớn Tuổi Ngoài Đường: Cái Bẫy Phía Sau Ngón Tay Chỉ Chữ | Bóc Trần Lừa Đảo` (98/100 ký tự)
+1. `Giúp Bà Cô Mắt Mờ Đổi 500 Nghìn, 4 Ngày Sau Bị Đòi 6 Triệu` (58/100 ký tự)
+2. `Tài Khoản Tự Nhận 3,5 Triệu Tiền Lạ: Cái Bẫy Clip 6 Giây` (56/100 ký tự)
+3. `Đưa Tiền Mặt Thật Nhờ Chuyển Khoản: Đừng Cầm Máy Người Lạ` (57/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Đọc Giùm Dòng Chữ 6 Giây Ngoài Bãi Xe – Đêm Khuya Lộ Diện Chiếc Xe Đen | Bóc Trần Lừa Đảo
+Giúp Bà Cô Mắt Mờ Đổi 500 Nghìn, 4 Ngày Sau Bị Đòi 6 Triệu
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Đưa tờ 500.000đ tiền mặt thật vào tay bạn trước, rồi chỉ tay vào dòng chữ nhỏ trên màn hình nhờ đọc giùm — nhưng liệu khoản đòi nợ 6 triệu tối hôm đó đã phải là toàn bộ câu chuyện phía sau người phụ nữ mắt mờ ngoài bãi xe?
+Giúp người lớn tuổi đổi 500 nghìn tiền mặt thật rồi đọc giùm dòng chữ nhỏ 6 giây, vì sao 4 ngày sau tài khoản nhận tiền lạ và bị đòi 6 triệu?
 
-⏱️ Các hồi trong phim:
-00:00 Mở đầu – Khoản giải ngân lạ & đoạn clip 6 giây
-00:31 Hồi 1 – Chiếc hộp cam & tấm hình căn cước
-00:49 Hồi 2 – Tờ năm trăm tiền thật & sáu giây nhìn thẳng
-01:58 Hồi 3 – Cái bẫy “trả cho êm chuyện”
-02:38 Hồi 4 – Khoanh giữ tiền lạ & lập biên bản
-03:25 Hồi 5 – Giữ lòng tốt, nhưng đừng đưa điện thoại
-03:52 Nhớ kỹ – 5 nguyên tắc bảo vệ khuôn mặt & căn cước
-04:01 Kết mở – Cuộc gọi đêm mưa trên chiếc xe đen
+Từ một chiếc hộp quà màu cam đòi chụp ảnh căn cước trước nhà sách, đến cuộc gặp tình cờ với bà cô mắt mờ nhờ đổi tiền mặt ngoài bãi giữ xe, Anh Hai không ngờ lòng tốt của mình đã bị dàn cảnh qua hai chốt. Đêm Thứ Năm, tài khoản bất ngờ báo nhận 3,5 triệu kèm đoạn clip quay cận mặt 6 giây và yêu cầu trả 6 triệu trước khi bị gửi lên xưởng. Tập phim cảnh giác cho thấy vì sao không nên vội "trả cho êm chuyện" và cách bình tĩnh khóa thẻ, khoanh giữ tiền lạ cùng ngân hàng và cơ quan công an.
+
+🔎 Điểm cảnh giác rút ra từ câu chuyện:
+- Không cho chụp ảnh căn cước ở các quầy tặng quà, khảo sát dọc đường.
+- Không cầm điện thoại người lạ đưa ngang mặt hay đọc theo dòng chữ trên màn hình.
+- Khi nhận tiền "giải ngân" không rõ nguồn, giữ nguyên số tiền và tuyệt đối không tự chuyển trả vào tài khoản cá nhân.
+- Chủ động khóa thẻ, báo trước nơi làm việc, kiểm tra tín dụng tại quầy ngân hàng và lập biên bản tại cơ quan công an.
+
+⏱️ MỐC THỜI GIAN:
+0:00 Mở đầu – Khoản chuyển lạ 3,5 triệu & đoạn clip 6 giây
+0:31 Hồi 1 – Chiếc hộp cam & tấm hình căn cước
+0:49 Hồi 2 – Tờ năm trăm tiền thật & sáu giây nhìn thẳng
+1:58 Hồi 3 – Cái bẫy “trả cho êm chuyện”
+2:38 Hồi 4 – Khoanh giữ tiền lạ & lập biên bản
+3:25 Hồi 5 – Giữ lòng tốt, nhưng đừng cầm điện thoại người lạ
+3:52 Nhớ kỹ & Kết mở – 5 nguyên tắc bảo vệ căn cước và cuộc gọi đêm mưa
+
+👉 Nếu thấy tình huống này hữu ích, hãy chia sẻ cho người thân cùng cảnh giác. Khi bình luận chia sẻ trải nghiệm, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ cá nhân, tổ chức nào.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#bóctrầnlừađảo #cảnhgiáclừađảo #vạnchuyện
+#tèocảnhgiác #bóctrầnlừađảo #cảnhgiáclừađảo
 ```
 
 ---

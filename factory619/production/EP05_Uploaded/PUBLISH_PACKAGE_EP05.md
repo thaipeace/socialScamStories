@@ -12,34 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP05/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP05/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Bẫy tình ái rủ chốt đơn: Quơ tay ngang mặt, vỡ mặt nạ AI ngay trên sóng! #shorts #bẫytìnhái` (91/100 ký tự)
-2. `Người yêu qua mạng rủ làm nhiệm vụ chốt đơn: Đừng nạp thêm tiền gỡ lệnh! #shorts #lừađảochốtđơn` (95/100 ký tự)
-3. `Cú lật cao trào khi bắt bạn trai qua mạng bật camera vẫy tay ngang mặt! #shorts #cảnhgiáclừađảo` (95/100 ký tự)
+1. `Bắt Bạn Trai Mạng Bật Cam Trước Khi Chuyển 50 Triệu... #shorts` (62/100 ký tự)
+2. `Bạn Trai Mạng Rủ Chốt Đơn Lo Đám Cưới: Sự Thật Sau 1 Cuộc Gọi #shorts` (69/100 ký tự)
+3. `Em Gái Khóc Đòi Vay 50 Triệu Gỡ Đơn: Pha Gọi Video Lật Mặt #shorts` (66/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Bẫy tình ái rủ chốt đơn: Quơ tay ngang mặt, vỡ mặt nạ AI ngay trên sóng! #shorts #bẫytìnhái
+Bắt Bạn Trai Mạng Bật Cam Trước Khi Chuyển 50 Triệu... #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Tình huống tái dựng từ cảnh báo thực tế của cơ quan chức năng: Kẻ gian sử dụng hình ảnh trai xinh, gái đẹp thành đạt lấy cắp trên mạng kết hợp công nghệ ghép mặt AI để kết bạn, tán tỉnh ngọt ngào mỗi ngày ('bẫy tình ái'). Khi nạn nhân sập bẫy tình cảm, chúng dẫn dụ tham gia làm nhiệm vụ chốt đơn trên sàn thương mại điện tử giả mạo với lý do 'kiếm tiền lo tương lai chung'. Sau vài đơn nhỏ đầu tiên cho rút gốc và hoa hồng dễ dàng, ngay khi nạn nhân nạp số tiền lớn, hệ thống lập tức báo lỗi 'sai cú pháp' và ép nạp thêm hàng chục triệu đồng để gỡ lệnh!
+Bạn trai qua mạng rủ chốt đơn gom tiền cưới, nạp 30 triệu bị khóa rồi giục nộp thêm 50 triệu gỡ lệnh — một cuộc gọi video đã lật tẩy tất cả!
 
-✅ Nguyên tắc phòng tránh:
-- Tuyệt đối không chuyển tiền, không tham gia làm nhiệm vụ chốt đơn hay đầu tư qua các đường link lạ theo lời rủ rê của người quen qua mạng.
-- Nếu phát hiện bị lừa, phải NGỪNG NGAY mọi giao dịch nạp thêm tiền, lưu giữ toàn bộ tin nhắn và biên lai chuyển khoản để trình báo cơ quan chức năng!
+Thấy em gái khóc nức nở đòi vay thêm 50 triệu vì sợ vừa mất tiền vừa bị bỏ, Chị Ba lập tức giật lấy điện thoại và yêu cầu "chồng sắp cưới" bật camera vẫy tay trước khi chuyển tiền. Khoảnh khắc bàn tay vừa đưa lên ngang mặt khiến cả hai sững sờ.
+
+🔎 Dấu hiệu nhận biết bẫy tình ái kết hợp chốt đơn:
+- Người yêu qua mạng chưa từng gặp ngoài đời, dùng ảnh đại diện hào nhoáng rủ làm nhiệm vụ chốt đơn kiếm hoa hồng.
+- Cho rút lãi dễ ở vài đơn nhỏ đầu tiên, đến khi nạp số tiền lớn lập tức báo "sai cú pháp", khóa tài khoản và ép nạp thêm để gỡ lệnh.
+- Khi nghi ngờ bị lừa: ngừng chuyển tiền ngay lập tức, không nạp thêm để gỡ lệnh, lưu toàn bộ tin nhắn và biên lai để trình báo cơ quan chức năng.
+
+👉 Gửi cho người thân, bạn bè còn nhẹ dạ khi kết bạn qua mạng cùng cảnh giác. Khi chia sẻ câu chuyện ở bình luận, vui lòng không đăng tên thật, số điện thoại hay số tài khoản của bất kỳ ai.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bẫytìnhái #lừađảochốtđơn
+#shorts #tèocảnhgiác #bẫytìnhái
 ```
 
 ---

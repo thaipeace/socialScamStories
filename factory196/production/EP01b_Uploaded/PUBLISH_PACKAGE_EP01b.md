@@ -12,39 +12,49 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory196/production/EP01b/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory196/production/EP01b/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Đáo Hạn Thẻ Tín Dụng Qua Máy POS: Một Buổi Chiều Mất Xe, Mất Luôn Tiền Của Mẹ | Bóc Trần Lừa Đảo` (96/100 ký tự)
-2. `Tiết Kiệm Triệu Rưỡi Phí Đáo Hạn – Trả Giá Bằng 80 Triệu Tiền Mặt | Bóc Trần Lừa Đảo` (84/100 ký tự)
-3. `Thẻ Bị Khóa Giữa Lúc Đáo Hạn: Chuyện Gì Xảy Ra Với 80 Triệu? | Bóc Trần Lừa Đảo` (79/100 ký tự)
+1. `Đáo Hạn Thẻ Qua Máy POS: Chuyện Gì Xảy Ra Khi Ngân Hàng Chặn?` (61/100 ký tự)
+2. `Đáo Hạn Thẻ 80 Triệu Bị Chặn: Cuộc Giằng Co Trong Phòng Máy POS` (63/100 ký tự)
+3. `Đáo Hạn Thẻ Suốt 3 Tháng: Mất Gần 5 Triệu Lại Thêm Mất Xe` (57/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Đáo Hạn Thẻ Tín Dụng Qua Máy POS: Một Buổi Chiều Mất Xe, Mất Luôn Tiền Của Mẹ | Bóc Trần Lừa Đảo
+Đáo Hạn Thẻ Qua Máy POS: Chuyện Gì Xảy Ra Khi Ngân Hàng Chặn?
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Tùng, 27 tuổi, cháy tài khoản tiền ảo, sống bằng thẻ tín dụng rồi dùng dịch vụ 'đáo hạn thẻ' qua máy POS suốt 3 tháng. Đến buổi chiều chủ tiệm vừa chuyển 80 triệu trả nợ giùm thì ngân hàng chặn giao dịch và khóa thẻ – món nợ ngân hàng lập tức biến thành nợ tiền mặt phải trả ngay.
+Vừa chuyển 80 triệu đáo hạn thẻ tín dụng qua máy POS thì ngân hàng khóa thẻ ngay lập tức — chuyện gì xảy ra khi 80 triệu kẹt cứng trong thẻ?
 
-⏱️ Các hồi trong phim:
-00:00 Mở đầu – 80 triệu vô thẻ, không rút ra được
-00:20 Hồi 1 – Lương đổ vào coin, sinh hoạt đổ vào thẻ
-01:18 Hồi 2 – Lời rủ rê từ người nhà
-02:09 Hồi 3 – Căn phòng không có hàng hóa
-03:05 Hồi 4 – Thế kẹt: nợ ngân hàng hóa nợ tiền mặt
-04:11 Hồi 5 – Bóc trần & việc nên làm
-04:49 Dấu hiệu nhận biết
+Trong tập phim cảnh giác này, Tùng (27 tuổi) sau khi cháy tài khoản tiền ảo đã chi tiêu bằng thẻ tín dụng lên tới 80 triệu đồng và xoay vòng "đáo hạn" qua máy POS suốt 3 tháng. Dù đã trả gần 5 triệu tiền phí, dư nợ gốc vẫn không giảm đồng nào. Đến buổi chiều anh rủ Anh Hai đi cùng, ngay khi chủ tiệm vừa chuyển 80 triệu vào thẻ thì giao dịch quẹt lại bị từ chối liên tiếp, đẩy cả gia đình vào thế kẹt nợ tiền mặt giữa căn phòng không có hàng hóa.
+
+🔎 Điểm cần lưu ý khi xem:
+- "Đáo hạn" qua POS không trả bớt nợ gốc, chỉ là dời nợ có tính phí (~2%/lần) và giao dịch thẻ khống bị nghiêm cấm — chính chủ thẻ cũng vi phạm.
+- Khi ngân hàng phát hiện bất thường và khóa thẻ giữa chừng, khoản nợ ngân hàng lập tức biến thành nợ tiền mặt phải xử lý ngay.
+- Nếu kẹt khả năng thanh toán sao kê, hãy liên hệ trực tiếp ngân hàng phát hành thẻ để hỏi phương án trả góp hoặc mức thanh toán tối thiểu; tuyệt đối không gửi ảnh 2 mặt thẻ, mã bảo mật hay OTP cho dịch vụ đáo hạn online.
+
+⏱️ MỐC THỜI GIAN:
+0:00 Mở đầu – 80 triệu vào thẻ, không rút ra được
+0:20 Hồi 1 – Lương đổ vào tiền ảo, sinh hoạt đổ vào thẻ
+1:18 Hồi 2 – Lời rủ rê từ người nhà
+2:09 Hồi 3 – Căn phòng không có hàng hóa
+3:05 Hồi 4 – Thế kẹt: nợ ngân hàng hóa nợ tiền mặt
+4:11 Hồi 5 – Bóc trần cơ chế POS khống & việc nên làm
+4:49 Dấu hiệu nhận biết cần nhớ
+
+👉 Nếu thấy tình huống này hữu ích, hãy chia sẻ cho người thân hoặc bạn bè đang dùng thẻ tín dụng cùng cảnh giác. Khi bình luận chia sẻ kinh nghiệm bên dưới, vui lòng không đăng tên thật, số điện thoại, số thẻ hay số tài khoản của bất kỳ cá nhân, tổ chức nào.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#bóctrầnlừađảo #cảnhgiáclừađảo #vạnchuyện
+#tèocảnhgiác #cảnhgiáclừađảo #đáohạnthẻ
 ```
 
 ---

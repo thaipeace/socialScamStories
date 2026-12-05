@@ -12,43 +12,49 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory196/production/EP10/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory196/production/EP10/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Giám Đốc 100 Agent AI – Suất Cuối Giảm 80%: Bật Chế Độ Máy Bay Mới Tái Mặt! | Bóc Trần Lừa Đảo` (94/100 ký tự)
-2. `Tặng Văn Phòng Bay 100 Agent Báo Lãi Từng Giây – Sao Tắt Mạng Vẫn Chạy? | Bóc Trần Lừa Đảo` (90/100 ký tự)
-3. `Từ Vé 299 Ngàn Tới 240 Triệu: Giải Phẫu Phễu Khóa Học Công Nghệ 100 Agent | Bóc Trần Lừa Đảo` (92/100 ký tự)
+1. `Mất 240 Triệu Mua "Công Ty 100 Agent AI" – Bật Chế Độ Máy Bay Mới Tái Mặt` (73/100 ký tự)
+2. `Khóa Học AI Giảm 80% Tặng 100 Agent: Sự Thật Sau Ảo Giác Làm Giám Đốc` (69/100 ký tự)
+3. `Rút Thật 3 Triệu Từ App 100 Agent – Rồi Vét Sạch 240 Triệu Bị Khóa Cổng` (71/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Giám Đốc 100 Agent AI – Suất Cuối Giảm 80%: Bật Chế Độ Máy Bay Mới Tái Mặt! | Bóc Trần Lừa Đảo
+Mất 240 Triệu Mua "Công Ty 100 Agent AI" – Bật Chế Độ Máy Bay Mới Tái Mặt
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Giữa cơn bão lo âu bị thời đại công nghệ bỏ lại, một chủ tiệm đồ gia dụng nhỏ bị cuốn vào hội nghị giảm sốc 80% trong 10 phút cùng món quà 'văn phòng ảo bay trên không gian với 100 agent AI đủ phòng bán hàng, chăm khách, kế toán tự động kiếm tiền'.
+Nạp sạch 240 triệu mua khóa học AI giảm 80% và gói máy chủ cho "công ty 100 agent tự kiếm tiền", vì sao bật Chế độ Máy bay tắt hết mạng mà bảng lãi vẫn nhảy ầm ầm?
 
-Khi vét sạch 240 triệu thì cổng rút bị khóa đòi thêm 40 triệu, biến 'Giám đốc' thành kẻ đi năn nỉ xin lại chính tiền của mình. Chỉ đến khi người vợ bật Chế độ Máy bay, rồi đập tan chiêu phản pháo 'chế độ ngoại tuyến' bằng dữ liệu mạng 0 KB cả tháng và chỉnh ngày về năm 2000 vẫn nhảy đơn mới, lớp vỏ công nghệ mới sụp đổ hoàn toàn.
+Lo sợ tiệm đồ gia dụng nhỏ bị làn sóng công nghệ bỏ lại phía sau, Tuấn bỏ 299 ngàn đi nghe hội nghị AI tại khách sạn lớn. Từ màn giảm sốc 300 triệu xuống 60 triệu trong 10 phút, người bên cạnh bật dậy chốt suất đầu tiên đến món quà "văn phòng bay 100 agent" gọi đúng tên mình làm giám đốc và 3 triệu lãi mồi rút được thật, Tuấn dần tất tay toàn bộ vốn liếng — cho tới sáng cổng rút bị khóa đòi thêm 40 triệu.
 
-AI là công cụ hỗ trợ làm việc thật — nhưng hễ gặp mô hình hứa hẹn tự đẻ tiền, giảm giá ảo ép cọc nhanh và đòi nạp thêm phí mở cổng, hãy dừng ngay!
+🔎 4 dấu hiệu nhận diện phễu khóa học công nghệ ảo:
+- Đánh vào nỗi sợ tụt hậu AI rồi tung "giảm sốc 80%" kèm đồng hồ đếm ngược 10 phút ép cọc gấp để bạn không kịp kiểm chứng.
+- Văn phòng ảo hay dàn agent sáng đèn báo lãi liên tục nhưng không trả lời rõ: bán món hàng gì, bán cho ai?
+- Phông bạt hội trường khách sạn, siêu xe có thể thuê theo giờ; người chốt suất đầu tiên rất dễ là chim mồi đóng vai.
+- Cho rút khoản lãi mồi nhỏ đợt đầu để xóa nghi ngờ, khi bạn nạp gói lớn liền khóa cổng đòi đóng thêm phí đối soát — hãy cắt lỗ ngay, cảnh giác dịch vụ "thu hồi vốn" và gom sao kê trình báo cơ quan công an.
 
-⏱️ Các hồi trong phim:
-00:00 Mở đầu – Văn phòng bay 100 agent và 240 triệu bốc hơi
-00:28 Hồi 1 – Cơn bão FOMO AI
-01:21 Hồi 2 – Suất cuối giảm 80%
-02:14 Hồi 3 – Giám đốc 100 agent
-03:27 Hồi 4 – Tắt mạng vẫn chạy
-05:15 Hồi 5 – Làm lại từ việc thật
-05:24 Nhớ kỹ – 4 dấu hiệu phễu khóa học công nghệ ảo
+⏱️ MỐC THỜI GIAN:
+00:00 Mở đầu – Văn phòng bay 100 agent & 240 triệu bốc hơi
+00:28 Hồi 1 – Cơn bão sợ tụt hậu AI & chiếc xe trắng trước sảnh
+01:21 Hồi 2 – Hội trường công nghệ: Suất cuối giảm 80% trong 10 phút
+02:14 Hồi 3 – Ảo giác làm "Giám đốc Tuấn" & khoản lãi mồi 3 triệu
+03:27 Hồi 4 – Khóa cổng đòi 40 triệu & cú bật Chế độ Máy bay lật tẩy
+05:15 Hồi 5 – Làm lại từ việc thật & 4 dấu hiệu nhớ kỹ
+
+👉 Chia sẻ ngay video này cho người thân đang quan tâm các khóa học công nghệ, đầu tư tự động để cùng tỉnh táo. Vui lòng không bình luận tên thật, số điện thoại hay số tài khoản cá nhân và tuyệt đối không tin các bình luận "hỗ trợ lấy lại tiền".
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#bóctrầnlừađảo #cảnhgiáclừađảo #vạnchuyện
+#tèocảnhgiác #bóctrầnlừađảo #cảnhgiáclừađảo
 ```
 
 ---

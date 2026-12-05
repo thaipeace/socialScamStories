@@ -12,34 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP08/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP08/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Làm xong việc thật, chỉ bấm nhận lương mà bay sạch 18 triệu trong 5 giây! #shorts #bóctrầnlừađảo` (96/100 ký tự)
-2. `Bẫy biên lai báo nghẽn liên ngân hàng: Link nhận tiền hay chìa khóa rút cạn ví? #shorts #cảnhgiáclừađảo` (103/100 ký tự)
-3. `Thức khuya làm thêm cuối năm, trắng tay vì 1 đường link xác nhận nhận lương! #shorts #vạnchuyện` (95/100 ký tự)
+1. `Biên Lai Báo Nghẽn Mạng: Chỉ Bấm Nhận Lương Mà Trắng Tay? #shorts` (65/100 ký tự)
+2. `Bấm Link Nhận 3,5 Triệu Tiền Công: 5 Giây Sau Mất 18 Triệu #shorts` (66/100 ký tự)
+3. `Làm Xong Việc Thật, Nhận Ảnh Biên Lai Treo: Đừng Vội Bấm! #shorts` (65/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Làm xong việc thật, chỉ bấm nhận lương mà bay sạch 18 triệu trong 5 giây! #shorts #bóctrầnlừađảo
+Biên Lai Báo Nghẽn Mạng: Chỉ Bấm Nhận Lương Mà Trắng Tay? #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Thức trắng đêm hoàn thành công việc làm thêm cuối năm (hoặc đóng xong đơn hàng online), bên kia gửi ngay ảnh biên lai đã chuyển khoản nhưng báo "cuối năm nghẽn liên ngân hàng, lệnh đang treo".
+1 giờ sáng làm xong việc thật, nhận biên lai 3,5 triệu báo "nghẽn mạng" — vì sao chỉ bấm link nhận lương mà Tùng mất sạch 18 triệu trong 5 giây?
 
-Đánh trúng tâm lý chủ quan "mình chỉ bấm nhận lương chứ đâu có chuyển tiền đi", kẻ gian đẩy nạn nhân vào một đường link xác nhận nhận tiền. Thực chất, mật khẩu và mã OTP bạn nhập vào trang giả đó chính là chìa khóa kích hoạt thiết bị lạ để kẻ gian rút sạch tài khoản chỉ trong vài giây!
+Chủ quan nghĩ mình chỉ xác nhận nhận tiền công chứ không chuyển tiền đi, Tùng vội làm theo lời giục đếm ngược và nhập mã vừa gửi về máy. Ngay sau hai tiếng báo biến động số dư liên tiếp, tài khoản bị văng ra ngoài còn đầu dây bên kia đã chặn số.
 
-✅ Nhớ kỹ: Tiền chuyển khoản thật sẽ tự động vào tài khoản, ngân hàng không bao giờ yêu cầu người nhận bấm link hay nhập mã OTP. Nếu lỡ bấm và nhập mã, hãy gọi ngay tổng đài chính thức của ngân hàng để khóa khẩn cấp và trình báo cơ quan chức năng nơi gần nhất!
+🔎 Nguyên tắc an toàn khi nhận chuyển khoản:
+- Tiền chuyển khoản thật sẽ tự động vào tài khoản, không bao giờ cần người nhận bấm vào đường link lạ hay nhập mật khẩu, mã OTP.
+- Cảnh giác với ảnh biên lai chuyển khoản kèm lý do "nghẽn liên ngân hàng" rồi giục xác nhận gấp kẻo hoàn lệnh.
+- Nếu lỡ bấm link và nhập mã, hãy gọi ngay tổng đài chính thức của ngân hàng để khóa khẩn cấp và trình báo cơ quan chức năng.
+
+👉 Gửi ngay cho bạn bè làm thêm, freelancer và người bán hàng online cùng cảnh giác. Khi bình luận, vui lòng không đăng tên thật, số điện thoại hay số tài khoản cá nhân.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

@@ -12,38 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP15/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP15/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Thấy tận mắt khách bấm chuyển, kì kèo "trả tiền mặt thành 2 lần sao?" — Lật mặt app ngân hàng giả! #shorts #bóctrầnlừađảo` (121/100 ký tự)
-2. `Không còn là ảnh bill cắt ghép: App ngân hàng giả bấm thành công ngay trước mặt chủ quán! #shorts #cảnhgiáclừađảo` (113/100 ký tự)
-3. `Gửi ngay cho người nhà buôn bán: Khách giục lấy hàng khi máy mình chưa báo tiền, xử lý sao cho khéo? #shorts #vạnchuyện` (119/100 ký tự)
+1. `Thấy Tận Mắt Khách Bấm Chuyển Tiền: Sao Loa Quán Im Ru? #shorts` (63/100 ký tự)
+2. `Khách Kì Kèo "Trả Thành 2 Lần Sao?": Cách Đáp Khiến Bỏ Hàng! #shorts` (68/100 ký tự)
+3. `Tiểu Thương Coi Gấp: Chiêu Chuyển Khoản Giả Mới Ngay Tại Quầy! #shorts` (70/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Thấy tận mắt khách bấm chuyển, kì kèo "trả tiền mặt thành 2 lần sao?" — Lật mặt app ngân hàng giả! #shorts #bóctrầnlừađảo
+Thấy Tận Mắt Khách Bấm Chuyển Tiền: Sao Loa Quán Im Ru? #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Kẻ gian giờ không chỉ chỉnh sửa ảnh chụp biên lai nữa, mà cài hẳn ứng dụng ngân hàng giả mạo giống gần như y hệt thật: chủ động chìa màn hình cho người bán nhìn tận mắt bấm nút chuyển khoản hiện dấu tích xanh “Thành công” rồi giục giao hàng ngay!
+Đứng nhìn tận mắt khách bấm chuyển 4,5 triệu hiện tích xanh tại quầy nhưng máy mình im ru — chủ quán đáp sao khi khách kì kèo trả 2 lần?
 
-Cao tay hơn, khi chủ quán giữ hàng vì máy mình chưa báo tiền, chúng còn phản công bằng đòn tâm lý rất dễ khiến người bán áy náy: “Máy tôi báo trừ tiền rồi, giờ trả tiền mặt nữa lát tiền nổi thành hai lần sao?!”.
+Bé Na suýt giao ngay hai túi hàng vì tin không phải ảnh chụp cắt ghép, nhưng sự tỉnh táo của Cô Tư đã lật mặt một chiêu chuyển khoản giả tinh vi hơn hẳn trước đây — khiến gã khách cứng họng bỏ lại nguyên hàng phóng xe vọt mất.
 
-Cách xử lý vừa sòng phẳng với khách thật, vừa lật mặt kẻ gian ngay lập tức:
-1. Nguyên tắc vàng “Kiểm trước, tin sau”: tiền chưa nổi trên chính ứng dụng ngân hàng hoặc loa báo biến động số dư của mình thì chưa giao hàng.
-2. Nếu khách vội: quán cố định cứ nhận tiền mặt và ghi giấy ký nhận — cam kết hoàn lại đủ 100% nếu lát nữa tiền chuyển khoản nổi về.
-3. Không xem lịch sử trên máy khách (app giả vẫn dựng giả lập được cả mục lịch sử): muốn đối chiếu thì xin số tài khoản người gửi để tự gọi tổng đài ngân hàng hỏi, hoặc mời đứng chờ tiền nổi.
-4. Đã lỡ bị lừa: lưu giữ bằng chứng, trích xuất camera và trình báo ngay cơ quan công an nơi gần nhất.
+🔎 Nguyên tắc "Kiểm trước, tin sau" cho người bán hàng:
+- Tiền chưa nổi trên chính ứng dụng ngân hàng hoặc loa báo biến động số dư của mình thì chưa giao hàng — không tin cả mục lịch sử trừ tiền trên máy khách.
+- Nếu khách vội: quán cố định cứ nhận tiền mặt và ghi giấy ký nhận, cam kết hoàn đủ 100% khi tiền chuyển khoản nổi về.
+- Hoặc mời khách đọc số tài khoản để tự gọi tổng đài ngân hàng tra soát; nếu lỡ gặp rủi ro hãy lưu bằng chứng, trích xuất camera và trình báo cơ quan công an (không tự ý truy đuổi ngoài đời).
+
+👉 Gửi ngay cho ba mẹ, cô chú tiểu thương và bạn bè kinh doanh cùng cảnh giác. Khi bình luận chia sẻ, vui lòng không đăng tên thật, biển số xe, số điện thoại hay số tài khoản cá nhân.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

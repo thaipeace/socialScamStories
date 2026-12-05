@@ -12,39 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP17/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP17/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Một giấc mơ đắt giá: Vài trăm nghìn sợ bị lừa, cả gia tài lại dám đặt cược! #shorts #vạnchuyện` (94/100 ký tự)
-2. `Rủi ro đã nói trước rất rõ — sao nhiều năm rồi vẫn không thể dừng lại? #shorts #tèocảnhgiác` (91/100 ký tự)
-3. `Cảnh giác không chỉ là tránh bị lừa, mà còn là biết dừng lại đúng lúc! #shorts #cảnhgiác` (88/100 ký tự)
+1. `Chờ Định Cư 9 Năm: Biết Rủi Ro Sao Không Dừng Nổi? #shorts #tèocảnhgiác` (71/100 ký tự)
+2. `Mấy Trăm Ngàn Sợ Bị Lừa, Sao Dám Giao Cả Gia Tài? #shorts #tèocảnhgiác` (70/100 ký tự)
+3. `Vay Người Nhà Chờ Đổi Đời: Câu Hỏi Khiến Chồng Lặng Người #shorts` (65/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Một giấc mơ đắt giá: Vài trăm nghìn sợ bị lừa, cả gia tài lại dám đặt cược! #shorts #vạnchuyện
+Chờ Định Cư 9 Năm: Biết Rủi Ro Sao Không Dừng Nổi? #shorts #tèocảnhgiác
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Tèo Cảnh Giác không chỉ nói về lừa đảo — mà còn cảnh giác để không tự đưa mình vào thế khó.
+Mua món hàng mấy trăm ngàn thì soi từng chi tiết, nhưng với giấc mơ lao động định cư nước ngoài, vì sao biết trước rủi ro mà 9 năm vẫn kẹt?
 
-Có những hành trình mọi rủi ro đều được nói trước rất minh bạch: chờ thứ tự nhiều năm, quy định có thể thay đổi, đóng phí theo từng chặng và nhiều khoản không hoàn lại. Nhưng khi khoản tiền gắn liền với giấc mơ đổi đời, cộng thêm số tiền đã đóng quá lớn, khoản vay người nhà và kỳ vọng của cả gia đình, việc dừng lại trở nên khó hơn bao giờ hết.
+Ngay từ năm đầu, mọi điều kiện đều được nói rõ: chờ thứ tự nhiều năm, đóng phí theo từng chặng và nhiều khoản không hoàn lại. Thế nhưng qua năm thứ 5, năm thứ 7 rồi năm thứ 9, chồng biên nhận ngày càng dày, cộng thêm khoản mượn của mẹ và kỳ vọng cả gia đình khiến Anh Hai tự hỏi: đi tới đây rồi, dừng sao đành?
 
-3 câu hỏi nên tự đặt ra trước bất kỳ cam kết dài hạn nào:
-1. Mình đã thực sự hiểu mình sẽ mất gì nếu thất bại chưa?
-2. Có tài liệu độc lập xác nhận tiến độ và mục đích của từng khoản đóng tiếp theo không?
-3. Đâu là hạn mức chịu rủi ro và điểm dừng mà mình đã thống nhất trước với gia đình?
+🔎 3 điều nên tự hỏi trước bất kỳ hành trình dài hạn nào:
+- Hiểu rõ rủi ro chưa đủ: hãy tính thẳng mình và gia đình sẽ mất gì nếu kế hoạch không thành.
+- Luôn yêu cầu tài liệu độc lập xác nhận tiến độ thực tế và mục đích cụ thể của từng khoản đóng tiếp theo.
+- Xác định trước hạn mức chịu rủi ro tối đa, không vay mượn người thân quá sức và thống nhất điểm dừng với gia đình.
 
-Lưu ý: Câu chuyện được hư cấu từ các tình huống tìm việc ở nước ngoài. Nhân vật, tổ chức và tình tiết đã được thay đổi. Nội dung nhằm nâng cao nhận thức, không phản ánh hay cáo buộc một cá nhân hay tổ chức cụ thể.
+👉 Nếu thấy câu chuyện này đáng suy ngẫm, bạn có thể gửi cho người thân cùng xem. Khi bình luận, vui lòng không nêu tên cá nhân, tên công ty, số điện thoại hay số tài khoản thật.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #vạnchuyện #tèocảnhgiác
+#shorts #tèocảnhgiác #cảnhgiác
 ```
 
 ---

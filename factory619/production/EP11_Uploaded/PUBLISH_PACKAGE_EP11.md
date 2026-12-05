@@ -12,36 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP11/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP11/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Đám đông ngày hội – Một cú va chạm, mất sạch dây chuyền chỉ trong 3 giây! #shorts #bóctrầnlừađảo` (96/100 ký tự)
-2. `Đi lễ hội bị va chạm rồi có người hỏi đường — cẩn thận bị kẹp góc! #shorts #cảnhgiáclừađảo` (90/100 ký tự)
-3. `Ngày hội đông nghẹt: Va chạm, chuyền tay — và 5 giây cuối từ ban công! #shorts #vạnchuyện` (89/100 ký tự)
+1. `Bị Va Chạm Rồi Có Người Hỏi Đường: Dây Chuyền Bay Mất! #shorts` (62/100 ký tự)
+2. `Dàn Cảnh Mất Dây Chuyền Giữa Ngày Hội: Cả Nhóm Chia Vai! #shorts` (64/100 ký tự)
+3. `Mất Dây Chuyền Giữa Biển Người — Ai Đứng Nhìn Từ Tầng Trên? #shorts` (67/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Đám đông ngày hội – Một cú va chạm, mất sạch dây chuyền chỉ trong 3 giây! #shorts #bóctrầnlừađảo
+Bị Va Chạm Rồi Có Người Hỏi Đường: Dây Chuyền Bay Mất! #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Đi lễ hội, khu du lịch hay chợ đêm đông nghẹt người, nhiều người nghĩ kẻ gian chỉ ra tay một mình. Thực tế, những vụ dàn cảnh thường có cả nhóm nhiều lứa tuổi chia vai cực nhịp nhàng ngay giữa tiếng ồn đám đông: người va chạm xin lỗi chặn bước, người ép sát tách bạn khỏi người thân, người lịch sự hỏi đường kéo ánh nhìn, kẻ sau lưng lấy rồi lập tức chuyền tay cho đồng bọn tản ra như khách đi chơi bình thường.
+Đi lễ hội đông nghẹt, vừa bị va chạm lại có người hỏi đường — chỉ quay đầu 3 giây, sao mất sạch dây chuyền vàng mà không thấy ai chạy?
 
-✅ Nhớ kỹ để tự bảo vệ giữa đám đông ngày hội:
-1. Dấu hiệu bị vây: Vừa bị va chạm, xin lỗi rề rà lại có ngay người thứ hai chen vào hỏi đường hoặc chụp ảnh.
-2. Đi chỗ đông nên giấu gọn trang sức trong cổ áo, ôm túi trước ngực.
-3. Thấy bị nhiều người lạ ép sát bất thường: đưa tay che cổ/túi và tách ngay khỏi dòng chen lấn.
-4. Nếu phát hiện mất đồ: hô lớn ngay lập tức và báo bảo vệ khu vực, không âm thầm tự tìm một mình.
+Chị Ba và Anh Hai rơi vào đúng vòng vây chia vai nhịp nhàng giữa biển người ngày hội: người va chạm chặn bước, người kéo ánh nhìn hỏi đường, người áp sát sau gáy rồi lập tức chuyền tay cho đồng bọn tản ra như khách đi chơi bình thường.
+
+🔎 Dấu hiệu & cách tự bảo vệ giữa đám đông:
+- Cảnh giác ngay nếu vừa bị va chạm, xin lỗi rề rà lại có ngay người thứ hai chen vào hỏi đường hoặc ép sát tách bạn khỏi người thân.
+- Khi đi lễ hội, chợ đêm hay khu du lịch đông người, nên giấu gọn trang sức kín trong cổ áo và ôm túi xách trước ngực.
+- Thấy bị nhiều người lạ kẹp góc bất thường: đưa tay che cổ/túi và tách ngay khỏi dòng chen lấn; nếu phát hiện mất đồ phải hô lớn và báo bảo vệ khu vực ngay lập tức.
+
+👉 Gửi ngay cho người thân trước mỗi dịp lễ hội, du lịch đông người cùng cảnh giác. Khi chia sẻ câu chuyện bên dưới, vui lòng không đăng tên thật, địa điểm cụ thể hay thông tin cá nhân của bất kỳ ai.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

@@ -12,30 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:///C:/projects/socialScamStories/factory619/production/EP03/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:///C:/projects/socialScamStories/factory619/production/EP03/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Nhá video AI giả con khóc cấp cứu: Đừng đưa thông tin con lên mạng! #shorts #lừađảocấpcứu` (89/100 ký tự)
-2. `Hàng loạt phụ huynh bị gọi báo con cấp cứu kèm video ghép mặt AI! #shorts #lừađảocấpcứu` (87/100 ký tự)
-3. `Thấy video con khóc đòi tiền mổ, nhớ kiểm chứng ngay trước khi chuyển! #shorts #cảnhgiáclừađảo` (94/100 ký tự)
+1. `Gọi Báo Con Cấp Cứu Đòi 20 Triệu: Nhìn Kỹ Màn Hình Video! #shorts` (65/100 ký tự)
+2. `Cùng Nghe Tin Con Cấp Cứu 20 Triệu: Sao 1 Mẹ Kịp Dừng Tay? #shorts` (66/100 ký tự)
+3. `Kẻ Lạ Lấy Đâu Ra Mặt Con Bạn Để Gọi Đòi 20 Triệu Cấp Cứu? #shorts` (65/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Nhá video AI giả con khóc cấp cứu: Đừng đưa thông tin con lên mạng! #shorts #lừađảocấpcứu
+Gọi Báo Con Cấp Cứu Đòi 20 Triệu: Nhìn Kỹ Màn Hình Video! #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Tình huống tái dựng từ cảnh báo thực tế: Kẻ gian thu thập hình ảnh giấy khen, bảng tên học sinh được phụ huynh đăng công khai trên mạng xã hội để gọi hàng loạt báo tin con ngã cầu thang cấp cứu, thậm chí nhá video ghép mặt AI (Deepfake) cảnh con la khóc đau đớn nhằm ép chuyển tiền ngay. Hãy tuyệt đối bảo mật thông tin trường lớp của con và luôn gọi giáo viên chủ nhiệm xác thực trước mọi yêu cầu chuyển tiền!
+Số lạ gọi báo con ngã cầu thang cấp cứu, nhá cả video đúng mặt con đang khóc đòi chuyển gấp 20 triệu — nhìn kỹ mới thấy điểm bất thường!
+
+Cùng nhận một cuộc gọi kịch bản y hệt lúc giữa trưa, Chị Ba hoảng loạn bấm chuyển ngay rồi bị khóa máy, còn Chị Tư cùng lớp lại kịp dừng tay gọi cô chủ nhiệm xác thực. Chiều đón con ở cổng trường, sự thật về nguồn gốc đoạn video khiến nhiều phụ huynh giật mình.
+
+🔎 Phụ huynh cần nhớ để tránh sập bẫy:
+- Không đăng công khai ảnh giấy khen, bảng tên, trường lớp hay hình ảnh rõ mặt của con lên mạng xã hội.
+- Luôn giữ bình tĩnh cúp máy và gọi trực tiếp cho giáo viên chủ nhiệm hoặc nhà trường xác thực trước mọi yêu cầu chuyển tiền gấp.
+- Chú ý dấu hiệu video ngắn, mờ nhòe hoặc vỡ nét bất thường quanh khuôn mặt kèm lời hối thúc chuyển khoản ngay.
+
+👉 Gửi ngay cho ba mẹ, ông bà và nhóm phụ huynh cùng cảnh giác. Khi bình luận, vui lòng không đăng tên thật, tên trường, số điện thoại hay thông tin cá nhân của các bé.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #lừađảocấpcứu #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---

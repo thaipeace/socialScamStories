@@ -12,38 +12,40 @@
   - Bình luận ghim (Pinned Comment): [4_PINNED_COMMENT.txt](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP14/youtube_upload/4_PINNED_COMMENT.txt)
   - Hướng dẫn cài đặt YouTube Studio: [5_YOUTUBE_STUDIO_SETTINGS.md](file:////Users/thainguyendev/projects/socialScamStories/factory619/production/EP14/youtube_upload/5_YOUTUBE_STUDIO_SETTINGS.md)
 
+
 ---
 
 ## 🏷️ 2. Tiêu đề đề xuất (Title — tối đa 100 ký tự)
-1. `Bẫy bảo hành máy lạnh giả: Mạo danh trung tâm lớn, giữ bo ép giá! #shorts #bóctrầnlừađảo` (88/100 ký tự)
-2. `Giả trung tâm lớn: Im 2 ngày đòi 3tr, câu thêm 5 ngày mới ráp! #shorts #cảnhgiáclừađảo` (86/100 ký tự)
-3. `Gọi bảo hành mà bấm số đầu trên mạng coi chừng dính bẫy ôm bo mạch! #shorts #vạnchuyện` (86/100 ký tự)
+1. `Sửa Máy Lạnh Mất 3 Triệu: 2 Ngày Sau Thợ Hãng Nói Gì? #shorts` (61/100 ký tự)
+2. `Bấm Số Bảo Hành Top Đầu: Họ Giữ Bo Mạch Im Bặt Giữa Trời Nóng! #shorts` (70/100 ký tự)
+3. `Thợ Bảo Hành Tới Mặc Đồ Thường: Cả Nể Là Rách Luôn Tem Hãng! #shorts` (68/100 ký tự)
 
 **Copy nhanh tiêu đề chính:**
 ```text
-Bẫy bảo hành máy lạnh giả: Mạo danh trung tâm lớn, giữ bo ép giá! #shorts #bóctrầnlừađảo
+Sửa Máy Lạnh Mất 3 Triệu: 2 Ngày Sau Thợ Hãng Nói Gì? #shorts
 ```
 
 ---
 
 ## 📝 3. Mô tả video (Description — copy nguyên văn)
 ```text
-Máy lạnh mới mua 8 tháng tự ngắt điện, nhiều gia đình lên mạng gõ tìm trung tâm bảo hành lớn rồi bấm ngay kết quả đứng đầu tiên mà không biết đó là trang cố tình mạo danh chạy quảng cáo.
+Máy lạnh mới mua 8 tháng tự ngắt, gọi số bảo hành top đầu rồi chịu nóng cả tuần trả 3 triệu — hai ngày sau thợ hãng mở máy ra nói gì?
 
-Chiêu tâm lý này cực kỳ thâm độc: họ KHÔNG lấy luôn bo mạch, mà tháo bo mang đi rồi im bặt 2 ngày giữa cái nóng ngột ngạt của nhà ống thành phố. Chờ nạn nhân chịu hết nổi, chỉ muốn có máy xài liền và bỏ hết đề phòng, họ mới gọi báo giá 3 triệu và hứa làm liền. Đồng ý xong, họ lại tiếp tục mất hút thêm 5 ngày (tổng cả tuần trời), gọi số biên nhận không ai nghe — đến khi nạn nhân nhớ số tổng đài ban đầu gọi gào lên thì họ mới xuống ráp lại, thu đủ 3 triệu. Hai ngày sau máy ngắt y chang, gọi đúng hãng tới mới vỡ lẽ: bo mạch chẳng hư gì, họ cũng chẳng sửa gì, chỉ rách luôn tem mất bảo hành!
+Chỉ vì cả nể không dám đuổi khi thấy thợ mặc đồ thường không đồng phục, vợ chồng Anh Hai – Chị Hai đã rơi vào đòn tâm lý giữ bo mạch câu giờ hai tầng: im bặt 2 ngày giữa nhà ống nóng ngộp rồi mất hút thêm 5 ngày, khiến nạn nhân kiệt sức tự gật đầu trả tiền.
 
-✅ Nhớ kỹ để bảo vệ cả gia đình:
-1. Không gọi số đứng đầu kết quả tìm kiếm (rất dễ là quảng cáo cố tình mạo danh trung tâm bảo hành lớn).
-2. Chỉ gọi đúng số tổng đài in trên phiếu bảo hành, hóa đơn mua hàng hoặc tem dán ngay trên thân máy.
-3. Thợ bảo hành chính hãng phải có đồng phục, thẻ nhân viên và khớp lịch hẹn tổng đài — sai nhận diện dừng ngay từ cửa.
-4. Tuyệt đối không giao bo mạch/linh kiện mang đi theo tờ giấy viết tay không rõ tên đơn vị.
+🔎 Dấu hiệu & cách gọi bảo hành an toàn:
+- Không bấm vội số đứng đầu kết quả tìm kiếm vì rất dễ là trang quảng cáo cố tình mạo danh trung tâm bảo hành lớn.
+- Chỉ gọi đúng số tổng đài in trên phiếu bảo hành, hóa đơn mua hàng hoặc tem dán ngay trên thân máy.
+- Thợ chính hãng phải có đồng phục, thẻ nhân viên và khớp lịch hẹn tổng đài — sai nhận diện dừng ngay từ cửa, tuyệt đối không giao bo mạch đi theo giấy viết tay.
+
+👉 Gửi ngay cho người thân trong gia đình phòng tránh khi cần bảo hành máy lạnh, máy giặt, tủ lạnh. Khi bình luận chia sẻ, vui lòng không đăng tên cửa hàng, số điện thoại hay địa chỉ thật.
 
 🎬 ĐÂY LÀ PHIM HOẠT HÌNH DỰNG LẠI TÌNH HUỐNG ĐỂ CẢNH BÁO
 Nhân vật, tên gọi, số điện thoại, số tiền trong phim đều là hư cấu nhằm mục đích cảnh báo.
 
 🤖 Hình ảnh và âm thanh được hỗ trợ sản xuất bởi công cụ AI.
 
-#shorts #bóctrầnlừađảo #cảnhgiáclừađảo
+#shorts #tèocảnhgiác #bóctrầnlừađảo
 ```
 
 ---
