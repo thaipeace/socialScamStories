@@ -1,0 +1,42 @@
+{
+  "2": {
+    "status": "PASS",
+    "by": "Chủ kênh (Thai Nguyen)",
+    "note": "Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production",
+    "at": "2026-12-06T12:15:45+07:00",
+    "episode_version": "v1-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "4e9dc08507b477d9",
+    "timeline_mtime": 1796533470.32
+  },
+  "4": {
+    "status": "PASS",
+    "by": "Chủ kênh (Thai Nguyen)",
+    "note": "Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production",
+    "at": "2026-12-06T12:15:45+07:00",
+    "episode_version": "v1-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "4e9dc08507b477d9",
+    "timeline_mtime": 1796533470.32
+  },
+  "5": {
+    "status": "PASS",
+    "by": "Chủ kênh (Thai Nguyen)",
+    "note": "Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production",
+    "at": "2026-12-06T12:15:45+07:00",
+    "episode_version": "v1-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "4e9dc08507b477d9",
+    "timeline_mtime": 1796533470.32
+  },
+  "6": {
+    "status": "PASS",
+    "by": "Chủ kênh (Thai Nguyen)",
+    "note": "Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production",
+    "at": "2026-12-06T12:15:45+07:00",
+    "episode_version": "v1-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "4e9dc08507b477d9",
+    "timeline_mtime": 1796533470.32
+  }
+}

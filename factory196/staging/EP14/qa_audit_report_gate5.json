@@ -1,0 +1,235 @@
+{
+  "episode_id": "EP14",
+  "factory": "factory196",
+  "gate": "GATE_5_RENDER_AND_QA",
+  "staging_mp4_path": "factory196/staging/EP14/EP14_BaMuaGioLa_254s_staging.mp4",
+  "file_size_mb": 176.35,
+  "stream_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "253.566667",
+      "size": "184917041"
+    }
+  },
+  "all_8_points_passed": true,
+  "checklist": [
+    {
+      "id": 1,
+      "name": "Không định danh người / tổ chức / số thật",
+      "status": "PASS",
+      "evidence": "Cấm cứng: 0; cảnh báo: 0; SĐT: 0; URL: 0; dãy số TK: 0"
+    },
+    {
+      "id": 2,
+      "name": "Không hướng dẫn thủ đoạn chi tiết (chỉ bóc trần cơ chế tâm lý & dấu hiệu)",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chủ kênh (Thai Nguyen). Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production"
+    },
+    {
+      "id": 3,
+      "name": "Sạch từ khóa thuật toán (ASR/OCR/metadata)",
+      "status": "PASS",
+      "evidence": "Cấm cứng: 0; cảnh báo: 0"
+    },
+    {
+      "id": 4,
+      "name": "Hình ảnh & chuyển động an toàn: không logo/giao diện/sắc phục thật, không máu me, motion mượt đúng nhịp & giữ continuity (QC 11 điểm)",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chủ kênh (Thai Nguyen). Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production"
+    },
+    {
+      "id": 5,
+      "name": "Tôn trọng nạn nhân, không kỳ thị vùng miền / dân tộc / nghề nghiệp / tuổi tác",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chủ kênh (Thai Nguyen). Đã duyệt bản Staging EP14 mới nhất (đủ 31 blink / 28 mouth_sync, sạch 4 mốc chép miệng + Cô Hạnh s07_right), lệnh Lên production"
+    },
+    {
+      "id": 6,
+      "name": "Âm thanh: thoại rõ, master đúng chuẩn, đã nghe duyệt",
+      "status": "PASS",
+      "evidence": "Master peak -1.12 dBFS / 253.58s; thoại vừa cửa sổ: True; đã nghe duyệt: True"
+    },
+    {
+      "id": 7,
+      "name": "Safe Zone (16:9) + Disclaimer + Thẻ Dấu hiệu nhận biết",
+      "status": "PASS",
+      "evidence": "Overlay trong Safe Zone: True; disclaimer: 1; thẻ dấu hiệu: 5 ý"
+    },
+    {
+      "id": 8,
+      "name": "Nhịp & Hook",
+      "status": "PASS",
+      "evidence": "Hook bắt đầu 0.45s; thời lượng 253.58s (file 253.57s)"
+    }
+  ],
+  "motion_qc": {
+    "motion_version": "level3",
+    "hardware_profile": "apple_silicon_max",
+    "hardware_info": {
+      "profile": "apple_silicon_max",
+      "label": "Apple M5 Max (18C · 36GB Unified · Metal)",
+      "tier": "l4_metal_max",
+      "override": false,
+      "platform": "darwin",
+      "arch": "arm64",
+      "cpu_brand": "Apple M5 Max",
+      "cpu_count": 18,
+      "ram_gb": 36.0,
+      "gpu_backend": "metal",
+      "default_workers": 10,
+      "max_workers": 16,
+      "preferred_encoder_multi": "h264_videotoolbox",
+      "capabilities": {
+        "videotoolbox": true,
+        "qsv": false,
+        "gpu_fx": true,
+        "depth_3d": true,
+        "local_ai_lipsync": true,
+        "local_ai_video": true,
+        "blender_3d": true
+      }
+    },
+    "is_level2": true,
+    "is_level3": true,
+    "effective_level_counts": {
+      "A": 2,
+      "B": 5,
+      "C": 13,
+      "D": 0
+    },
+    "declared_level_counts": {
+      "A": 2,
+      "B": 5,
+      "C": 13,
+      "D": 0
+    },
+    "feature_counts": {
+      "parallax_scenes": 5,
+      "breathing_layers": 5,
+      "rack_focus_layers": 5,
+      "head_tilt_layers": 4,
+      "split_screen_scenes": 2,
+      "eye_blink": 31,
+      "mouth_sync": 28,
+      "mouth_sync_4state": 4,
+      "eye_gaze": 0,
+      "expr_swap": 0,
+      "l2_detail_fx": 8,
+      "l3_fx": 48,
+      "l3_transitions": 9
+    },
+    "min_requirements": {
+      "parallax_scenes": 1,
+      "breathing_layers": 1,
+      "eye_blink": 3,
+      "mouth_sync": 3
+    },
+    "l3_feature_total": 72,
+    "stage_checks": {
+      "check1": {
+        "status": "PASS"
+      },
+      "check2": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      },
+      "check3": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      }
+    },
+    "waivers_used": {},
+    "stale_signoff_reasons": {},
+    "fingerprint": {
+      "episode_version": "v1-m5max-level3-real-tts-staging",
+      "motion_upgrade": "level3",
+      "config_sha256": "4e9dc08507b477d9",
+      "timeline_mtime": 1796533470.32
+    },
+    "has_highlights": true,
+    "zoom_repetition_streaks": [],
+    "shake_scenes": 2,
+    "fallbacks": [],
+    "sfx_sync": {
+      "synced": [
+        "s00_hook_vuon_oc:red_circle_draw@2.65s",
+        "s01_hook_ba_mon_do:highlighter_sweep@11.43s",
+        "s01_hook_ba_mon_do:chromatic_pulse@9.13s",
+        "s03_song1_ca_xom_cao_la:red_circle_draw@45.40s",
+        "s04_song1_cat_song_mat_mua:detail_reveal@58.08s",
+        "s04_song1_cat_song_mat_mua:highlighter_sweep@58.43s",
+        "s06_song2_vat_sach_buoi_non:red_circle_draw@79.77s",
+        "s07_song2_bo_coc_om_bom:shake@94.10s",
+        "s07_song2_bo_coc_om_bom:chromatic_pulse@94.10s",
+        "s09_song3_vo_moi_tren_mang:screen_glow@118.16s",
+        "s09_song3_vo_moi_tren_mang:detail_reveal@120.46s",
+        "s11_song3_xung_dot_vo_chong:highlighter_sweep@140.17s",
+        "s13_ngay_thu_hoach_sup_bay:shake@166.28s",
+        "s13_ngay_thu_hoach_sup_bay:panel0:screen_glow@164.73s",
+        "s13_ngay_thu_hoach_sup_bay:chromatic_pulse@166.28s",
+        "s14_boc_tran_gia_va_hoa_sinh_thai:detail_reveal@187.18s",
+        "s14_boc_tran_gia_va_hoa_sinh_thai:red_circle_draw@187.33s",
+        "s15_chan_hoa_kep_trinh_bao:detail_reveal@208.25s",
+        "s15_chan_hoa_kep_trinh_bao:highlighter_sweep@208.45s",
+        "s17_do_hoa_boc_tran:red_circle_draw@234.90s",
+        "s17_do_hoa_boc_tran:detail_reveal@237.20s",
+        "s17_do_hoa_boc_tran:highlighter_sweep@237.45s"
+      ],
+      "unsynced": []
+    },
+    "errors": [],
+    "warnings": [],
+    "point4_human_signed": true,
+    "render_stats": {
+      "hardware_profile": "apple_silicon_max",
+      "hardware_info": {
+        "profile": "apple_silicon_max",
+        "label": "Apple M5 Max (18C · 36GB Unified · Metal)",
+        "tier": "l4_metal_max",
+        "override": false,
+        "platform": "darwin",
+        "arch": "arm64",
+        "cpu_brand": "Apple M5 Max",
+        "cpu_count": 18,
+        "ram_gb": 36.0,
+        "gpu_backend": "metal",
+        "default_workers": 10,
+        "max_workers": 16,
+        "preferred_encoder_multi": "h264_videotoolbox",
+        "capabilities": {
+          "videotoolbox": true,
+          "qsv": false,
+          "gpu_fx": true,
+          "depth_3d": true,
+          "local_ai_lipsync": true,
+          "local_ai_video": true,
+          "blender_3d": true
+        }
+      },
+      "encoder": "h264_videotoolbox",
+      "workers": 10,
+      "has_cv2": true,
+      "elapsed_sec": 30.63,
+      "effective_fps": 248.4
+    }
+  }
+}
