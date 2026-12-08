@@ -45,11 +45,11 @@
 | **Cô Tư** *(Cài `s08`, `s17` & Coda `s20b`)* | *(diễn câm)* | **`—`** | **100% câm thoại** để giữ tự nhiên, không cắt ngang mạch gia đình, không trùng giọng `Kore` với Chị Hai và đảm bảo an toàn pháp lý chuẩn `Short EP15` |
 
 ### Khóa đồng nhất tạo hình & đạo cụ (`CAST_AND_VISUAL_STYLE.md`)
-- **Má Lan (~62t):** Tóc muối tiêu búi thấp gọn sau gáy, gương mặt hiền hậu có nếp nhăn tuổi tác tự nhiên, **đeo kính lão gọng mảnh** khi nhìn màn hình, **đôi bông tai vàng nhỏ cũ trên tai** (đạo cụ cài–trả ở `s12` & `s16`), mặc bộ áo bà ba lụa mềm màu xanh rêu dịu ở nhà; khi ra ngân hàng khoác thêm chiếc áo khoác vải mỏng màu be nhạt và mang **túi vải đơn giản + cuốn sổ tiết kiệm bìa xanh đậm cũ**.
+- **Má Lan (~62t):** Tóc muối tiêu búi thấp gọn sau gáy, gương mặt hiền hậu có nếp nhăn tuổi tác tự nhiên, **đeo kính lão gọng mảnh** khi nhìn màn hình, **đôi bông tai vàng nhỏ cũ trên tai** (đạo cụ cài–trả ở `s12` & `s16`), mặc **áo bà ba lụa mềm màu tím huế nhạt (`muted dusty plum / mauve-lavender`)** giản dị ở nhà; khi ra ngân hàng khoác thêm chiếc áo khoác vải mỏng màu be nhạt và mang **túi vải đơn giản + cuốn sổ tiết kiệm bìa xanh đậm cũ**.
 - **Bé Na (24t):** Tóc đen ngang vai tỉa layer tự nhiên buộc nửa đầu. Tối hôm trước ở phòng trọ (`s02`): **Hệ A2** (áo thun mềm màu trắng kem gọn gàng + quần short vải); hôm sau đi làm văn phòng (`s03`, `s04`, `s11`, `s14`, `s15`, `s16`, `s17`): **Hệ A1** (đầm liền chữ A công sở ngang gối màu kem sáng cổ vuông thoáng, tay ngắn gọn gàng).
 - **Anh Hai (35t):** Cạo râu nhẵn, tóc cắt gọn, áo polo xám đậm gọn gàng.
 - **Giao dịch viên (~28t):** Tóc búi thấp gọn gàng, đầm liền công sở xanh nhạt trơn ngang gối (Hệ A1), **tuyệt đối không bảng tên, không logo, không màu nhận diện ngân hàng thật**.
-- **Cô Tư (~54t — hàng xóm chủ sạp chợ, đồng bộ `Short EP12`/`EP15`):** Tóc búi thấp gọn, áo bà ba/đồ bộ lụa màu nâu trầm nhã nhặn (tách biệt hẳn với màu xanh rêu dịu của Má Lan), nét mặt hiền hậu tự nhiên ở `s08` & `s17` và chuyển sắc điềm tĩnh lạnh sắc trong 4 giây câm ở `s20b`.
+- **Cô Tư (~54t — hàng xóm chủ sạp chợ, đồng bộ `Short EP12`/`EP15`):** Tóc đen búi thấp gọn, hoa tai ngọc trai nhỏ, mặc đúng **áo bà ba xanh ngọc đậm họa tiết hoa nhí kem (`sage-green floral áo bà ba`)** quen thuộc ở `Short EP15` (tách biệt hẳn với màu tím huế nhạt của Má Lan), nét mặt hiền hậu tự nhiên ở `s08` & `s17` và chuyển sắc điềm tĩnh lạnh sắc trong 4 giây câm ở `s20b`.
 - **Ông Tám (~60t) & Chị Hai (bóng lưng giấu mặt — Kết mở `s20a`):** Ông Tám tóc muối tiêu chải ngược, áo polo đen, **lắc bạc mắt xích cổ tay phải**; Chị Hai chỉ lộ bóng lưng mờ ảo tóc bob đen sau vách kính mưa ánh **xanh ngọc lục bảo `#18C48E`** (đồng bộ 100% `EP14`/`EP18`/`EP20`/`EP21`).
 - **Đạo cụ khóa xuyên suốt:** Điện thoại cảm ứng vỏ xanh đậm của Má Lan (0 logo/0 giao diện app thật) · Cuốn sổ tiết kiệm bìa xanh đậm cũ · 3 tờ biên lai chuyển tiền tại quầy (ước lệ không chữ/không con dấu thật) · Đôi bông tai vàng nhỏ cũ.
 
@@ -144,7 +144,7 @@
 
 ### HỒI 3 – VƯỢT CHỐT QUẦY NGÂN HÀNG & 3 ĐỢT VẮT KIỆT 180 TRIỆU
 
-**`s08_lay_so_ra_ngan_hang`** *(Lv B #3 · 2.5D `pan_right` + `rack_focus` + `breathing` + `head_micro_tilt`)* – Má Lan lấy **cuốn sổ tiết kiệm dưỡng già** bỏ vào túi vải, khoác áo vải mỏng bước vội ra nắng chiều đi về phía phòng giao dịch ngân hàng, băng ngang **sạp chợ đầu xóm của Cô Tư** *(Cô Tư áo bà ba nâu trầm ở hậu cảnh tự nhiên chỉ khẽ ngước mắt nhìn theo Má Lan vội vã một thoáng rồi lại tiếp tục xếp hàng, hoàn toàn không thoại và không làm lố)*.
+**`s08_lay_so_ra_ngan_hang`** *(Lv B #3 · 2.5D `pan_right` + `rack_focus` + `breathing` + `head_micro_tilt`)* – Má Lan lấy **cuốn sổ tiết kiệm dưỡng già** bỏ vào túi vải, khoác áo vải mỏng bước vội ra nắng chiều đi về phía phòng giao dịch ngân hàng, băng ngang **sạp chợ đầu xóm của Cô Tư** *(Cô Tư áo bà ba xanh ngọc hoa nhí ở hậu cảnh tự nhiên chỉ khẽ ngước mắt nhìn theo Má Lan vội vã một thoáng rồi lại tiếp tục xếp hàng, hoàn toàn không thoại và không làm lố)*.
 - `l17` **KẺ PHÒNG TỐI** (`Achird` · `phone` · 21 từ): Thẻ con đang khóa đối chiếu, mẹ chuyển vô tài khoản chị Hằng phòng kế toán giùm, xong nhắn liền nha!
 - `l18` **MÁ LAN** (`Gacrux` · 18 từ): Tiền dành dụm cũng để phòng lúc tụi con kẹt. Ra quầy ngân hàng chuyển cho chắc ăn!
 

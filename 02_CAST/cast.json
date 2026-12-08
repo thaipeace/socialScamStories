@@ -27,19 +27,27 @@
       "subtitle_rgb": [255, 240, 225]
     },
     "anh_hai": {
-      "label": "Anh Hai – lao động/nhân viên, chồng Chị Hai, anh trai ruột Chị Ba (35 tuổi)",
+      "label": "Anh Hai – lao động/nhân viên, chồng Chị Hai (35 tuổi; tập cũ — từ 08/12/2026 cặp vợ chồng tập mới dùng Anh Ba – Chị Ba để tránh trùng tuyến ẩn Chị Hai)",
       "label_short": "ANH HAI",
       "model": "gemini-3.8-flash-tts",
       "voice": "Orus",
       "style": "Giọng nam miền Nam 35 tuổi, thẳng tính, tỉnh táo, chăm làm, luôn bình tĩnh giữ nhịp cho gia đình.",
       "subtitle_rgb": [255, 240, 225]
     },
+    "anh_ba": {
+      "label": "Anh Ba – chồng Chị Ba, lao động/nhân viên văn phòng 35 tuổi (cặp vợ chồng mặc định cho các tập mới từ 08/12/2026: Anh Ba – Chị Ba)",
+      "label_short": "ANH BA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, thẳng tính, điềm đạm, kỹ tính, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc rõ chữ tự nhiên như đời thực.",
+      "subtitle_rgb": [255, 240, 225]
+    },
     "chi_ba": {
-      "label": "Chị Ba – em gái ruột Anh Hai, nhân viên văn phòng/mẹ bé Tom (35 tuổi; KHÔNG phải vợ Anh Hai)",
+      "label": "Chị Ba – vợ Anh Ba, nhân viên văn phòng/mẹ bé Tom (35 tuổi; cặp vợ chồng chuẩn Anh Ba – Chị Ba)",
       "label_short": "CHỊ BA",
       "model": "gemini-3.8-flash-tts",
       "voice": "Kore",
-      "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc rõ chữ; thương con nên dễ hoảng hốt khi nghe tin dữ.",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một âm sắc rõ chữ; nhanh nhạy, thực tế và thương gia đình.",
       "subtitle_rgb": [255, 240, 225]
     },
     "chi_tu": {

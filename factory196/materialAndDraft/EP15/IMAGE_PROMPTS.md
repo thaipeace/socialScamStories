@@ -1,34 +1,78 @@
-# PROMPT ẢNH PHÂN CẢNH 16:9 (LONG-FORM ≥ 5 PHÚT) – EP15
+# EP15 (16:9 Long-Form · Level 3) – Image Prompts (`DungMatConTrenMay` · Đúng Mặt Con Trên Máy)
 
-Quy chuẩn chung cho **nhà máy 196 (khung ngang 16:9 – 1920x1080)**, xem [CAST_AND_VISUAL_STYLE.md](../../../00_HARNESS_GUIDELINES/CAST_AND_VISUAL_STYLE.md):
+Tất cả ảnh ngang **`16:9` (`1920×1080`)** *(riêng panel `split_screen` `s11_left/right`, `s14_left/right` xuất chuẩn `920×1080`)*, phong cách **`clean-line semi-realistic cinematic 2D anime illustration, crisp dark ink outlines, natural soft cel-shading, authentic everyday contemporary southern Vietnam countryside and Saigon office setting, widescreen cinematic composition with clear left-right spatial depth, grounded natural lighting`**, đồng bộ chuẩn [CAST_AND_VISUAL_STYLE.md](../../../00_HARNESS_GUIDELINES/CAST_AND_VISUAL_STYLE.md) và các ảnh neo vũ trụ:
+- `02_CAST/style_refs/ref_A1_victim_short_dress.jpg` (Hệ A1 nữ công sở)
+- `factory196/materialAndDraft/EP14/assets/s16.jpg` (Art style 16:9 & Anh Hai)
+- `factory619/materialAndDraft/EP15/assets/s9a.jpg` (Cô Tư — áo bà ba xanh ngọc hoa nhí)
+- `factory619/materialAndDraft/EP18/assets/s8.jpg` (Ông Tám — áo polo đen, lắc bạc cổ tay phải)
+- `factory619/materialAndDraft/EP21/assets/s9.jpg` (Chị Hai — bóng lưng tóc bob đen ánh xanh ngọc lục bảo `#18C48E`)
 
-```text
-Horizontal 16:9 widescreen (1920x1080), clean-line semi-realistic cinematic 2D anime illustration, crisp dark ink outlines,
-natural soft cel-shading, authentic everyday contemporary Vietnam setting, widescreen cinematic composition with clear left-right spatial depth,
-grounded cinematic lighting, keep bottom 15% relatively clean for subtitles, no text, no letters, no numbers, no license plates,
-no logos, no brand names, no real app interface, no real police/bank uniforms or insignia, no blood, no gore,
-no deep cleavage, no revealing outfit, no suggestive pose, no overly glossy K-drama glamour, no ballgown, no luxury evening gown.
-```
+**Khóa âm bản bắt buộc mọi prompt:**
+`no text, no letters, no numbers, no readable signs, no license plates, no logos, no brand names, no real app interface, no real bank uniforms or name tags, no official seals, no red stamps, no government emblem, no blood, no gore, no deep cleavage, no revealing outfit, no suggestive pose, no overly glossy K-drama glamour, no ballgown, no luxury evening gown, no direct camera eye contact`.
 
-> **Quy tắc tạo hình nữ (giữ nguyên nét vẽ đời thực của kênh — bỏ đồ kín cổ cứng nhắc, tôn đường nét đẹp tự nhiên, không gợi dục):**
-> - **Nữ nạn nhân (Hệ A):** Đan xen **váy ngắn ngang/trên đầu gối một chút** (tiểu thư đơn giản đời thường, lộ chân thon, eo gọn) và **áo thun thể thao/áo thun ôm + quần short gọn** khỏe khoắn quyến rũ đời thật.
-> - **Nữ phản diện (Hệ B):** **Váy đầm ôm vừa ngang/trên gối** màu trầm đơn giản (đen lì, đỏ đô trầm, xanh rêu đậm — không lòe loẹt kiểu phim drama), nét đẹp duyên ngầm tự nhiên nhưng ánh mắt sắc lạnh đáng sợ.
+**Khóa đồng nhất nhân vật & đạo cụ xuyên suốt (Zero Camera-Gaze):**
+- **Má Lan (`co_tu`, ~62t):** Phụ nữ miền Nam ngoài 60 tuổi hiền hậu, tóc muối tiêu búi thấp gọn sau gáy, có nếp nhăn tuổi tác tự nhiên, đeo **kính lão gọng mảnh kim loại** khi đọc màn hình, đeo **đôi bông tai vàng nhỏ cũ tròn đơn giản**, mặc **áo bà ba lụa mềm màu tím huế nhạt (`muted dusty mauve-lavender áo bà ba`)** và quần tối ở nhà; khi ra ngân hàng khoác thêm **áo khoác vải mỏng màu be nhạt (`light beige thin cotton jacket`)** bên ngoài áo tím huế nhạt, mang **túi vải đơn giản** và **cuốn sổ tiết kiệm bìa xanh đậm cũ (`dark navy vintage passbook, no text`)**.
+- **Bé Na (`be_na`, 24t · Hệ A1):** Cô gái Việt Nam 24 tuổi dịu dàng, tóc đen ngang vai tỉa layer tự nhiên buộc nửa đầu. Khi đi làm văn phòng (`s03`, `s04`, `s11_right`, `s14_left`, `s15`, `s16`, `s17`): mặc **đầm liền chữ A ngắn ngang gối màu trắng kem sáng (`light cream casual knee-length A-line dress`)**, tay ngắn, cổ vuông thoáng tôn eo gọn đời thường.
+- **Anh Hai (`anh_hai`, 35t):** Nam Việt Nam 35 tuổi khỏe khoắn, tóc đen cắt gọn, cạo râu nhẵn (`clean-shaven`), mặc **áo thun polo màu xanh xám đậm (`dark slate-grey polo shirt`)** và quần kaki tối màu.
+- **Giao dịch viên (`chi_tu`, ~28t · Hệ A1 trung tính):** Phụ nữ Việt Nam ~28 tuổi lịch sự, tóc búi thấp gọn, mặc **đầm liền công sở trơn màu xanh dương nhạt (`plain pale-blue modest office dress`)** — tuyệt đối không bảng tên, không logo ngân hàng.
+- **Cô Tư (~54t — hàng xóm chủ sạp chợ, khớp 100% `Short EP15/s9a.jpg`):** Phụ nữ miền Nam ngoài 50 tuổi, tóc đen búi thấp gọn, hoa tai ngọc trai nhỏ, mặc đúng **áo bà ba xanh ngọc đậm họa tiết hoa nhí kem (`sage-green small-floral áo bà ba`)**. Nét mặt hiền hậu tự nhiên ở `s08` & `s17`, sắc lạnh điềm tĩnh trong 4 giây câm ở `s20b`.
+- **Ông Tám (`ong_tam`, ~60t) & Chị Hai (bóng lưng giấu mặt — `s20a`):** Khớp 100% `Short EP18/s8.jpg` & `Short EP21/s9.jpg` — Ông Tám tóc muối tiêu chải ngược, áo polo đen, **lắc bạc mắt xích cổ tay phải**; Chị Hai chỉ lộ bóng lưng mờ ảo tóc bob đen mặc áo khoác tối màu cổ trong xanh ngọc sau vách kính mưa ánh **`#18C48E`**.
+- **Đạo cụ khóa xuyên suốt:** Điện thoại cảm ứng vỏ xanh đậm của Má Lan (0 logo/0 giao diện app thật) · Cuốn sổ tiết kiệm bìa xanh đậm cũ (0 chữ) · 3 tờ biên lai chuyển tiền tại quầy ước lệ (giấy trắng kẻ sọc xám mờ, 0 chữ/0 dấu đỏ) · Đôi bông tai vàng nhỏ cũ.
 
-| Scene | Hồi / Nhịp | Thời lượng gợi ý | Motion Level & Chuẩn bị lớp/chi tiết (A/B/C/D) | Prompt riêng (16:9 Widescreen) | Ghi chú nhân vật / bố cục Trái–Phải | Duyệt |
-| :-: | :--- | :---: | :--- | :--- | :--- | :-: |
-| 01 | Mở màn – Hook | 00:00–00:25 | `A` (`slow_push_in`) | | | ☐ |
-| 02 | Hồi 1 – Bối cảnh đời thường | 00:25–00:55 | `A` (`pan_right`) hoặc `B` (tách BG/Subject/FG) | | | ☐ |
-| 03 | Hồi 1 – Kẻ lừa tiếp cận | 00:55–01:30 | `C` (`screen_glow` / `detail_reveal` màn hình) | | Chừa vùng màn hình rõ để gắn ánh sáng/thông báo | ☐ |
-| 04 | Hồi 2 – Thả mồi tạo lòng tin | 01:30–02:05 | `A` (`slow_push_in`) | | | ☐ |
-| 05 | Hồi 2 – Thao túng tâm lý | 02:05–02:45 | `A` (`slow_pull_out`) hoặc `B` (2.5D chiều sâu) | | | ☐ |
-| 06 | Hồi 3 – Cô lập nạn nhân | 02:45–03:15 | `C` (`focus_highlight` / `cursor_click` / `light_shift`) | | | ☐ |
-| 07 | Hồi 3 – Cao trào ép thời gian | 03:15–03:45 | `A` (`slow_pull_out`) hoặc `D` (clip ngắn tùy chọn) | | | ☐ |
-| 08 | Hồi 4 – Cú lật / Giải cứu | 03:45–04:10 | `A` (`pan_left`) hoặc `B` (2.5D đối đầu) | | Bố cục cắt ngang Trái – Phải rõ hướng nhìn | ☐ |
-| 09 | Hồi 4 – Bóc trần cơ chế | 04:10–04:40 | `A` (`slow_push_in`) | (kẻ lừa trong bóng tối/ánh màn hình, không lộ mặt rõ) | | ☐ |
-| 10 | Hồi 5 – Nền thẻ dấu hiệu | 04:40–05:00+ | `A` (`static_hold`, không rung) | Ảnh bối cảnh bình yên, dịu, ít chi tiết | | ☐ |
+---
 
-Ảnh duyệt xong lưu `assets/scene01.jpg … scene10.jpg` (hoặc thêm `scene11..18.jpg` tùy độ dài phim). **BẮT BUỘC đủ tài nguyên CHECK 2 + CHECK 3 (Luật kế thừa cộng dồn `Level 3 ⊃ Level 2 ⊃ Level 1`):**
-- **Living-Character 2.5 (Bắt buộc tối thiểu `eye_blink ≥ 3` và `mouth_sync ≥ 3`, khuyến nghị 3–6+ cảnh cận thoại):** tạo biến thể khóa khung `assets/sceneXX_blink.jpg`, `assets/sceneXX_mouth_closed.jpg`, `assets/sceneXX_mouth_open.jpg` (tùy chọn thêm `*_mouth_round.jpg` cho 4 trạng thái & `*_gaze.jpg`/`*_expr.jpg`) → xử lý căn pixel + cân màu da qua `03_ENGINE/face_roi_prep.py` và duyệt bảng Face QC cận mặt trước khi render.
-- **Level B (2.5D + Breathing + Rack Focus + Head Micro-Tilt — Bắt buộc tối thiểu `≥ 1` cảnh, khuyến nghị 2–4 cảnh):** lưu thêm `assets/sXX_bg.jpg`, `assets/sXX_fg.png` (gắn `breathe_y`/`breathe_period`, `blur_from/blur_to <= 8.0px`, `head_tilt_deg <= 2.2°` và khóa `eye_blink`/`mouth_sync` theo `layer: "fg"`).
-- **Level C (`detail_reveal` + Level 3 FX):** lưu thêm ảnh đồng khung `assets/sXX_b.jpg`; nếu dùng `split_screen` 16:9 trái–phải thì ưu tiên gắn thêm `eye_blink`/`mouth_sync` trực tiếp trên panel (`region_space: "source"`). **Level D:** luôn giữ ảnh gốc `sceneXX.jpg` bên cạnh clip `.mp4` dựng ngoài.
+## Danh sách 22 Cảnh (`s00`–`s21`) + 5 Bộ 2.5D Parallax + 2 Bộ Split-Screen 16:9 + Detail Reveal
 
+1. **`s00.jpg` + `s00_bg.jpg` + `s00_fg.png`** *(Hook · **2.5D Parallax #1** · Quầy giao dịch ngân hàng cuối chiều · Living-Char `chi_tu`, `co_tu`)*:
+   - `s00_bg.jpg`: Phòng giao dịch ngân hàng Việt Nam hiện đại trung tính (0 logo/0 chữ/0 biển hiệu), ánh nắng chiều xiên ấm qua cửa kính lớn, vài hàng ghế chờ mờ phía sau.
+   - `s00_fg.png` (RGBA sạch): Quầy giao dịch trung tính; bên phải sau quầy là **Giao dịch viên** (đầm xanh nhạt trơn, không bảng tên) nét mặt ngập ngừng cẩn trọng hỏi nhỏ; bên trái là **Má Lan** (áo tím huế nhạt bên trong áo khoác be mỏng, kính lão, bông tai vàng nhỏ) đặt tay lên cuốn sổ tiết kiệm xanh đậm & hai tờ biên lai, tay kia đưa màn hình điện thoại (hiển thị ảnh đại diện cô con gái trẻ mỉm cười, 0 chữ) giải thích vội vàng.
+2. **`s01.jpg` + `s01_reveal.jpg`** *(Hook · Nghịch lý 180 triệu tại bàn ăn · Living-Char `co_tu`)*:
+   - Buổi chiều muộn trong căn nhà quê yên ắng: phía sau **Má Lan** (kính lão, áo tím huế nhạt) cúi mắt thẫn thờ nhìn xuống mặt bàn gỗ; tiền cảnh cận nổi rõ **cuốn sổ tiết kiệm xanh đậm đặt chồng lên 3 tờ biên lai quầy ngân hàng** cạnh chiếc điện thoại vỏ xanh đậm tối giản. `s01_reveal.jpg`: nhấn sáng tập trung vào 3 tờ biên lai & cuốn sổ.
+3. **`s02.jpg` + `s02_bg.jpg` + `s02_fg.png`** *(Hồi 1 · **2.5D Parallax #2** · Tối hôm trước 2 mẹ con nhắn tin ấm áp · Living-Char `co_tu`)*:
+   - `s02_bg.jpg`: Hậu cảnh căn nhà quê miền Nam buổi tối đèn vàng ấm áp, tủ gỗ cũ, khung ảnh gia đình mờ trên tường, cửa sổ đêm yên bình.
+   - `s02_fg.png` (RGBA sạch): **Má Lan** (áo bà ba tím huế nhạt, kính lão, bông tai vàng nhỏ) ngồi bên bàn gỗ mỉm cười hiền hậu, dùng một ngón tay gõ chậm lên chiếc điện thoại vỏ xanh đậm; một khung ảnh sáng ấm phản chiếu hình **hộp cơm văn phòng giản dị cùng chân dung Bé Na cười tươi** (0 chữ/0 UI thật).
+4. **`s03.jpg` + `s03_reveal.jpg`** *(Hồi 1 · Trưa hôm sau Bé Na vội bấm đường dẫn bình chọn · Living-Char `be_na`)*:
+   - Văn phòng thành phố sáng sủa bận rộn: **Bé Na** (Hệ A1 đầm chữ A kem sáng ngang gối, ôm xấp hồ sơ trên tay) vội vã liếc điện thoại vừa sáng lên thông báo một trang bình chọn tranh vẽ trẻ em ước lệ (0 chữ/0 logo) có nút bấm xác nhận xanh. `s03_reveal.jpg`: màn hình điện thoại bật ô khóa xanh chớp sáng báo đăng nhập ngoài.
+5. **`s04.jpg`** *(Hồi 1 · 1.8s nhịp câm: Gạt im lặng bỏ giỏ xách bước vào phòng họp · Living-Char `be_na`)*:
+   - Trước cửa kính mờ phòng họp văn phòng hiện đại (bên trong thấy bóng mờ nhiều đồng nghiệp và người sếp ngồi quanh bàn họp): cận trung **Bé Na** (đầm kem sáng) đang gạt công tắc im lặng bên hông điện thoại rồi bỏ sâu vào túi xách, ánh mắt tập trung lo lắng sát giờ họp.
+6. **`s05.jpg`** *(Hồi 2 · Phòng tối lạnh đọc lén lịch sử chat — 0 lộ mặt)*:
+   - Căn phòng tối ánh xanh cyan lạnh lẽo: chỉ thấy **bóng đôi bàn tay** trên bàn phím/điện thoại trước hai màn hình tối giản (tuyệt đối không lộ mặt người, không chữ đọc được); màn hình hiển thị khung trò chuyện ước lệ có tấm ảnh hộp cơm quen thuộc ở phía trên cùng ba vùng được khoanh sáng mờ.
+7. **`s06.jpg` + `s06_reveal.jpg`** *(Hồi 2 · Tin nhắn nhảy ngay dưới bức ảnh hộp cơm tối qua · Living-Char `co_tu`)*:
+   - Đầu giờ chiều yên ả tại phòng khách nhà quê: **Má Lan** (áo tím huế nhạt, đeo kính lão) ngồi bên bàn gỗ, gương mặt từ bình thản chuyển sang tái mét lo âu khi nhìn vào màn hình điện thoại đang hiện bức ảnh hộp cơm tối qua ở phía trên và những bong bóng tin nhắn mới bật lên ngay bên dưới (0 chữ thật). `s06_reveal.jpg`: màn hình bừng sáng vùng tin nhắn mới phía dưới ảnh hộp cơm.
+8. **`s07.jpg` + `s07_reveal.jpg`** *(Hồi 2 · Cuộc gọi video nhỡ & Đòn khóa miệng "có sếp kế bên" · Living-Char `co_tu`)*:
+   - Trung cận tại bàn gỗ nhà quê: **Má Lan** gương mặt căng thẳng lo lắng, ngón tay vừa rụt lại khỏi màn hình điện thoại đang hiện biểu tượng **cuộc gọi video nhỡ màu đỏ** cùng hai khung tin nhắn dồn dập (0 chữ/0 logo); tay kia đặt lên ngực đầy áy náy sợ làm phiền con. `s07_reveal.jpg`: nổi bật biểu tượng cuộc gọi video nhỡ đỏ chói.
+9. **`s08.jpg` + `s08_bg.jpg` + `s08_fg.png`** *(Hồi 3 · **2.5D Parallax #3** · Cầm sổ ra ngân hàng băng ngang sạp chợ Cô Tư · Living-Char `co_tu`)*:
+   - `s08_bg.jpg`: Con đường nhỏ đầu xóm miền Nam nắng chiều dịu, bên trái có **sạp hàng chợ bình dị** nơi **Cô Tư** (khớp 100% `Short EP15/s9a.jpg`: áo bà ba xanh ngọc đậm hoa nhí, tóc đen búi thấp) đang đứng xếp giỏ rau/đồ khô và **chỉ khẽ ngước mắt nhìn theo cực tự nhiên** (không làm lố, không cận mặt).
+   - `s08_fg.png` (RGBA sạch): Tiền cảnh bên phải **Má Lan** (áo tím huế nhạt khoác thêm áo khoác vải be mỏng, đeo kính lão) ôm chặt chiếc túi vải lộ nhẹ mép **cuốn sổ tiết kiệm xanh đậm**, bước vội vã về phía trước trong nắng chiều, tay cầm điện thoại.
+10. **`s09.jpg`** *(Hồi 3 · Quầy ngân hàng đợt 1 · Living-Char 4-state `chi_tu`, `co_tu`)*:
+    - Góc ngang 3/4 ấm–lạnh tại phòng giao dịch ngân hàng trung tính: bên trái **Giao dịch viên** (đầm xanh nhạt trơn) cúi nhẹ người hỏi xác nhận đầy thận trọng; bên phải **Má Lan** (áo khoác be mỏng trên áo tím huế nhạt) cầm điện thoại mở khung ảnh đại diện con gái hướng về phía quầy, gật đầu giải thích chắc nịch, trước mặt đặt phiếu chuyển tiền và cuốn sổ tiết kiệm xanh đậm.
+11. **`s10.jpg` + `s10_reveal.jpg`** *(Hồi 3 · Ra tới hiên nắng điện thoại lại rung dồn dập ép đợt 2 & 3 · Living-Char `co_tu`)*:
+    - Ngoài bậc thềm nắng gắt trước cửa kính phòng giao dịch ngân hàng: **Má Lan** vừa bước ra đã phải khựng lại, trán lấm tấm mồ hôi nhìn màn hình điện thoại rung liên hồi hiện thêm nhiều khung tin nhắn gấp gáp, một tay ôm chặt túi vải đựng sổ tiết kiệm quay đầu nhìn ngược vào cửa ngân hàng. `s10_reveal.jpg`: ánh đỏ cảnh báo nhẹ hắt từ màn hình điện thoại rung.
+12. **`s11_left.jpg` + `s11_right.jpg`** *(Hồi 3 · **`split_screen` 16:9 Trái–Phải #1 · `920×1080` mỗi bên** · 2.2s nhịp câm hai thế giới · Living-Char `co_tu`)*:
+    - `s11_left.jpg` (nửa trái `920×1080`): Nắng chiều gay gắt hắt vào góc quầy ngân hàng — **Má Lan** mồ hôi lấm tấm, bàn tay run run đặt bút ký tất toán **cuốn sổ tiết kiệm xanh đậm**, bên cạnh xếp **3 tờ biên lai chuyển tiền**.
+    - `s11_right.jpg` (nửa phải `920×1080`): Phòng họp văn phòng máy lạnh ánh đèn trắng yên ắng — **Bé Na** (đầm kem sáng) đang bình tĩnh lắng nghe và ghi chép vào sổ tay, ngay bên cạnh là chiếc điện thoại đặt **úp sấp màn hình tối đen im lìm** trên mặt bàn họp.
+13. **`s12.jpg` + `s12_reveal.jpg`** *(Hồi 4 · Chiều muộn cạn sạch sổ, tháo đôi bông tai vàng cũ · Living-Char `co_tu`)*:
+    - Chiều muộn ánh sáng nhạt dần trong căn nhà quê: **Má Lan** (đã cởi áo khoác be, còn áo bà ba tím huế nhạt) ngồi thẫn thờ bên bàn ăn trước cuốn sổ tiết kiệm trống và 3 tờ biên lai; đôi tay gân guốc nhẹ nhàng đặt **đôi bông tai vàng nhỏ cũ** vừa tháo ra lên lòng bàn tay, ánh mắt bế tắc nhìn sang chiếc điện thoại. `s12_reveal.jpg`: nhấn sáng cận đôi bông tai vàng cũ trên lòng bàn tay cạnh 3 tờ biên lai.
+14. **`s13.jpg`** *(Hồi 4 · Anh Hai phanh gấp bấm gọi số di động thường SIM · Living-Char `anh_hai`)*:
+    - Xưởng/nhà buổi chiều cuối ngày: **Anh Hai** (áo polo xanh xám đậm, cạo râu nhẵn) đứng bật dậy khỏi bàn làm việc, nét mặt lập tức cau mày nghi hoặc dứt khoát; tay giơ điện thoại màn hình hiển thị **biểu tượng nút gọi điện thoại màu xanh lá (SIM thường)** to rõ (0 chữ/0 số thật).
+15. **`s14_left.jpg` + `s14_right.jpg`** *(Hồi 4 · **`split_screen` 16:9 Trái–Phải #2 · `920×1080` mỗi bên** · 2.2s nhịp câm vỡ lẽ · Living-Char `be_na`, `co_tu`)*:
+    - `s14_left.jpg` (nửa trái `920×1080`): Hành lang văn phòng thành phố ánh chiều dịu — **Bé Na** (đầm kem sáng, vừa bước ra khỏi cửa phòng họp) áp điện thoại lên tai cười tươi rạng rỡ đầy tự hào.
+    - `s14_right.jpg` (nửa phải `920×1080`): Bàn ăn nhà quê ánh chiều sẫm — điện thoại đặt bật loa ngoài trên bàn cạnh **Anh Hai** đang trầm mặt, **Má Lan** đứng hình tái mét lặng người, ánh mắt trân trân nhìn xuống **3 tờ biên lai quầy ngân hàng** và cuốn sổ tiết kiệm tất toán.
+16. **`s15.jpg` + `s15_reveal.jpg`** *(Hồi 4 · Tối đèn vàng Bé Na chạy về tự trách · Living-Char 4-state `be_na`)*:
+    - Buổi tối ánh đèn vàng ấm trong căn nhà quê: **Bé Na** (đầm kem sáng, mắt đỏ hoe đầy ân hận) ngồi sát bên mẹ, cầm điện thoại hiện biểu tượng tài khoản bị đăng xuất / ổ khóa vỡ đỏ (0 chữ/0 logo), giọng nghẹn ngào tự trách; phía bên kia bàn là cuốn sổ tiết kiệm và 3 tờ biên lai. `s15_reveal.jpg`: làm rõ biểu tượng ổ khóa vỡ đỏ trên màn hình điện thoại Bé Na.
+17. **`s16.jpg` + `s16_bg.jpg` + `s16_fg.png`** *(Hồi 4 · **2.5D Parallax #4** · Khoảng lặng sâu lắng 2 mẹ con nắm tay · Living-Char 4-state `co_tu`)*:
+    - `s16_bg.jpg`: Hậu cảnh căn nhà quê buổi tối ánh đèn vàng ấm dịu, cửa gỗ khép nhẹ, khung cảnh yên bình sâu lắng.
+    - `s16_fg.png` (RGBA sạch): Tiền cảnh bàn ăn gỗ có đặt **3 tờ biên lai và đôi bông tai vàng cũ** nằm lặng; **Má Lan** (áo tím huế nhạt, mắt rưng rưng nhưng mỉm cười hiền hậu bao dung) vươn hai bàn tay gân guốc nắm chặt lấy bàn tay run run của **Bé Na** (đầm kem sáng cúi đầu xúc động).
+18. **`s17.jpg` + `s17_reveal.jpg` + `s17_cotu_gaze.jpg`** *(Hồi 4 · Nhúng Lớp 3 & Cài siêu nhẹ Cô Tư liếc tờ biên lai · Living-Char 4-state `anh_hai` + `eye_gaze` `Cô Tư`)*:
+    - Phòng khách nhà quê tối đèn vàng: trung tâm **Anh Hai** (polo xanh xám đậm) đang xếp 3 tờ biên lai vào bìa hồ sơ trong suốt và giơ điện thoại chỉ tận tay cho **Má Lan** thấy rõ **hai biểu tượng khác nhau** (nút gọi điện thoại xanh lá SIM thường vs khung bong bóng chat); **Bé Na** chăm chú lắng nghe bên cạnh. Ở mép trái góc bàn ăn, **Cô Tư** (khớp 100% `Short EP15/s9a.jpg`: áo bà ba xanh ngọc đậm hoa nhí, tóc búi thấp) ngồi tự nhiên như người hàng xóm sang thăm, đặt tay vỗ nhẹ vai Má Lan — gương mặt hiền hậu bình thường. `s17_reveal.jpg`: làm nổi bật hai biểu tượng gọi khác nhau trên màn hình điện thoại. `s17_cotu_gaze.jpg`: chỉ đôi mắt **Cô Tư** khẽ liếc xuống tờ biên lai trên bàn nửa giây (cực nhẹ, tự nhiên).
+19. **`s18.jpg` + `s18_reveal.jpg`** *(Hồi 5 · Đồ họa điều tra: Ngôi nhà mất chìa khóa ↔ 3 chốt chặn xanh ngọc — 0 chữ/0 số)*:
+    - Nền xanh đêm sâu `#0A1222` sắc nét: bên trái là hình ẩn dụ **ngôi nhà nhỏ ấm áp ngoài cổng treo bức ảnh con gái nhưng ổ khóa cửa đỏ rực đã bật mở, bên trong cửa sổ hắt ánh xanh lạnh có bóng bàn tay lạ đang gõ phím**; ngăn giữa bởi vạch khiên xanh ngọc; bên phải sáng rực **3 biểu tượng chốt chặn xanh ngọc** *(biểu tượng ống nghe điện thoại SIM thường · dấu đối chiếu tên tài khoản · biểu tượng hai người thân trao đổi)*. `s18_reveal.jpg`: bừng sáng nửa phải 3 chốt chặn xanh ngọc.
+20. **`s19.jpg`** *(Thẻ `NHỚ KỸ` `5.5s`, không thoại)*:
+    - Nền ấm dịu sáng nhẹ: mặt bàn gỗ phòng khách nhà quê buổi sáng nắng sớm trong lành, ấm trà và chậu cây xanh bên cửa sổ, chừa sạch toàn bộ vùng giữa cho Thẻ `NHỚ KỸ` (không người, không chữ).
+21. **`s20a.jpg` + `s20a_bg.jpg` + `s20a_fg.png`** *(Kết mở 1 · **2.5D Parallax #5** · Ông Tám & Bóng lưng Chị Hai đêm mưa ánh xanh ngọc `#18C48E` · Living-Char `ong_tam`)*:
+    - `s20a_bg.jpg`: Căn phòng trà tầng cao đêm mưa lạnh, vách kính lớn lấm tấm giọt mưa nhìn ra ánh đèn thành phố nhòe mờ; phía sau vách kính mờ ánh **xanh ngọc lục bảo `#18C48E`** là **bóng lưng giấu mặt của Chị Hai** (tóc bob đen, áo khoác tối cổ xanh ngọc, khớp 100% `Short EP21/s9.jpg`, tuyệt đối không lộ mặt) đang nhìn bản đồ mạng lưới ánh xanh ngọc mờ.
+    - `s20a_fg.png` (RGBA sạch): Tiền cảnh bên bàn trà gỗ tối: **Ông Tám** (khớp 100% `Short EP18/s8.jpg`: tóc muối tiêu chải ngược, áo polo đen, **lắc bạc mắt xích rõ ở cổ tay phải** đặt cạnh tách trà nóng bốc khói và điện thoại phát vòng tròn sáng xanh ngọc `#18C48E`), góc nhìn 3/4 điềm tĩnh lạnh lùng báo cáo.
+22. **`s20b.jpg` + `s20b_reveal.jpg` + `s21_black.jpg`** *(Kết mở 2 · 4 giây câm thoại Cô Tư sau sạp chợ + Cắt đen & Bảng `LƯU Ý`)*:
+    - `s20b.jpg`: Góc tối yên tĩnh phía sau sạp chợ quen (khớp không gian & tạo hình `Short EP15/s9a.jpg`): **Cô Tư** (áo bà ba xanh ngọc hoa nhí, tóc búi thấp, hoa tai ngọc trai nhỏ) đứng một mình dưới ánh đèn mờ — vẻ hiền hậu hàng xóm biến mất hoàn toàn, thay bằng **ánh mắt điềm tĩnh, sắc lạnh**. Tay bà cầm điện thoại hắt sáng lạnh lên khuôn mặt: trên màn hình hiển thị ước lệ **ảnh chụp mờ một tờ biên lai đặt cạnh một tệp hình cũ thoảng ánh xanh ngọc lục bảo** (0 chữ/0 số/0 logo), ngón tay cái đặt sẵn ở nút gửi.
+    - `s20b_reveal.jpg`: Đồng khung góc máy — màn hình điện thoại vừa bấm tắt phụt tối đen, ánh mắt Cô Tư lạnh tĩnh trong bóng tối.
+    - `s21_black.jpg`: Nền đen sâu `#080A0E` cho cú cắt đen `1.2s` và Bảng `LƯU Ý` (`3.5s`).

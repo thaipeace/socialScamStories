@@ -1,0 +1,42 @@
+{
+  "2": {
+    "status": "PASS",
+    "by": "Chủ kênh",
+    "note": "Đã duyệt toàn bộ Staging EP15 (5/5 chỉnh sửa hoàn tất: Cô Tư 54t s08, giọng Na lai nam, giọng Ông Tám & Chị Hai chuẩn canon, chữ màn hình điện thoại Cô Tư s20b rõ nét)",
+    "at": "2026-12-08T15:41:31+07:00",
+    "episode_version": "v2-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "59f38eb56c9c8549",
+    "timeline_mtime": 1796717333.86
+  },
+  "4": {
+    "status": "PASS",
+    "by": "Chủ kênh",
+    "note": "Đã duyệt toàn bộ Staging EP15 (5/5 chỉnh sửa hoàn tất: Cô Tư 54t s08, giọng Na lai nam, giọng Ông Tám & Chị Hai chuẩn canon, chữ màn hình điện thoại Cô Tư s20b rõ nét)",
+    "at": "2026-12-08T15:41:31+07:00",
+    "episode_version": "v2-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "59f38eb56c9c8549",
+    "timeline_mtime": 1796717333.86
+  },
+  "5": {
+    "status": "PASS",
+    "by": "Chủ kênh",
+    "note": "Đã duyệt toàn bộ Staging EP15 (5/5 chỉnh sửa hoàn tất: Cô Tư 54t s08, giọng Na lai nam, giọng Ông Tám & Chị Hai chuẩn canon, chữ màn hình điện thoại Cô Tư s20b rõ nét)",
+    "at": "2026-12-08T15:41:31+07:00",
+    "episode_version": "v2-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "59f38eb56c9c8549",
+    "timeline_mtime": 1796717333.86
+  },
+  "6": {
+    "status": "PASS",
+    "by": "Chủ kênh",
+    "note": "Đã duyệt toàn bộ Staging EP15 (5/5 chỉnh sửa hoàn tất: Cô Tư 54t s08, giọng Na lai nam, giọng Ông Tám & Chị Hai chuẩn canon, chữ màn hình điện thoại Cô Tư s20b rõ nét)",
+    "at": "2026-12-08T15:41:31+07:00",
+    "episode_version": "v2-m5max-level3-real-tts-staging",
+    "motion_upgrade": "level3",
+    "config_sha256": "59f38eb56c9c8549",
+    "timeline_mtime": 1796717333.86
+  }
+}
