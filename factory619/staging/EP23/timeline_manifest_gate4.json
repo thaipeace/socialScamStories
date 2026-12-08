@@ -1,0 +1,1729 @@
+{
+  "episode_id": "EP23",
+  "factory": "factory619",
+  "gate": "GATE_4_TIMELINE_SAFE_ZONE",
+  "preview_only": false,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "total_frames": 2253,
+    "total_duration_sec": 75.09
+  },
+  "render_stats": {
+    "hardware_profile": "apple_silicon_max",
+    "hardware_info": {
+      "profile": "apple_silicon_max",
+      "label": "Apple M5 Max (18C · 36GB Unified · Metal)",
+      "tier": "l4_metal_max",
+      "override": false,
+      "platform": "darwin",
+      "arch": "arm64",
+      "cpu_brand": "Apple M5 Max",
+      "cpu_count": 18,
+      "ram_gb": 36.0,
+      "gpu_backend": "metal",
+      "default_workers": 10,
+      "max_workers": 16,
+      "preferred_encoder_multi": "h264_videotoolbox",
+      "capabilities": {
+        "videotoolbox": true,
+        "qsv": false,
+        "gpu_fx": true,
+        "depth_3d": true,
+        "local_ai_lipsync": true,
+        "local_ai_video": true,
+        "blender_3d": true
+      }
+    },
+    "encoder": "h264_videotoolbox",
+    "workers": 10,
+    "has_cv2": true,
+    "elapsed_sec": 8.58,
+    "effective_fps": 262.6
+  },
+  "safe_zone_rules": {
+    "left_x": 80,
+    "right_x": 920,
+    "max_y": 1420,
+    "top_hook_y": 170,
+    "platform_ui_bottom_y": 1440,
+    "all_overlays_compliant": true
+  },
+  "motion_summary": {
+    "hardware_profile": "apple_silicon_max",
+    "motion_version": "level3",
+    "safe_motion_mode": false,
+    "is_level2": true,
+    "is_level3": true,
+    "declared_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 6,
+      "D": 0
+    },
+    "effective_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 6,
+      "D": 0
+    },
+    "fallbacks": [],
+    "detail_warnings": [],
+    "zoom_streaks": [],
+    "shake_scenes": 1,
+    "sfx_sync": {
+      "synced": [
+        "s1_hook_khong_otp_bay_120_trieu:red_circle_draw@1.45s",
+        "s3_split_bo_tui_va_sim_trang_phong_toi:red_circle_draw@19.74s",
+        "s4_cao_trao_bat_wifi_no_chuoi_tru_tien:shake@25.23s",
+        "s4_cao_trao_bat_wifi_no_chuoi_tru_tien:detail_reveal@25.23s",
+        "s4_cao_trao_bat_wifi_no_chuoi_tru_tien:chromatic_pulse@25.23s",
+        "s5_cam_mat_song_ban_tay_vo_lay_the:detail_reveal@33.93s",
+        "s5_cam_mat_song_ban_tay_vo_lay_the:red_circle_draw@34.11s",
+        "s7_chi_ba_can_trung_bao_noi_ai_gia_mat:detail_reveal@47.89s",
+        "s7_chi_ba_can_trung_bao_noi_ai_gia_mat:highlighter_sweep@54.19s",
+        "s8_boc_tran_sim_trang_va_phut_vang:detail_reveal@61.56s",
+        "s8_boc_tran_sim_trang_va_phut_vang:red_circle_draw@61.86s",
+        "s8_boc_tran_sim_trang_va_phut_vang:highlighter_sweep@63.72s"
+      ],
+      "unsynced": []
+    },
+    "warnings": []
+  },
+  "scenes": [
+    {
+      "id": "s1_hook_khong_otp_bay_120_trieu",
+      "image": "assets/s1.jpg",
+      "start": 0.0,
+      "end": 7.35,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Hook phòng khách tông lạnh: Anh Ba bàng hoàng nhìn điện thoại báo mất 120 triệu dù không bấm link, không đọc OTP, không quét mặt + animated_counter + red_circle_draw + screen_glow đỏ + Living-Char Anh Ba",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_anhba_blink.jpg",
+          "region": [
+            0.42,
+            0.395,
+            0.699,
+            0.475
+          ],
+          "feather": 0.008,
+          "times": [
+            1.05,
+            3.85,
+            6.65
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l1"
+          ],
+          "region": [
+            0.441,
+            0.491,
+            0.639,
+            0.572
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_anhba_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_anhba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "animated_counter",
+          "start": 0.45,
+          "end": 7.2,
+          "from_val": 0,
+          "to_val": 120000000,
+          "count_dur": 1.35,
+          "fmt": "vnd",
+          "style": "danger",
+          "prefix": "-",
+          "suffix": "",
+          "label": "ĐÃ TRỪ TIỀN · SIM MẤT SÓNG",
+          "pos": [
+            0.5,
+            0.215
+          ],
+          "easing": "ease_out"
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.675,
+            0.6,
+            0.795,
+            0.675
+          ],
+          "at": 1.45,
+          "dur": 0.45,
+          "end": 7.23,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.5,
+            0.72
+          ],
+          "radius": [
+            0.24,
+            0.16
+          ],
+          "color": [
+            255,
+            72,
+            72
+          ],
+          "intensity": 0.24,
+          "mode": "pulse",
+          "start": 0.25,
+          "end": 7.25,
+          "fade": 0.2
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.22,
+          "vignette": 0.18,
+          "grain": 0.006
+        }
+      ]
+    },
+    {
+      "id": "s2_hoi_tuong_quan_ca_phe_mat_song",
+      "image": "assets/s2.jpg",
+      "start": 7.35,
+      "end": 17.18,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #1 hồi tưởng 30 phút trước ở quán cà phê sáng: máy Tùng đầy 4 vạch sóng vs máy Anh Ba mất sạch vạch, Anh Ba cười xòa tưởng lỗi mạng/lỏng SIM + Rack Focus + Breathing + Head Micro-Tilt + Living-Char Tùng & Anh Ba",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.05,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.04,
+          1.07
+        ],
+        "shift_x": [
+          -10.0,
+          10.0
+        ],
+        "shift_y": [
+          0.0,
+          -1.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.85,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s2_bg.jpg",
+            "depth": 0.4,
+            "blur_from": 0.5,
+            "blur_to": 3.8,
+            "blur_at": 8.45,
+            "blur_dur": 2.2
+          },
+          {
+            "role": "fg",
+            "image": "assets/s2_fg.png",
+            "depth": 1.24,
+            "breathe_y": 1.7,
+            "breathe_period": 3.8,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.5,
+              0.74
+            ],
+            "tilt_speaker": "anh_ba",
+            "tilt_line_ids": [
+              "l3"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_tung_blink.jpg",
+          "region": [
+            0.227,
+            0.401,
+            0.415,
+            0.468
+          ],
+          "feather": 0.008,
+          "times": [
+            8.45,
+            11.45,
+            14.45
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "thang_tun",
+          "line_ids": [
+            "l2"
+          ],
+          "region": [
+            0.261,
+            0.461,
+            0.398,
+            0.523
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_tung_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_tung_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.34,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_anhba_blink.jpg",
+          "region": [
+            0.625,
+            0.381,
+            0.824,
+            0.448
+          ],
+          "feather": 0.008,
+          "times": [
+            9.15,
+            12.05,
+            14.95
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l3"
+          ],
+          "region": [
+            0.641,
+            0.442,
+            0.789,
+            0.514
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_anhba_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_anhba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.18,
+          "vignette": 0.1,
+          "grain": 0.004
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s3_split_bo_tui_va_sim_trang_phong_toi",
+      "image": "assets/s3_bot.jpg",
+      "start": 17.18,
+      "end": 23.98,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Level 3 split_screen trên–dưới: Panel trên Anh Ba ung dung cất máy vào túi về nhà + Living-Char blink ↔ Panel dưới phòng tối đôi bàn tay gắn SIM trắng hứng OTP & khung lưới khuôn mặt AI (L2 an toàn) + red_circle_draw + typing_indicator",
+      "split_screen": {
+        "layout": "horizontal",
+        "ratio": 0.45,
+        "divider_width": 6,
+        "inactive_dim": 0.14,
+        "slide_in_dur": 0.26,
+        "panels": [
+          {
+            "image": "assets/s3_top.jpg",
+            "speaker": "none",
+            "line_ids": [],
+            "label": "",
+            "label_rgb": [
+              255,
+              225,
+              165
+            ],
+            "waveform": false,
+            "crop_x": 0.5,
+            "crop_y": 0.22,
+            "motion": {
+              "preset": "slow_pull_out",
+              "scale": [
+                1.06,
+                1.02
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.3
+                ],
+                [
+                  0.5,
+                  0.34
+                ]
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "eye_blink",
+                "image": "assets/s3_top_anhba_blink.jpg",
+                "region": [
+                  0.441,
+                  0.163,
+                  0.628,
+                  0.256
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "times": [
+                  18.28,
+                  21.08
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085
+              }
+            ]
+          },
+          {
+            "image": "assets/s3_bot.jpg",
+            "speaker": "ke_gia_danh",
+            "line_ids": [
+              "l4"
+            ],
+            "label": "",
+            "label_rgb": [
+              255,
+              130,
+              130
+            ],
+            "waveform": false,
+            "crop_x": 0.5,
+            "crop_y": 0.5,
+            "motion": {
+              "preset": "slow_push_in",
+              "scale": [
+                1.02,
+                1.07
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.48
+                ]
+              ]
+            },
+            "detail_fx": []
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.12,
+            0.72,
+            0.5,
+            0.9
+          ],
+          "at": 19.74,
+          "dur": 0.46,
+          "end": 23.84,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "typing_indicator",
+          "start": 17.53,
+          "end": 19.89,
+          "pos": [
+            0.24,
+            0.56
+          ],
+          "side": "left"
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s4_cao_trao_bat_wifi_no_chuoi_tru_tien",
+      "image": "assets/s4.jpg",
+      "start": 23.98,
+      "end": 32.78,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cao trào điện ảnh Wi-Fi: 2.6s nhịp câm bùng nổ âm thanh khi về nhà bắt Wi-Fi nổ liên hoàn báo đăng nhập lạ & 2 lệnh trừ 120 triệu + detail_reveal + animated_counter + 4-state mouth_sync Anh Ba #1 + chromatic_pulse + shakes",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.04,
+          1.07
+        ],
+        "focus": [
+          [
+            0.52,
+            0.48
+          ],
+          [
+            0.48,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s4_reveal.jpg",
+          "at": 25.23,
+          "dur": 0.26
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s4_anhba_blink.jpg",
+          "region": [
+            0.331,
+            0.345,
+            0.639,
+            0.435
+          ],
+          "feather": 0.008,
+          "times": [
+            24.93,
+            27.73,
+            30.53
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l5"
+          ],
+          "region": [
+            0.4,
+            0.449,
+            0.611,
+            0.542
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s4_anhba_mouth_closed.jpg",
+          "mid_image": "assets/s4.jpg",
+          "open_image": "assets/s4_anhba_mouth_open.jpg",
+          "round_image": "assets/s4_anhba_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "animated_counter",
+          "start": 25.23,
+          "end": 32.63,
+          "from_val": 0,
+          "to_val": 120000000,
+          "count_dur": 1.3,
+          "fmt": "vnd",
+          "style": "danger",
+          "prefix": "-",
+          "suffix": "",
+          "label": "ĐĂNG NHẬP MÁY LẠ · 2 LỆNH",
+          "pos": [
+            0.5,
+            0.145
+          ],
+          "easing": "ease_out"
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 25.23,
+          "dur": 0.3,
+          "shift_px": 7,
+          "zoom_blur": 0.02
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.22,
+          "vignette": 0.2,
+          "grain": 0.007
+        }
+      ],
+      "shakes": [
+        {
+          "at": 25.23,
+          "amp": 14
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_right",
+        "dur": 0.24
+      }
+    },
+    {
+      "id": "s5_cam_mat_song_ban_tay_vo_lay_the",
+      "image": "assets/s5.jpg",
+      "start": 32.78,
+      "end": 35.78,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_intent": "Cảnh câm 3.0s (film_burn): cận điện thoại Anh Ba gạch chéo đỏ hết phiên đăng nhập + bàn tay Chị Ba đặt máy có sóng xuống & chụp dứt khoát thẻ ngân hàng lật mặt sau + detail_reveal + red_circle_draw + light_sweep",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.08,
+          1.02
+        ],
+        "focus": [
+          [
+            0.5,
+            0.46
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s5_reveal.jpg",
+          "at": 33.93,
+          "dur": 0.32
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.15,
+            0.5,
+            0.4,
+            0.64
+          ],
+          "at": 34.11,
+          "dur": 0.46,
+          "end": 35.68,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.2,
+          "repeat": 1
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.26,
+          "vignette": 0.2,
+          "grain": 0.007
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.38
+      }
+    },
+    {
+      "id": "s6_vo_khoa_kip_nhac_bai_bao_moi_dang",
+      "image": "assets/s6.jpg",
+      "start": 35.78,
+      "end": 46.98,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #2 phòng khách ban ngày: Anh Ba sững sờ hỏi sao qua được sinh trắc học ↔ Chị Ba vừa gọi số sau thẻ khóa kịp phần còn lại & nhắc bài báo mới đăng chiêu SIM trắng + Rack Focus + Breathing + Head Micro-Tilt + Living-Char Anh Ba & Chị Ba",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.03
+        ],
+        "focus": [
+          [
+            0.48,
+            0.48
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.03
+        ],
+        "shift_x": [
+          4.0,
+          -4.0
+        ],
+        "shift_y": [
+          -1.5,
+          1.0
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.82,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s6_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 3.6,
+            "blur_to": 0.8,
+            "blur_at": 40.69,
+            "blur_dur": 2.0
+          },
+          {
+            "role": "fg",
+            "image": "assets/s6_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.6,
+            "breathe_period": 3.9,
+            "head_tilt_deg": 0.9,
+            "head_pivot": [
+              0.68,
+              0.72
+            ],
+            "tilt_speaker": "chi_ba",
+            "tilt_line_ids": [
+              "l7"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_anhba_blink.jpg",
+          "region": [
+            0.236,
+            0.271,
+            0.435,
+            0.339
+          ],
+          "feather": 0.008,
+          "times": [
+            36.88,
+            39.98,
+            43.08,
+            46.18
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l6"
+          ],
+          "region": [
+            0.273,
+            0.331,
+            0.417,
+            0.393
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6_anhba_mouth_closed.jpg",
+          "mid_image": "assets/s6.jpg",
+          "open_image": "assets/s6_anhba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_chiba_blink.jpg",
+          "region": [
+            0.604,
+            0.301,
+            0.794,
+            0.379
+          ],
+          "feather": 0.008,
+          "times": [
+            37.48,
+            40.38,
+            43.28,
+            46.18
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_ba",
+          "line_ids": [
+            "l7"
+          ],
+          "region": [
+            0.624,
+            0.361,
+            0.757,
+            0.433
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6_chiba_mouth_closed.jpg",
+          "mid_image": "assets/s6.jpg",
+          "open_image": "assets/s6_chiba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64,
+          "layer": "fg"
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.16,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s7_chi_ba_can_trung_bao_noi_ai_gia_mat",
+      "image": "assets/s7.jpg",
+      "start": 46.98,
+      "end": 59.44,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cận trung Chị Ba đưa màn hình bài báo cảnh báo trừu tượng giải thích báo nói gom ảnh chân dung + AI đánh lừa quét mặt & chốt báo nhà mạng khóa SIM, hạ hạn mức, bớt đăng ảnh rõ mặt + 4-state mouth_sync Chị Ba #2 + detail_reveal + highlighter_sweep",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.04,
+          1.06
+        ],
+        "focus": [
+          [
+            0.48,
+            0.48
+          ],
+          [
+            0.52,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s7_reveal.jpg",
+          "at": 47.89,
+          "dur": 0.32
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s7_chiba_blink.jpg",
+          "region": [
+            0.361,
+            0.291,
+            0.669,
+            0.39
+          ],
+          "feather": 0.008,
+          "times": [
+            48.23,
+            51.23,
+            54.23,
+            57.23
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_ba",
+          "line_ids": [
+            "l8a",
+            "l8b"
+          ],
+          "region": [
+            0.4,
+            0.389,
+            0.591,
+            0.482
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s7.jpg",
+          "mid_image": "assets/s7_chiba_mouth_mid.jpg",
+          "open_image": "assets/s7_chiba_mouth_open.jpg",
+          "round_image": "assets/s7_chiba_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.64
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.16,
+            0.55,
+            0.46,
+            0.64
+          ],
+          "at": 54.19,
+          "dur": 0.5,
+          "end": 59.29,
+          "color": [
+            238,
+            65,
+            65
+          ],
+          "opacity": 0.34
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.16,
+          "vignette": 0.15,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s8_boc_tran_sim_trang_va_phut_vang",
+      "image": "assets/s8.jpg",
+      "start": 59.44,
+      "end": 67.29,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Đồ họa bóc trần 1 câu duy nhất: kính lúp đỏ soi 3 mắt xích (SIM gạch chéo mất sóng → SIM trắng 6 chấm OTP → khung lưới mặt AI nối ổ khóa đỏ) vs khiên xanh ngọc gọi khóa & hạ hạn mức + detail_reveal + red_circle_draw + highlighter_sweep + ambient_particles",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s8_reveal.jpg",
+          "at": 61.56,
+          "dur": 0.42
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.34,
+            0.49,
+            0.66,
+            0.66
+          ],
+          "at": 61.86,
+          "dur": 0.5,
+          "end": 67.14,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.08,
+            0.668,
+            0.92,
+            0.692
+          ],
+          "at": 63.72,
+          "dur": 0.48,
+          "end": 67.14,
+          "color": [
+            45,
+            220,
+            150
+          ],
+          "opacity": 0.42
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.28
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.22,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "glitch",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s9_red_flags_card",
+      "image": "assets/s9.jpg",
+      "start": 67.29,
+      "end": 72.29,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Nền sáng dịu sáng hôm sau (vợ chồng Anh Ba – Chị Ba cùng chỉnh bảo mật & hạ hạn mức) hiển thị Thẻ NHỚ KỸ (5.0s, không thoại, không rung)",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s10_black_disclaimer",
+      "image": "assets/s10_black.jpg",
+      "start": 72.29,
+      "end": 75.09,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cắt đen đột ngột hiển thị bảng LƯU Ý hư cấu hóa cuối video",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "cut",
+        "dur": 0.0
+      }
+    }
+  ],
+  "subtitle_srt": "factory619/staging/EP23/subtitles/EP23.srt",
+  "video_track_noaudio": "factory619/staging/EP23/timeline_video_gate4.mp4",
+  "channel_branding": {
+    "type": "channel_branding",
+    "logo_text": "VCH",
+    "watermark_text": "VẠN CHUYỆN",
+    "safe_zone_compliant": true
+  },
+  "overlays": [
+    {
+      "id": "000_hook",
+      "start_sec": 0.25,
+      "end_sec": 4.8,
+      "fade_sec": 0.3,
+      "png_path": "factory619/staging/EP23/overlays/000_hook.png",
+      "type": "text_hook",
+      "text": "KHÔNG LINK, KHÔNG OTP VẪN MẤT TIỀN? — Cẩn trọng giây phút SIM đột ngột mất sóng!",
+      "bbox_px": [
+        103,
+        170,
+        897,
+        360
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "001_sub_l1",
+      "start_sec": 0.4,
+      "end_sec": 0.988,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/001_sub_l1.png",
+      "type": "subtitle",
+      "lines": [
+        "Trời ơi!"
+      ],
+      "bbox_px": [
+        405,
+        1324,
+        596,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "002_sub_l1",
+      "start_sec": 0.988,
+      "end_sec": 4.37,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/002_sub_l1.png",
+      "type": "subtitle",
+      "lines": [
+        "Không bấm link, không đọc OTP,",
+        "không quét mặt…"
+      ],
+      "bbox_px": [
+        139,
+        1268,
+        862,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "003_sub_l1",
+      "start_sec": 4.37,
+      "end_sec": 6.87,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/003_sub_l1.png",
+      "type": "subtitle",
+      "lines": [
+        "sao tài khoản bay trăm hai triệu?!"
+      ],
+      "bbox_px": [
+        135,
+        1324,
+        866,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "004_sub_l2",
+      "start_sec": 7.73,
+      "end_sec": 11.51,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/004_sub_l2.png",
+      "type": "subtitle",
+      "lines": [
+        "Ủa anh Ba, máy em đầy sóng mà sao",
+        "máy anh mất sạch vạch vậy?"
+      ],
+      "bbox_px": [
+        100,
+        1268,
+        900,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "005_sub_l3",
+      "start_sec": 11.79,
+      "end_sec": 13.99,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/005_sub_l3.png",
+      "type": "subtitle",
+      "lines": [
+        "Chắc lỗi mạng hay lỏng SIM thôi!"
+      ],
+      "bbox_px": [
+        139,
+        1324,
+        862,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "006_sub_l3",
+      "start_sec": 13.99,
+      "end_sec": 16.74,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/006_sub_l3.png",
+      "type": "subtitle",
+      "lines": [
+        "Để anh khởi động lại rồi về, lát tự lên!"
+      ],
+      "bbox_px": [
+        91,
+        1324,
+        910,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "007_sub_l4",
+      "start_sec": 17.73,
+      "end_sec": 19.856,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/007_sub_l4.png",
+      "type": "subtitle",
+      "lines": [
+        "Đổi xong SIM trắng rồi."
+      ],
+      "bbox_px": [
+        243,
+        1324,
+        758,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "008_sub_l4",
+      "start_sec": 19.856,
+      "end_sec": 23.46,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/008_sub_l4.png",
+      "type": "subtitle",
+      "lines": [
+        "Có mã OTP, ghép ảnh mặt vô là qua",
+        "chốt!"
+      ],
+      "bbox_px": [
+        110,
+        1268,
+        890,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "009_sub_l5",
+      "start_sec": 26.58,
+      "end_sec": 30.802,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/009_sub_l5.png",
+      "type": "subtitle",
+      "lines": [
+        "Vừa bắt Wi-Fi đã báo đăng nhập máy",
+        "lạ, trừ hai lệnh liên tiếp…"
+      ],
+      "bbox_px": [
+        98,
+        1268,
+        902,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "010_sub_l5",
+      "start_sec": 30.802,
+      "end_sec": 32.3,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/010_sub_l5.png",
+      "type": "subtitle",
+      "lines": [
+        "mà máy không gọi được!"
+      ],
+      "bbox_px": [
+        221,
+        1324,
+        780,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "011_sub_l6",
+      "start_sec": 36.16,
+      "end_sec": 38.344,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/011_sub_l6.png",
+      "type": "subtitle",
+      "lines": [
+        "Anh đâu có bấm link hay quét mặt",
+        "đâu?"
+      ],
+      "bbox_px": [
+        128,
+        1268,
+        872,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "012_sub_l6",
+      "start_sec": 38.344,
+      "end_sec": 40.41,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/012_sub_l6.png",
+      "type": "subtitle",
+      "lines": [
+        "Sao nó qua được lớp sinh trắc học?!"
+      ],
+      "bbox_px": [
+        98,
+        1324,
+        902,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "013_sub_l7",
+      "start_sec": 40.69,
+      "end_sec": 43.582,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/013_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "Em gọi số sau thẻ khóa kịp phần còn",
+        "lại rồi!"
+      ],
+      "bbox_px": [
+        98,
+        1268,
+        902,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "014_sub_l7",
+      "start_sec": 43.582,
+      "end_sec": 46.54,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/014_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "Báo mới đăng chiêu đổi SIM trắng",
+        "hứng OTP đó!"
+      ],
+      "bbox_px": [
+        128,
+        1268,
+        872,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "015_sub_l8a",
+      "start_sec": 47.34,
+      "end_sec": 53.56,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/015_sub_l8a.png",
+      "type": "subtitle",
+      "lines": [
+        "Báo nói nó gom ảnh chân dung trên",
+        "mạng, dùng AI giả chuyển động đánh",
+        "lừa quét mặt luôn!"
+      ],
+      "bbox_px": [
+        92,
+        1212,
+        908,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "016_sub_l8b",
+      "start_sec": 53.84,
+      "end_sec": 56.673,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/016_sub_l8b.png",
+      "type": "subtitle",
+      "lines": [
+        "Giờ báo nhà mạng khóa SIM, trình",
+        "báo công an!"
+      ],
+      "bbox_px": [
+        127,
+        1268,
+        873,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "017_sub_l8b",
+      "start_sec": 56.673,
+      "end_sec": 58.94,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/017_sub_l8b.png",
+      "type": "subtitle",
+      "lines": [
+        "Nhớ hạ hạn mức, bớt đăng ảnh rõ",
+        "mặt!"
+      ],
+      "bbox_px": [
+        128,
+        1268,
+        872,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "018_sub_l9",
+      "start_sec": 59.82,
+      "end_sec": 66.79,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP23/overlays/018_sub_l9.png",
+      "type": "subtitle",
+      "lines": [
+        "SIM bỗng mất sóng lúc máy khác đầy",
+        "vạch: đừng chờ, lấy máy khác khóa",
+        "ngân hàng, báo nhà mạng ngay!"
+      ],
+      "bbox_px": [
+        95,
+        1212,
+        906,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "019_redflags_0",
+      "start_sec": 67.29,
+      "end_sec": 67.65,
+      "fade_sec": 0.25,
+      "png_path": "factory619/staging/EP23/overlays/019_redflags_0.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "SIM đột ngột mất sóng (Không có dịch vụ) giữa lúc máy người bên cạnh đầy vạch — đừng chủ quan tưởng lỗi mạng rồi chờ",
+        "Kẻ gian chiếm quyền sang SIM trắng để hứng OTP, rồi dùng ảnh chân dung rõ mặt kết hợp AI đánh lừa bước quét khuôn mặt",
+        "Phòng thủ từ trước: hạ hạn mức chuyển khoản vừa đủ dùng, bật cảnh báo qua ứng dụng và email, hạn chế đăng ảnh rõ mặt kèm giấy tờ",
+        "Mất sóng bất thường: dùng máy khác hoặc Wi-Fi kiểm tra ngay, gọi số chính thức in mặt sau thẻ khóa khẩn cấp ngân hàng, báo nhà mạng khóa SIM và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1316
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "020_redflags_1",
+      "start_sec": 67.65,
+      "end_sec": 68.01,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP23/overlays/020_redflags_1.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "SIM đột ngột mất sóng (Không có dịch vụ) giữa lúc máy người bên cạnh đầy vạch — đừng chủ quan tưởng lỗi mạng rồi chờ",
+        "Kẻ gian chiếm quyền sang SIM trắng để hứng OTP, rồi dùng ảnh chân dung rõ mặt kết hợp AI đánh lừa bước quét khuôn mặt",
+        "Phòng thủ từ trước: hạ hạn mức chuyển khoản vừa đủ dùng, bật cảnh báo qua ứng dụng và email, hạn chế đăng ảnh rõ mặt kèm giấy tờ",
+        "Mất sóng bất thường: dùng máy khác hoặc Wi-Fi kiểm tra ngay, gọi số chính thức in mặt sau thẻ khóa khẩn cấp ngân hàng, báo nhà mạng khóa SIM và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1316
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "021_redflags_2",
+      "start_sec": 68.01,
+      "end_sec": 68.37,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP23/overlays/021_redflags_2.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "SIM đột ngột mất sóng (Không có dịch vụ) giữa lúc máy người bên cạnh đầy vạch — đừng chủ quan tưởng lỗi mạng rồi chờ",
+        "Kẻ gian chiếm quyền sang SIM trắng để hứng OTP, rồi dùng ảnh chân dung rõ mặt kết hợp AI đánh lừa bước quét khuôn mặt",
+        "Phòng thủ từ trước: hạ hạn mức chuyển khoản vừa đủ dùng, bật cảnh báo qua ứng dụng và email, hạn chế đăng ảnh rõ mặt kèm giấy tờ",
+        "Mất sóng bất thường: dùng máy khác hoặc Wi-Fi kiểm tra ngay, gọi số chính thức in mặt sau thẻ khóa khẩn cấp ngân hàng, báo nhà mạng khóa SIM và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1316
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "022_redflags_3",
+      "start_sec": 68.37,
+      "end_sec": 72.29,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP23/overlays/022_redflags_3.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "SIM đột ngột mất sóng (Không có dịch vụ) giữa lúc máy người bên cạnh đầy vạch — đừng chủ quan tưởng lỗi mạng rồi chờ",
+        "Kẻ gian chiếm quyền sang SIM trắng để hứng OTP, rồi dùng ảnh chân dung rõ mặt kết hợp AI đánh lừa bước quét khuôn mặt",
+        "Phòng thủ từ trước: hạ hạn mức chuyển khoản vừa đủ dùng, bật cảnh báo qua ứng dụng và email, hạn chế đăng ảnh rõ mặt kèm giấy tờ",
+        "Mất sóng bất thường: dùng máy khác hoặc Wi-Fi kiểm tra ngay, gọi số chính thức in mặt sau thẻ khóa khẩn cấp ngân hàng, báo nhà mạng khóa SIM và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1316
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "023_disclaimer",
+      "start_sec": 72.29,
+      "end_sec": 75.09,
+      "fade_sec": 0.25,
+      "png_path": "factory619/staging/EP23/overlays/023_disclaimer.png",
+      "type": "disclaimer",
+      "text": "Tình huống được dựng lại để cảnh báo rủi ro chiếm quyền SIM và vượt xác thực sinh trắc học. Nhân vật, tên, số liệu đều là hư cấu. Không phản ánh hay cáo buộc cá nhân, tổ chức cụ thể.",
+      "bbox_px": [
+        80,
+        210,
+        920,
+        416
+      ],
+      "safe_zone_compliant": true
+    }
+  ],
+  "qa_preview_frames": [
+    {
+      "timestamp_sec": 0.65,
+      "clean": "factory619/staging/EP23/preview_frames/qa_00_65s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_00_65s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 1.05,
+      "clean": "factory619/staging/EP23/preview_frames/qa_01_05s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_01_05s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 1.25,
+      "clean": "factory619/staging/EP23/preview_frames/qa_01_25s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_01_25s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 2.05,
+      "clean": "factory619/staging/EP23/preview_frames/qa_02_05s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_02_05s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 3.67,
+      "clean": "factory619/staging/EP23/preview_frames/qa_03_67s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_03_67s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 12.27,
+      "clean": "factory619/staging/EP23/preview_frames/qa_12_27s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_12_27s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 20.35,
+      "clean": "factory619/staging/EP23/preview_frames/qa_20_35s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_20_35s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 20.58,
+      "clean": "factory619/staging/EP23/preview_frames/qa_20_58s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_20_58s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 25.29,
+      "clean": "factory619/staging/EP23/preview_frames/qa_25_29s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_25_29s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 25.64,
+      "clean": "factory619/staging/EP23/preview_frames/qa_25_64s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_25_64s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 25.83,
+      "clean": "factory619/staging/EP23/preview_frames/qa_25_83s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_25_83s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 28.38,
+      "clean": "factory619/staging/EP23/preview_frames/qa_28_38s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_28_38s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 34.28,
+      "clean": "factory619/staging/EP23/preview_frames/qa_34_28s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_34_28s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 34.4,
+      "clean": "factory619/staging/EP23/preview_frames/qa_34_40s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_34_40s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 34.72,
+      "clean": "factory619/staging/EP23/preview_frames/qa_34_72s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_34_72s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 41.38,
+      "clean": "factory619/staging/EP23/preview_frames/qa_41_38s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_41_38s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 48.36,
+      "clean": "factory619/staging/EP23/preview_frames/qa_48_36s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_48_36s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 53.21,
+      "clean": "factory619/staging/EP23/preview_frames/qa_53_21s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_53_21s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 54.84,
+      "clean": "factory619/staging/EP23/preview_frames/qa_54_84s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_54_84s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 62.13,
+      "clean": "factory619/staging/EP23/preview_frames/qa_62_13s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_62_13s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 62.51,
+      "clean": "factory619/staging/EP23/preview_frames/qa_62_51s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_62_51s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 63.37,
+      "clean": "factory619/staging/EP23/preview_frames/qa_63_37s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_63_37s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 64.35,
+      "clean": "factory619/staging/EP23/preview_frames/qa_64_35s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_64_35s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 69.79,
+      "clean": "factory619/staging/EP23/preview_frames/qa_69_79s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_69_79s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 71.79,
+      "clean": "factory619/staging/EP23/preview_frames/qa_71_79s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_71_79s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 73.69,
+      "clean": "factory619/staging/EP23/preview_frames/qa_73_69s_clean.jpg",
+      "safezone": "factory619/staging/EP23/preview_frames/qa_73_69s_safezone.jpg"
+    }
+  ]
+}
