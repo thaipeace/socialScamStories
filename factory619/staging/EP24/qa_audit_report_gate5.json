@@ -1,0 +1,226 @@
+{
+  "episode_id": "EP24",
+  "factory": "factory619",
+  "gate": "GATE_5_RENDER_AND_QA",
+  "staging_mp4_path": "factory619/staging/EP24/EP24_BayBangThuongTet_75s_staging.mp4",
+  "file_size_mb": 37.9,
+  "stream_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "75.320000",
+      "size": "39743571"
+    }
+  },
+  "all_8_points_passed": true,
+  "checklist": [
+    {
+      "id": 1,
+      "name": "Không định danh người / tổ chức / số thật",
+      "status": "PASS",
+      "evidence": "Cấm cứng: 0; cảnh báo: 0; SĐT: 0; URL: 0; dãy số TK: 0"
+    },
+    {
+      "id": 2,
+      "name": "Không hướng dẫn thủ đoạn chi tiết (chỉ bóc trần cơ chế tâm lý & dấu hiệu)",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chủ kênh."
+    },
+    {
+      "id": 3,
+      "name": "Sạch từ khóa thuật toán (ASR/OCR/metadata)",
+      "status": "PASS",
+      "evidence": "Cấm cứng: 0; cảnh báo: 0"
+    },
+    {
+      "id": 4,
+      "name": "Hình ảnh & chuyển động an toàn: không logo/giao diện/sắc phục thật, không máu me, motion mượt đúng nhịp & giữ continuity (QC 11 điểm)",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chủ kênh."
+    },
+    {
+      "id": 5,
+      "name": "Tôn trọng nạn nhân, không kỳ thị vùng miền / dân tộc / nghề nghiệp / tuổi tác",
+      "status": "PASS",
+      "evidence": "Người duyệt: Chủ kênh."
+    },
+    {
+      "id": 6,
+      "name": "Âm thanh: thoại rõ, master đúng chuẩn, đã nghe duyệt",
+      "status": "PASS",
+      "evidence": "Master peak -1.03 dBFS / 75.32s; thoại vừa cửa sổ: True; đã nghe duyệt: True"
+    },
+    {
+      "id": 7,
+      "name": "Safe Zone (9:16) + Disclaimer + Thẻ Dấu hiệu nhận biết",
+      "status": "PASS",
+      "evidence": "Overlay trong Safe Zone: True; disclaimer: 1; thẻ dấu hiệu: 3 ý"
+    },
+    {
+      "id": 8,
+      "name": "Nhịp & Hook",
+      "status": "PASS",
+      "evidence": "Hook bắt đầu 0.25s; thời lượng 75.32s (file 75.32s)"
+    }
+  ],
+  "motion_qc": {
+    "motion_version": "level3",
+    "hardware_profile": "apple_silicon_max",
+    "hardware_info": {
+      "profile": "apple_silicon_max",
+      "label": "Apple M5 Max (18C · 36GB Unified · Metal)",
+      "tier": "l4_metal_max",
+      "override": false,
+      "platform": "darwin",
+      "arch": "arm64",
+      "cpu_brand": "Apple M5 Max",
+      "cpu_count": 18,
+      "ram_gb": 36.0,
+      "gpu_backend": "metal",
+      "default_workers": 10,
+      "max_workers": 16,
+      "preferred_encoder_multi": "h264_videotoolbox",
+      "capabilities": {
+        "videotoolbox": true,
+        "qsv": false,
+        "gpu_fx": true,
+        "depth_3d": true,
+        "local_ai_lipsync": true,
+        "local_ai_video": true,
+        "blender_3d": true
+      }
+    },
+    "is_level2": true,
+    "is_level3": true,
+    "effective_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 7,
+      "D": 0
+    },
+    "declared_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 7,
+      "D": 0
+    },
+    "feature_counts": {
+      "parallax_scenes": 2,
+      "breathing_layers": 2,
+      "rack_focus_layers": 2,
+      "head_tilt_layers": 2,
+      "split_screen_scenes": 1,
+      "eye_blink": 10,
+      "mouth_sync": 10,
+      "mouth_sync_4state": 2,
+      "eye_gaze": 0,
+      "expr_swap": 0,
+      "l2_detail_fx": 8,
+      "l3_fx": 20,
+      "l3_transitions": 4
+    },
+    "min_requirements": {
+      "parallax_scenes": 1,
+      "breathing_layers": 1,
+      "eye_blink": 2,
+      "mouth_sync": 2
+    },
+    "l3_feature_total": 31,
+    "stage_checks": {
+      "check1": {
+        "status": "PASS"
+      },
+      "check2": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      },
+      "check3": {
+        "status": "PASS",
+        "blockers": [],
+        "waived": []
+      }
+    },
+    "waivers_used": {},
+    "stale_signoff_reasons": {},
+    "fingerprint": {
+      "episode_version": "v2-level3-teo-canh-giac-real-tts",
+      "motion_upgrade": "level3",
+      "config_sha256": "71894376bae16d04",
+      "timeline_mtime": 1796873207.54
+    },
+    "has_highlights": true,
+    "zoom_repetition_streaks": [],
+    "shake_scenes": 1,
+    "fallbacks": [],
+    "sfx_sync": {
+      "synced": [
+        "s1_hook_sang_hoi_con_cap_cuu:red_circle_draw@2.23s",
+        "s3_bam_dai_trang_man_hinh_buon_ngu_mai_tinh:detail_reveal@19.53s",
+        "s3_bam_dai_trang_man_hinh_buon_ngu_mai_tinh:red_circle_draw@17.63s",
+        "s4_split_vo_chong_ngu_va_phong_toi_it:red_circle_draw@29.85s",
+        "s5_cam_sang_mo_may_no_bien_lai:shake@33.69s",
+        "s5_cam_sang_mo_may_no_bien_lai:detail_reveal@33.69s",
+        "s5_cam_sang_mo_may_no_bien_lai:chromatic_pulse@33.69s",
+        "s7_chi_tu_may_sach_bao_moi_dang_thao_sim:detail_reveal@51.13s",
+        "s7_chi_tu_may_sach_bao_moi_dang_thao_sim:highlighter_sweep@47.60s",
+        "s8_boc_tran_tep_la_man_hinh_trang:detail_reveal@57.92s",
+        "s8_boc_tran_tep_la_man_hinh_trang:red_circle_draw@58.18s",
+        "s8_boc_tran_tep_la_man_hinh_trang:highlighter_sweep@59.32s",
+        "s10_coda_anh_it_vu_tru_san_thuong_sep:detail_reveal@69.16s"
+      ],
+      "unsynced": []
+    },
+    "errors": [],
+    "warnings": [],
+    "point4_human_signed": true,
+    "render_stats": {
+      "hardware_profile": "apple_silicon_max",
+      "hardware_info": {
+        "profile": "apple_silicon_max",
+        "label": "Apple M5 Max (18C · 36GB Unified · Metal)",
+        "tier": "l4_metal_max",
+        "override": false,
+        "platform": "darwin",
+        "arch": "arm64",
+        "cpu_brand": "Apple M5 Max",
+        "cpu_count": 18,
+        "ram_gb": 36.0,
+        "gpu_backend": "metal",
+        "default_workers": 10,
+        "max_workers": 16,
+        "preferred_encoder_multi": "h264_videotoolbox",
+        "capabilities": {
+          "videotoolbox": true,
+          "qsv": false,
+          "gpu_fx": true,
+          "depth_3d": true,
+          "local_ai_lipsync": true,
+          "local_ai_video": true,
+          "blender_3d": true
+        }
+      },
+      "encoder": "h264_videotoolbox",
+      "workers": 10,
+      "has_cv2": true,
+      "elapsed_sec": 9.88,
+      "effective_fps": 228.7
+    }
+  }
+}
