@@ -1,0 +1,790 @@
+{
+  "episode_id": "EP25",
+  "factory": "factory619",
+  "gate": "GATE_3_SFX_BGM_MIX",
+  "sample_rate": 48000,
+  "total_duration_sec": 80.06,
+  "layers": {
+    "ambience": [
+      {
+        "name": "ambience_01_office",
+        "window_sec": [
+          0.0,
+          15.08
+        ],
+        "preset": "office",
+        "start": 0.0,
+        "end": 15.08,
+        "gain_db": -8.0,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_01_office.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_01_office.mp3",
+        "duration_sec": 15.305,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -20.0,
+        "rms_dbfs": -33.75
+      },
+      {
+        "name": "ambience_02_crowd",
+        "window_sec": [
+          15.08,
+          23.06
+        ],
+        "preset": "crowd",
+        "start": 15.08,
+        "end": 23.06,
+        "gain_db": -10.5,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_02_crowd.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_02_crowd.mp3",
+        "duration_sec": 8.43,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -19.0,
+        "rms_dbfs": -35.01
+      },
+      {
+        "name": "ambience_03_office",
+        "window_sec": [
+          23.06,
+          70.04
+        ],
+        "preset": "office",
+        "start": 23.06,
+        "end": 70.04,
+        "gain_db": -8.0,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_03_office.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_03_office.mp3",
+        "duration_sec": 47.43,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -20.0,
+        "rms_dbfs": -33.8
+      },
+      {
+        "name": "ambience_04_night_room",
+        "window_sec": [
+          70.04,
+          77.46
+        ],
+        "preset": "night_room",
+        "start": 70.04,
+        "end": 77.46,
+        "gain_db": -8.0,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_04_night_room.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/ambience_04_night_room.mp3",
+        "duration_sec": 7.87,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -19.0,
+        "rms_dbfs": -42.07
+      }
+    ],
+    "foley": [
+      {
+        "name": "foley_01_bank_ting",
+        "preset": "bank_ting",
+        "at": 0.3,
+        "gain_db": 0.6,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_01_bank_ting.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_01_bank_ting.mp3",
+        "duration_sec": 1.4,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -6.0,
+        "rms_dbfs": -22.72
+      },
+      {
+        "name": "foley_02_low_accent",
+        "preset": "low_accent",
+        "at": 0.42,
+        "dur": 0.78,
+        "gain_db": 0.3,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_02_low_accent.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_02_low_accent.mp3",
+        "duration_sec": 0.78,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -24.52
+      },
+      {
+        "name": "foley_03_marker_draw",
+        "preset": "marker_draw",
+        "at": 0.97,
+        "dur": 0.44,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_03_marker_draw.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_03_marker_draw.mp3",
+        "duration_sec": 0.44,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -26.0
+      },
+      {
+        "name": "foley_04_phone_ring",
+        "preset": "phone_ring",
+        "at": 9.43,
+        "dur": 0.85,
+        "gain_db": -1.5,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_04_phone_ring.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_04_phone_ring.mp3",
+        "duration_sec": 0.85,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -6.0,
+        "rms_dbfs": -16.58
+      },
+      {
+        "name": "foley_05_click",
+        "preset": "click",
+        "at": 9.68,
+        "gain_db": -0.2,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_05_click.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_05_click.mp3",
+        "duration_sec": 0.18,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.0,
+        "rms_dbfs": -35.03
+      },
+      {
+        "name": "foley_06_notification",
+        "preset": "notification",
+        "at": 18.69,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_06_notification.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_06_notification.mp3",
+        "duration_sec": 0.8,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -7.0,
+        "rms_dbfs": -21.8
+      },
+      {
+        "name": "foley_07_low_accent",
+        "preset": "low_accent",
+        "at": 18.77,
+        "dur": 0.72,
+        "gain_db": 0.3,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_07_low_accent.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_07_low_accent.mp3",
+        "duration_sec": 0.72,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -23.45
+      },
+      {
+        "name": "foley_08_marker_draw",
+        "preset": "marker_draw",
+        "at": 19.05,
+        "dur": 0.44,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_08_marker_draw.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_08_marker_draw.mp3",
+        "duration_sec": 0.44,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -25.88
+      },
+      {
+        "name": "foley_09_marker_draw",
+        "preset": "marker_draw",
+        "at": 23.93,
+        "dur": 0.48,
+        "gain_db": 0.3,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_09_marker_draw.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_09_marker_draw.mp3",
+        "duration_sec": 0.48,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -26.65
+      },
+      {
+        "name": "foley_10_heartbeat",
+        "preset": "heartbeat",
+        "at": 33.63,
+        "dur": 1.05,
+        "gain_db": 0.5,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_10_heartbeat.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_10_heartbeat.mp3",
+        "duration_sec": 1.05,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -7.0,
+        "rms_dbfs": -22.16
+      },
+      {
+        "name": "foley_11_click",
+        "preset": "click",
+        "at": 38.85,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_11_click.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_11_click.mp3",
+        "duration_sec": 0.18,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.0,
+        "rms_dbfs": -34.7
+      },
+      {
+        "name": "foley_12_bank_ting",
+        "preset": "bank_ting",
+        "at": 38.91,
+        "gain_db": 0.9,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_12_bank_ting.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_12_bank_ting.mp3",
+        "duration_sec": 1.4,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -6.0,
+        "rms_dbfs": -21.72
+      },
+      {
+        "name": "foley_13_impact",
+        "preset": "impact",
+        "at": 38.97,
+        "dur": 0.65,
+        "gain_db": 0.7,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_13_impact.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_13_impact.mp3",
+        "duration_sec": 0.65,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -3.5,
+        "rms_dbfs": -15.22
+      },
+      {
+        "name": "foley_14_notification",
+        "preset": "notification",
+        "at": 40.21,
+        "gain_db": 0.3,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_14_notification.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_14_notification.mp3",
+        "duration_sec": 0.8,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -7.0,
+        "rms_dbfs": -19.98
+      },
+      {
+        "name": "foley_15_phone_ring",
+        "preset": "phone_ring",
+        "at": 45.76,
+        "dur": 0.85,
+        "gain_db": 0.2,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_15_phone_ring.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_15_phone_ring.mp3",
+        "duration_sec": 0.85,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -6.0,
+        "rms_dbfs": -17.36
+      },
+      {
+        "name": "foley_16_call_end",
+        "preset": "call_end",
+        "at": 46.56,
+        "gain_db": 0.6,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_16_call_end.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_16_call_end.mp3",
+        "duration_sec": 1.6,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -10.0,
+        "rms_dbfs": -16.28
+      },
+      {
+        "name": "foley_17_low_accent",
+        "preset": "low_accent",
+        "at": 46.64,
+        "dur": 0.75,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_17_low_accent.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_17_low_accent.mp3",
+        "duration_sec": 0.75,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -23.68
+      },
+      {
+        "name": "foley_18_click",
+        "preset": "click",
+        "at": 54.06,
+        "gain_db": 0.3,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_18_click.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_18_click.mp3",
+        "duration_sec": 0.18,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.0,
+        "rms_dbfs": -33.54
+      },
+      {
+        "name": "foley_19_marker_draw",
+        "preset": "marker_draw",
+        "at": 54.41,
+        "dur": 0.48,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_19_marker_draw.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_19_marker_draw.mp3",
+        "duration_sec": 0.48,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -26.82
+      },
+      {
+        "name": "foley_20_glitch",
+        "preset": "glitch",
+        "at": 58.45,
+        "dur": 0.34,
+        "gain_db": 0.8,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_20_glitch.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_20_glitch.mp3",
+        "duration_sec": 0.34,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.21
+      },
+      {
+        "name": "foley_21_low_accent",
+        "preset": "low_accent",
+        "at": 60.16,
+        "dur": 0.8,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_21_low_accent.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_21_low_accent.mp3",
+        "duration_sec": 0.8,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -23.99
+      },
+      {
+        "name": "foley_22_marker_draw",
+        "preset": "marker_draw",
+        "at": 60.42,
+        "dur": 0.46,
+        "gain_db": 0.6,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_22_marker_draw.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_22_marker_draw.mp3",
+        "duration_sec": 0.46,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -27.0
+      },
+      {
+        "name": "foley_23_marker_draw",
+        "preset": "marker_draw",
+        "at": 61.98,
+        "dur": 0.46,
+        "gain_db": 0.6,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_23_marker_draw.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_23_marker_draw.mp3",
+        "duration_sec": 0.46,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -26.0
+      },
+      {
+        "name": "foley_24_keyboard",
+        "preset": "keyboard",
+        "at": 70.24,
+        "dur": 0.65,
+        "gain_db": -0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_24_keyboard.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_24_keyboard.mp3",
+        "duration_sec": 0.65,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -13.0,
+        "rms_dbfs": -39.22
+      },
+      {
+        "name": "foley_25_counter_tick",
+        "preset": "counter_tick",
+        "at": 70.49,
+        "dur": 2.4,
+        "gain_db": -2.5,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_25_counter_tick.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_25_counter_tick.mp3",
+        "duration_sec": 2.4,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -10.5,
+        "rms_dbfs": -40.62
+      },
+      {
+        "name": "foley_26_low_accent",
+        "preset": "low_accent",
+        "at": 75.31,
+        "dur": 0.9,
+        "gain_db": 0.6,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_26_low_accent.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/sfx/foley_26_low_accent.mp3",
+        "duration_sec": 0.9,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -11.5,
+        "rms_dbfs": -25.77
+      }
+    ],
+    "bgm": [
+      {
+        "name": "bgm_01_suspense_pulse",
+        "window_sec": [
+          0.0,
+          9.38
+        ],
+        "preset": "suspense_pulse",
+        "start": 0.0,
+        "end": 9.38,
+        "gain_db": -0.8,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_01_suspense_pulse.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_01_suspense_pulse.mp3",
+        "duration_sec": 9.605,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -15.0,
+        "rms_dbfs": -30.24
+      },
+      {
+        "name": "bgm_02_investigative_story",
+        "window_sec": [
+          9.38,
+          23.06
+        ],
+        "preset": "investigative_story",
+        "start": 9.38,
+        "end": 23.06,
+        "gain_db": -1.5,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_02_investigative_story.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_02_investigative_story.mp3",
+        "duration_sec": 14.13,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -16.0,
+        "rms_dbfs": -30.59
+      },
+      {
+        "name": "bgm_03_suspense_pulse",
+        "window_sec": [
+          23.06,
+          33.51
+        ],
+        "preset": "suspense_pulse",
+        "start": 23.06,
+        "end": 33.51,
+        "gain_db": -0.7,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_03_suspense_pulse.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_03_suspense_pulse.mp3",
+        "duration_sec": 10.9,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -15.0,
+        "rms_dbfs": -30.51
+      },
+      {
+        "name": "bgm_04_action_climax",
+        "window_sec": [
+          33.51,
+          50.04
+        ],
+        "preset": "action_climax",
+        "start": 33.51,
+        "end": 50.04,
+        "gain_db": -0.8,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_04_action_climax.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_04_action_climax.mp3",
+        "duration_sec": 16.98,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -12.0,
+        "rms_dbfs": -27.14
+      },
+      {
+        "name": "bgm_05_investigative_story",
+        "window_sec": [
+          50.04,
+          58.4
+        ],
+        "preset": "investigative_story",
+        "start": 50.04,
+        "end": 58.4,
+        "gain_db": -1.2,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_05_investigative_story.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_05_investigative_story.mp3",
+        "duration_sec": 8.81,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -16.0,
+        "rms_dbfs": -28.8
+      },
+      {
+        "name": "bgm_06_tension_drone",
+        "window_sec": [
+          58.4,
+          65.04
+        ],
+        "preset": "tension_drone",
+        "start": 58.4,
+        "end": 65.04,
+        "gain_db": 0.2,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_06_tension_drone.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_06_tension_drone.mp3",
+        "duration_sec": 7.09,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -15.0,
+        "rms_dbfs": -26.26
+      },
+      {
+        "name": "bgm_07_warm_outro",
+        "window_sec": [
+          65.04,
+          70.04
+        ],
+        "preset": "warm_outro",
+        "start": 65.04,
+        "end": 70.04,
+        "gain_db": -0.2,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_07_warm_outro.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_07_warm_outro.mp3",
+        "duration_sec": 5.45,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -15.0,
+        "rms_dbfs": -27.17
+      },
+      {
+        "name": "bgm_08_tension_drone",
+        "window_sec": [
+          70.04,
+          77.46
+        ],
+        "preset": "tension_drone",
+        "start": 70.04,
+        "end": 77.46,
+        "gain_db": 0.4,
+        "wav_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_08_tension_drone.wav",
+        "mp3_path": "factory619/materialAndDraft/EP25/audio/bgm/bgm_08_tension_drone.mp3",
+        "duration_sec": 7.87,
+        "channels": 2,
+        "sample_rate": 48000,
+        "peak_dbfs": -15.0,
+        "rms_dbfs": -26.28
+      }
+    ]
+  },
+  "ducking": {
+    "bgm_windows": [
+      [
+        0.22,
+        6.25,
+        -10.0
+      ],
+      [
+        6.33,
+        9.04,
+        -10.0
+      ],
+      [
+        9.620000000000001,
+        14.702,
+        -10.0
+      ],
+      [
+        15.280000000000001,
+        17.07,
+        -10.0
+      ],
+      [
+        17.15,
+        22.68,
+        -10.0
+      ],
+      [
+        23.279999999999998,
+        27.91,
+        -10.0
+      ],
+      [
+        27.99,
+        33.17,
+        -10.0
+      ],
+      [
+        34.559999999999995,
+        39.46,
+        -10.0
+      ],
+      [
+        40.23,
+        42.912,
+        -10.0
+      ],
+      [
+        42.99,
+        45.68,
+        -10.0
+      ],
+      [
+        46.68,
+        49.66,
+        -10.0
+      ],
+      [
+        50.26,
+        53.58,
+        -10.0
+      ],
+      [
+        53.66,
+        58.02,
+        -10.0
+      ],
+      [
+        58.64,
+        64.64,
+        -10.0
+      ],
+      [
+        70.32000000000001,
+        75.61,
+        -10.0
+      ]
+    ],
+    "ambience_windows": [
+      [
+        0.22,
+        6.25,
+        -6.0
+      ],
+      [
+        6.33,
+        9.04,
+        -6.0
+      ],
+      [
+        9.620000000000001,
+        14.702,
+        -6.0
+      ],
+      [
+        15.280000000000001,
+        17.07,
+        -6.0
+      ],
+      [
+        17.15,
+        22.68,
+        -6.0
+      ],
+      [
+        23.279999999999998,
+        27.91,
+        -6.0
+      ],
+      [
+        27.99,
+        33.17,
+        -6.0
+      ],
+      [
+        34.559999999999995,
+        39.46,
+        -6.0
+      ],
+      [
+        40.23,
+        42.912,
+        -6.0
+      ],
+      [
+        42.99,
+        45.68,
+        -6.0
+      ],
+      [
+        46.68,
+        49.66,
+        -6.0
+      ],
+      [
+        50.26,
+        53.58,
+        -6.0
+      ],
+      [
+        53.66,
+        58.02,
+        -6.0
+      ],
+      [
+        58.64,
+        64.64,
+        -6.0
+      ],
+      [
+        70.32000000000001,
+        75.61,
+        -6.0
+      ]
+    ]
+  },
+  "stems": {
+    "dialogue": {
+      "wav_path": "factory619/materialAndDraft/EP25/audio/mix/stem_dialogue.wav",
+      "mp3_path": null,
+      "duration_sec": 80.06,
+      "channels": 2,
+      "sample_rate": 48000,
+      "peak_dbfs": -3.0,
+      "rms_dbfs": -18.63
+    },
+    "ambience": {
+      "wav_path": "factory619/materialAndDraft/EP25/audio/mix/stem_ambience.wav",
+      "mp3_path": null,
+      "duration_sec": 80.06,
+      "channels": 2,
+      "sample_rate": 48000,
+      "peak_dbfs": -27.0,
+      "rms_dbfs": -47.25
+    },
+    "foley": {
+      "wav_path": "factory619/materialAndDraft/EP25/audio/mix/stem_foley.wav",
+      "mp3_path": null,
+      "duration_sec": 80.06,
+      "channels": 2,
+      "sample_rate": 48000,
+      "peak_dbfs": -0.01,
+      "rms_dbfs": -26.88
+    },
+    "bgm": {
+      "wav_path": "factory619/materialAndDraft/EP25/audio/mix/stem_bgm.wav",
+      "mp3_path": null,
+      "duration_sec": 80.06,
+      "channels": 2,
+      "sample_rate": 48000,
+      "peak_dbfs": -13.88,
+      "rms_dbfs": -34.55
+    }
+  },
+  "master": {
+    "wav_path": "factory619/materialAndDraft/EP25/audio/mix/master_audio_EP25.wav",
+    "mp3_path": "factory619/materialAndDraft/EP25/audio/mix/master_audio_EP25.mp3",
+    "duration_sec": 80.06,
+    "channels": 2,
+    "sample_rate": 48000,
+    "peak_dbfs": -1.02,
+    "rms_dbfs": -17.93
+  }
+}

@@ -1,0 +1,1710 @@
+{
+  "episode_id": "EP25",
+  "slug": "BayQuangCaoMaHiem",
+  "title": "Bay 20 Triệu Dù Thấy Mùi Dừng Liền! Bẫy Mã Hiếm & Quảng Cáo Theo Lịch Sử Tìm Kiếm",
+  "version": "v1-level3-teo-canh-giac-real-tts",
+  "scam_family": "VAR-ALG-01",
+  "motion_upgrade": "level3",
+  "duration_sec": 80.06,
+  "branding": {
+    "series_name": "TÈO CẢNH GIÁC"
+  },
+  "hook": {
+    "kicker": "DÂN CUNG ỨNG LÃO LUYỆN VẪN SẬP BẪY!",
+    "title": "Thấy mùi dừng liền không chuyển thêm… sao vẫn bay 20 triệu?",
+    "start": 0.25,
+    "end": 5.0
+  },
+  "scenes": [
+    {
+      "id": "s1_hook_bay_hai_chuc_trieu",
+      "image": "assets/s1.jpg",
+      "start": 0.0,
+      "end": 9.38,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Hook viral 0.3s: Business Girl Na sốc vì bay 20 triệu dù dừng liền khi thấy mùi, Anh Ba hỏi vặn kho tự tìm sao vẫn dính + animated_counter -20tr + red_circle_draw + Living-Char Na & Anh Ba",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_na_blink.jpg",
+          "region": [
+            0.27,
+            0.41,
+            0.4,
+            0.456
+          ],
+          "feather": 0.008,
+          "times": [
+            1.05,
+            3.85,
+            6.65
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_na",
+          "line_ids": [
+            "l1a"
+          ],
+          "region": [
+            0.3,
+            0.453,
+            0.386,
+            0.495
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_na_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_na_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_anhba_blink.jpg",
+          "region": [
+            0.616,
+            0.382,
+            0.748,
+            0.425
+          ],
+          "feather": 0.008,
+          "times": [
+            1.65,
+            4.45,
+            7.25
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l1b"
+          ],
+          "region": [
+            0.638,
+            0.43,
+            0.725,
+            0.469
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_anhba_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_anhba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6
+        },
+        {
+          "type": "animated_counter",
+          "start": 0.32,
+          "end": 9.23,
+          "from_val": 0,
+          "to_val": -20000000,
+          "count_dur": 1.35,
+          "fmt": "vnd",
+          "style": "danger",
+          "prefix": "",
+          "suffix": "",
+          "label": "TIỀN CỌC ĐẦU ĐÃ MẤT",
+          "pos": [
+            0.5,
+            0.305
+          ],
+          "easing": "ease_out"
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.46,
+            0.485,
+            0.595,
+            0.585
+          ],
+          "at": 0.97,
+          "dur": 0.45,
+          "end": 9.26,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.16,
+          "vignette": 0.14,
+          "grain": 0.005
+        }
+      ]
+    },
+    {
+      "id": "s2_hoi_tuong_ep_ma_hieu_xuat_xu",
+      "image": "assets/s2.jpg",
+      "start": 9.38,
+      "end": 15.08,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #1 hồi tưởng sáng tại văn phòng: Khách giả gọi đặt 100 máy lọc không khí ép thương hiệu & chuẩn xuất xứ nhưng bảo tự chọn kho để hạ phòng vệ + Rack Focus + Breathing + Head Micro-Tilt + phone_waveform + Na blink",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.04,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.04,
+          1.07
+        ],
+        "shift_x": [
+          -8.0,
+          8.0
+        ],
+        "shift_y": [
+          0.0,
+          -1.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.85,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s2_bg.jpg",
+            "depth": 0.4,
+            "blur_from": 0.6,
+            "blur_to": 3.8,
+            "blur_at": 10.18,
+            "blur_dur": 1.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s2_fg.png",
+            "depth": 1.24,
+            "breathe_y": 1.6,
+            "breathe_period": 3.6,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.5,
+              0.72
+            ],
+            "tilt_speaker": "ke_gia_danh",
+            "tilt_line_ids": [
+              "l2"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_na_blink.jpg",
+          "region": [
+            0.5,
+            0.365,
+            0.67,
+            0.416
+          ],
+          "feather": 0.008,
+          "times": [
+            10.53,
+            13.23
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "phone_waveform",
+          "speaker": "ke_gia_danh",
+          "line_ids": [
+            "l2"
+          ],
+          "start": 9.72,
+          "end": 14.94,
+          "pos": [
+            0.5,
+            0.205
+          ],
+          "label": "KHÁCH ĐẶT HÀNG"
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.46,
+            0.68
+          ],
+          "radius": [
+            0.24,
+            0.16
+          ],
+          "color": [
+            125,
+            205,
+            255
+          ],
+          "intensity": 0.18,
+          "mode": "pulse",
+          "start": 9.58,
+          "end": 14.98,
+          "fade": 0.25
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.12,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s3_an_com_tra_mang_hien_quang_cao",
+      "image": "assets/s3.jpg",
+      "start": 15.08,
+      "end": 23.06,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Quán cơm trưa cùng Chị Tư: tra mạng không ra mã hiếm → detail_reveal ăn xong lướt mạng xã hội bật bài quảng cáo kho đúng y mã hiếm + red_circle_draw + Living-Char Chị Tư & Na",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.04,
+          1.07
+        ],
+        "focus": [
+          [
+            0.52,
+            0.48
+          ],
+          [
+            0.48,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s3_reveal.jpg",
+          "at": 18.77,
+          "dur": 0.32
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s3_chitu_blink.jpg",
+          "region": [
+            0.275,
+            0.414,
+            0.408,
+            0.462
+          ],
+          "feather": 0.008,
+          "times": [
+            16.08,
+            18.98,
+            21.88
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l3a"
+          ],
+          "region": [
+            0.3,
+            0.46,
+            0.392,
+            0.504
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s3_chitu_mouth_closed.jpg",
+          "mid_image": "assets/s3.jpg",
+          "open_image": "assets/s3_chitu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s3_na_blink.jpg",
+          "region": [
+            0.625,
+            0.418,
+            0.772,
+            0.466
+          ],
+          "feather": 0.008,
+          "times": [
+            16.68,
+            19.48,
+            22.28
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_na",
+          "line_ids": [
+            "l3b"
+          ],
+          "region": [
+            0.66,
+            0.465,
+            0.752,
+            0.508
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s3_na_mouth_closed.jpg",
+          "mid_image": "assets/s3.jpg",
+          "open_image": "assets/s3_na_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.405,
+            0.55,
+            0.595,
+            0.7
+          ],
+          "at": 19.05,
+          "dur": 0.45,
+          "end": 22.94,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.12,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s4a_can_nao_hai_chuc_trieu_ban_lam_viec",
+      "image": "assets/s4a.jpg",
+      "start": 23.06,
+      "end": 33.51,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #2 trọng tâm tâm lý tại bàn làm việc: Chị Tư hỏi vặn ảnh lệnh 200tr chưa nổi ↔ Business Girl Na bình tĩnh phân tích 2 tầng lý lẽ kinh nghiệm bên vỏ bọc kho chỉn chu + Rack Focus + Breathing + Head Micro-Tilt + 4-state Na #1 + Chị Tư",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.03
+        ],
+        "focus": [
+          [
+            0.48,
+            0.48
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.03
+        ],
+        "shift_x": [
+          4.0,
+          -4.0
+        ],
+        "shift_y": [
+          -1.5,
+          1.0
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.82,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s4a_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 3.4,
+            "blur_to": 0.8,
+            "blur_at": 28.09,
+            "blur_dur": 2.0
+          },
+          {
+            "role": "fg",
+            "image": "assets/s4a_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.5,
+            "breathe_period": 3.8,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.55,
+              0.72
+            ],
+            "tilt_speaker": "be_na",
+            "tilt_line_ids": [
+              "l4b"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s4a_chitu_blink.jpg",
+          "region": [
+            0.28,
+            0.402,
+            0.402,
+            0.448
+          ],
+          "feather": 0.008,
+          "times": [
+            24.11,
+            27.11,
+            30.11
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l4a"
+          ],
+          "region": [
+            0.308,
+            0.446,
+            0.39,
+            0.488
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s4a_chitu_mouth_closed.jpg",
+          "mid_image": "assets/s4a.jpg",
+          "open_image": "assets/s4a_chitu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s4a_na_blink.jpg",
+          "region": [
+            0.612,
+            0.466,
+            0.74,
+            0.512
+          ],
+          "feather": 0.008,
+          "times": [
+            24.71,
+            27.61,
+            30.51
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_na",
+          "line_ids": [
+            "l4b"
+          ],
+          "region": [
+            0.625,
+            0.512,
+            0.71,
+            0.552
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s4a.jpg",
+          "mid_image": "assets/s4a_na_mouth_mid.jpg",
+          "open_image": "assets/s4a_na_mouth_open.jpg",
+          "round_image": "assets/s4a_na_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58,
+          "layer": "fg"
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.175,
+            0.7,
+            0.455,
+            0.805
+          ],
+          "at": 23.93,
+          "dur": 0.52,
+          "end": 33.36,
+          "color": [
+            250,
+            200,
+            65
+          ],
+          "opacity": 0.3
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.14,
+          "vignette": 0.14,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s4b_can_ngon_tay_chuyen_coc_20tr",
+      "image": "assets/s4b.jpg",
+      "start": 33.51,
+      "end": 40.01,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cắt góc cận tay & ánh mắt: 1.15s nhịp câm heartbeat ngón tay Na lơ lửng trên nút Chuyển 20tr → cân rủi ro chốt 'hợp lý, chuyển!' → detail_reveal màn hình bấm chuyển thành công + chromatic_pulse + shakes nhẹ + Living-Char Na",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.5,
+            0.52
+          ],
+          [
+            0.48,
+            0.55
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s4b_reveal.jpg",
+          "at": 38.91,
+          "dur": 0.26
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s4b_na_blink.jpg",
+          "region": [
+            0.44,
+            0.272,
+            0.73,
+            0.338
+          ],
+          "feather": 0.008,
+          "times": [
+            34.36,
+            37.06
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_na",
+          "line_ids": [
+            "l4c"
+          ],
+          "region": [
+            0.525,
+            0.365,
+            0.67,
+            0.428
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s4b.jpg",
+          "mid_image": "assets/s4b_na_mouth_mid.jpg",
+          "open_image": "assets/s4b_na_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 38.91,
+          "dur": 0.28,
+          "shift_px": 6,
+          "zoom_blur": 0.016
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.18,
+          "vignette": 0.16,
+          "grain": 0.006
+        }
+      ],
+      "shakes": [
+        {
+          "at": 38.91,
+          "amp": 10
+        }
+      ],
+      "transition_in": {
+        "type": "zoom_punch",
+        "dur": 0.26
+      }
+    },
+    {
+      "id": "s5_split_phot_qua_sai_noi_dung_chan_sach",
+      "image": "assets/s5_bot.jpg",
+      "start": 40.01,
+      "end": 50.04,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Level 3 split_screen trên–dưới: Panel trên Na phớt gọn bài cũ 'sai nội dung', bấm gọi video → detail_reveal cả Khách lẫn Kho đồng loạt Đã chặn + Living-Char Na ↔ Panel dưới phòng tối đôi tay tắt 2 máy bên đồ thị từ khóa & dấu tích xanh +20tr",
+      "split_screen": {
+        "layout": "horizontal",
+        "ratio": 0.5,
+        "divider_width": 6,
+        "inactive_dim": 0.14,
+        "slide_in_dur": 0.26,
+        "panels": [
+          {
+            "image": "assets/s5_top.jpg",
+            "speaker": "be_na",
+            "line_ids": [
+              "l5b",
+              "l5c"
+            ],
+            "label": "",
+            "label_rgb": [
+              220,
+              235,
+              255
+            ],
+            "waveform": false,
+            "crop_x": 0.5,
+            "crop_y": 0.45,
+            "motion": {
+              "preset": "slow_pull_out",
+              "scale": [
+                1.04,
+                1.0
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.46
+                ],
+                [
+                  0.5,
+                  0.5
+                ]
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "detail_reveal",
+                "image": "assets/s5_top_reveal.jpg",
+                "at": 46.64,
+                "dur": 0.26
+              },
+              {
+                "type": "eye_blink",
+                "image": "assets/s5_top_na_blink.jpg",
+                "region": [
+                  0.41,
+                  0.315,
+                  0.605,
+                  0.392
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "times": [
+                  41.26,
+                  44.16,
+                  47.06
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "be_na",
+                "line_ids": [
+                  "l5b",
+                  "l5c"
+                ],
+                "region": [
+                  0.45,
+                  0.432,
+                  0.572,
+                  0.498
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "closed_image": "assets/s5_top.jpg",
+                "mid_image": "assets/s5_top_na_mouth_mid.jpg",
+                "open_image": "assets/s5_top_na_mouth_open.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.58
+              }
+            ]
+          },
+          {
+            "image": "assets/s5_bot.jpg",
+            "speaker": "ke_ngot_ngao_nu",
+            "line_ids": [
+              "l5a"
+            ],
+            "label": "",
+            "label_rgb": [
+              255,
+              130,
+              130
+            ],
+            "waveform": true,
+            "crop_x": 0.5,
+            "crop_y": 0.5,
+            "motion": {
+              "preset": "slow_push_in",
+              "scale": [
+                1.02,
+                1.07
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.48
+                ]
+              ]
+            },
+            "detail_fx": []
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "chromatic_pulse",
+          "at": 46.64,
+          "dur": 0.28,
+          "shift_px": 6,
+          "zoom_blur": 0.015
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.32,
+            0.535,
+            0.835,
+            0.765
+          ],
+          "at": 40.56,
+          "dur": 0.48,
+          "end": 49.89,
+          "style": "circle",
+          "color": [
+            24,
+            196,
+            142
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s6_anh_ba_boc_luoi_thuat_toan",
+      "image": "assets/s6.jpg",
+      "start": 50.04,
+      "end": 58.4,
+      "beat_type": "information",
+      "motion_level": "C",
+      "motion_intent": "Văn phòng sáng: Na hỏi sao kho tự tìm lại cùng ruột với khách ↔ Anh Ba chỉ thẳng màn hình lịch sử tìm kiếm nối bài quảng cáo vạch trần bẫy gài mã hiếm + thúc báo công an + detail_reveal + highlighter_sweep + 4-state Anh Ba #2 + Na",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.04,
+          1.06
+        ],
+        "focus": [
+          [
+            0.48,
+            0.48
+          ],
+          [
+            0.52,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s6_reveal.jpg",
+          "at": 54.06,
+          "dur": 0.32
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_na_blink.jpg",
+          "region": [
+            0.27,
+            0.41,
+            0.402,
+            0.458
+          ],
+          "feather": 0.008,
+          "times": [
+            51.04,
+            53.94,
+            56.84
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "be_na",
+          "line_ids": [
+            "l6a"
+          ],
+          "region": [
+            0.3,
+            0.455,
+            0.386,
+            0.498
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6_na_mouth_closed.jpg",
+          "mid_image": "assets/s6.jpg",
+          "open_image": "assets/s6_na_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_anhba_blink.jpg",
+          "region": [
+            0.615,
+            0.385,
+            0.755,
+            0.432
+          ],
+          "feather": 0.008,
+          "times": [
+            51.79,
+            54.69,
+            57.59
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l6b"
+          ],
+          "region": [
+            0.638,
+            0.433,
+            0.732,
+            0.476
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6.jpg",
+          "mid_image": "assets/s6_anhba_mouth_mid.jpg",
+          "open_image": "assets/s6_anhba_mouth_open.jpg",
+          "round_image": "assets/s6_anhba_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.62
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.39,
+            0.805,
+            0.665,
+            0.885
+          ],
+          "at": 54.41,
+          "dur": 0.5,
+          "end": 58.25,
+          "color": [
+            238,
+            65,
+            65
+          ],
+          "opacity": 0.34
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.14,
+          "vignette": 0.12,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s7_boc_tran_luoi_thuat_toan",
+      "image": "assets/s7.jpg",
+      "start": 58.4,
+      "end": 65.04,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Đồ họa bóc trần 1 câu duy nhất: kính lúp đỏ soi chuỗi Mã hiếm → Lịch sử tìm kiếm → Quảng cáo kho giả → Bẫy cọc đầu vs khiên xanh ngọc gọi video & tiền nổi mới cọc + detail_reveal + red_circle_draw + highlighter_sweep + ambient_particles",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s7_reveal.jpg",
+          "at": 60.16,
+          "dur": 0.42
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.16,
+            0.095,
+            0.84,
+            0.665
+          ],
+          "at": 60.42,
+          "dur": 0.5,
+          "end": 64.89,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.08,
+            0.678,
+            0.92,
+            0.704
+          ],
+          "at": 61.98,
+          "dur": 0.48,
+          "end": 64.89,
+          "color": [
+            45,
+            220,
+            150
+          ],
+          "opacity": 0.42
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.28
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.22,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "glitch",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s8_red_flags_card",
+      "image": "assets/s8.jpg",
+      "start": 65.04,
+      "end": 70.04,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Nền sáng dịu văn phòng ban ngày hiển thị Thẻ NHỚ KỸ (5.0s, không thoại, không rung)",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s9_coda_anh_it_list_b2b_co_lanh",
+      "image": "assets/s9_coda.jpg",
+      "start": 70.04,
+      "end": 77.46,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Kết mở Vũ trụ (phân mảng canon Cô Lành = Kinh doanh & Kỹ thuật): Anh IT hoodie xám đậm (ẩn mặt) trước màn hình danh sách hàng loạt đầu mối kinh doanh B2B dính cọc đầu + animated_counter +420.000.000đ → detail_reveal ~1.8s câm thoại Cô Lành (~50t, búi tóc thấp, vest than, khẽ gập kính lão gọng mảnh) nhẹ nhàng phớt qua sau lưng Anh IT mỉm cười rất khẽ + screen_glow xanh ngọc #18C48E",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.06,
+          1.01
+        ],
+        "focus": [
+          [
+            0.54,
+            0.5
+          ],
+          [
+            0.48,
+            0.44
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s9_coda_reveal.jpg",
+          "at": 75.31,
+          "dur": 0.65
+        },
+        {
+          "type": "animated_counter",
+          "start": 70.39,
+          "end": 77.31,
+          "from_val": 20000000,
+          "to_val": 420000000,
+          "count_dur": 3.4,
+          "fmt": "vnd",
+          "style": "safe",
+          "prefix": "+",
+          "suffix": "",
+          "label": "CHIẾN DỊCH CỌC ĐẦU · 18 ĐẦU MỐI",
+          "pos": [
+            0.64,
+            0.215
+          ],
+          "easing": "ease_out"
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.5,
+            0.58
+          ],
+          "radius": [
+            0.28,
+            0.18
+          ],
+          "color": [
+            24,
+            196,
+            142
+          ],
+          "intensity": 0.3,
+          "mode": "pulse",
+          "start": 70.29,
+          "end": 77.36,
+          "fade": 0.25
+        },
+        {
+          "type": "ambient_particles",
+          "count": 16,
+          "opacity": 0.24
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.24,
+          "vignette": 0.22,
+          "grain": 0.007
+        }
+      ],
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.38
+      }
+    },
+    {
+      "id": "s10_black_disclaimer",
+      "image": "assets/s10_black.jpg",
+      "start": 77.46,
+      "end": 80.06,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cắt đen đột ngột sau cú phớt qua câm thoại của Cô Lành hiển thị bảng LƯU Ý hư cấu hóa cuối video",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "cut",
+        "dur": 0.0
+      }
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1a",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "speaker_label": "Na – Business Girl làm cung ứng trung gian (~26 tuổi)",
+      "start": 0.32,
+      "window": 6.06,
+      "text": "Mất hai chục triệu! Em làm cung ứng mấy năm, thấy mùi dừng liền vẫn dính!",
+      "style": "Giọng nữ trẻ miền Nam Sài Gòn 26 tuổi, sắc sảo, rõ chữ, tự tin kiểu dân kinh doanh hiện đại; lúc này đang bàng hoàng, ấm ức và bất ngờ vì mình vốn rất cẩn thận mà vẫn dính bẫy."
+    },
+    {
+      "id": "l1b",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "ANH BA",
+      "speaker_label": "Anh Ba – anh đồng nghiệp/người nhà kỹ tính (35 tuổi)",
+      "start": 6.43,
+      "window": 2.9,
+      "text": "Kho hàng tự em tìm mà cũng dính hả?",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, trầm chắc, điềm đạm rõ chữ; ngạc nhiên nhíu mày hỏi vặn lại em gái."
+    },
+    {
+      "id": "l2",
+      "speaker": "ke_gia_danh",
+      "af": "phone",
+      "label_short": "KHÁCH ĐẶT",
+      "speaker_label": "Khách đặt hàng B2B giả (ẩn mặt)",
+      "start": 9.72,
+      "window": 5.31,
+      "text": "Cần trăm máy đúng hiệu, chuẩn xuất xứ, tự chọn kho, lời bốn chục triệu!",
+      "style": "Giọng nam miền Nam Sài Gòn 38 tuổi, lịch sự, đĩnh đạc, gọn gàng và đầy vẻ chuyên nghiệp như quản lý mua hàng doanh nghiệp; nhấn tự nhiên vào câu tự chọn kho để tạo cảm giác cực kỳ sòng phẳng."
+    },
+    {
+      "id": "l3a",
+      "speaker": "chi_tu",
+      "af": "default",
+      "label_short": "CHỊ TƯ",
+      "speaker_label": "Chị Tư – đồng nghiệp ngồi ăn trưa & làm cùng (34 tuổi)",
+      "start": 15.38,
+      "window": 1.82,
+      "text": "Tra mạng ra mã đó chưa Na?",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, ấm áp rõ chữ, tự nhiên đời thường khi đang ngồi ăn cơm trưa hỏi thăm đồng nghiệp."
+    },
+    {
+      "id": "l3b",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "start": 17.25,
+      "window": 5.76,
+      "text": "Không có… ơ, ăn xong lướt mạng hiện quảng cáo đúng y mã luôn!",
+      "style": "Giọng nữ miền Nam Sài Gòn 26 tuổi, giữ cố định đúng âm sắc trong sáng sắc sảo như câu đầu; đầu câu hơi thở dài rồi chợt reo lên mừng rỡ bất ngờ khi thấy bài quảng cáo hiện ra."
+    },
+    {
+      "id": "l4a",
+      "speaker": "chi_tu",
+      "af": "default",
+      "label_short": "CHỊ TƯ",
+      "start": 23.38,
+      "window": 4.66,
+      "text": "Ảnh lệnh hai trăm triệu chưa nổi, cọc hai chục triệu có chắc không?",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 34 tuổi, giữ cố định âm sắc ấm rõ như câu trước; giọng thận trọng, nghi ngại nhắc nhở đồng nghiệp trước khi bấm chuyển tiền."
+    },
+    {
+      "id": "l4b",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "start": 28.09,
+      "window": 5.37,
+      "text": "Kho hàng tự em tìm! Mấy đơn trước toàn ứng trước, chiều tiền về!",
+      "style": "Giọng nữ miền Nam Sài Gòn 26 tuổi, giữ cố định đúng âm sắc sắc sảo; điềm tĩnh, tự tin phân tích bằng kinh nghiệm thực chiến lâu năm, không hề vội vàng hấp tấp."
+    },
+    {
+      "id": "l4c",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "start": 34.66,
+      "window": 5.3,
+      "text": "Cọc mười phần trăm lời bốn chục… hợp lý, chuyển!",
+      "style": "Giọng nữ miền Nam Sài Gòn 26 tuổi, giữ cố định đúng âm sắc sắc sảo; chậm lại nửa nhịp như đang cân nhắc kỹ lưỡng lần cuối rồi chốt dứt khoát bản lĩnh dân làm ăn."
+    },
+    {
+      "id": "l5a",
+      "speaker": "ke_ngot_ngao_nu",
+      "af": "phone",
+      "label_short": "KHO HÀNG",
+      "speaker_label": "Nhân viên kho hàng giả (ẩn mặt)",
+      "start": 40.33,
+      "window": 2.71,
+      "text": "Em cọc sai nội dung, bù thêm bốn chục mới hoàn!",
+      "style": "Giọng nữ miền Nam Sài Gòn 30 tuổi, ngọt gọn chuyên nghiệp nhưng gấp gáp hối thúc qua điện thoại."
+    },
+    {
+      "id": "l5b",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "start": 43.09,
+      "window": 2.65,
+      "text": "Bài cũ rồi! Gọi video coi kho!",
+      "style": "Giọng nữ miền Nam Sài Gòn 26 tuổi, giữ cố định đúng âm sắc sắc sảo; đổi giọng lạnh tanh, tỉnh táo và dứt khoát cắt ngang mánh cũ của kẻ gian."
+    },
+    {
+      "id": "l5c",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "start": 46.78,
+      "window": 3.21,
+      "text": "Ủa… chặn sạch cả hai luôn?!",
+      "style": "Giọng nữ miền Nam Sài Gòn 26 tuổi, giữ cố định đúng âm sắc sắc sảo; khựng lại sững sờ hụt hẫng khi thấy cả hai đầu dây đồng loạt chặn liên lạc."
+    },
+    {
+      "id": "l6a",
+      "speaker": "be_na",
+      "af": "default",
+      "label_short": "NA",
+      "start": 50.36,
+      "window": 3.35,
+      "text": "Kho hàng tự em tìm mà, sao cùng ruột với khách?!",
+      "style": "Giọng nữ miền Nam Sài Gòn 26 tuổi, giữ cố định đúng âm sắc sắc sảo; vẫn còn hoang mang không hiểu nổi vì sao hai bên tách biệt lại thông đồng."
+    },
+    {
+      "id": "l6b",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "ANH BA",
+      "start": 53.76,
+      "window": 4.59,
+      "text": "Nó gài mã hiếm, thả quảng cáo theo đúng lịch sử em tìm! Báo công an ngay!",
+      "style": "Giọng nam miền Nam Sài Gòn 35 tuổi, giữ cố định đúng âm sắc trầm chắc; giải thích sắc bén rành mạch và dứt khoát giục báo công an ngay."
+    },
+    {
+      "id": "l7",
+      "speaker": "nguoi_boc_tran",
+      "af": "default",
+      "label_short": "BÓC TRẦN",
+      "start": 58.74,
+      "window": 6.25,
+      "text": "Quảng cáo hiện đúng mã hiếm vừa tìm có thể là bẫy: tiền chưa nổi đừng cọc!",
+      "style": "Giọng nam trung niên miền Nam Sài Gòn 40 tuổi, phát âm chuẩn phương ngữ miền Nam, trầm tĩnh, sắc bén và đáng tin như người anh lớn nhắc nhở người nhà; nhấn rõ quảng cáo đúng mã hiếm có thể là lưới và tiền chưa nổi đừng cọc."
+    },
+    {
+      "id": "l8",
+      "speaker": "ke_ngot_ngao_nam",
+      "af": "default",
+      "label_short": "IT PHÒNG TỐI",
+      "speaker_label": "Chuyên gia IT–AI phòng tối (EP08/EP20/EP24 · hoodie xám đậm)",
+      "start": 70.42,
+      "window": 6.89,
+      "text": "Dân sành đâu chuyển lần hai… rải trăm mối ăn chắc cọc đầu là đủ!",
+      "style": "Giọng nam miền Nam Sài Gòn 28 tuổi, giữ cố định âm sắc trầm mượt, điềm tĩnh, tỉnh rụi và lạnh tính của tay kỹ thuật IT trong phòng tối; buông giọng thản nhiên đầy toan tính."
+    }
+  ],
+  "chat_bubbles": [],
+  "notifications": [],
+  "callouts": [],
+  "red_flags": {
+    "start": 65.04,
+    "end": 70.04,
+    "stagger_sec": 0.36,
+    "title": "NHỚ KỸ",
+    "items": [
+      "Khách ép mã hàng hiếm, chuẩn xuất xứ lạ rồi để bạn tự tìm — quảng cáo hiện đúng mã vừa tra có thể là lưới gài sẵn",
+      "Không tin ảnh chụp lệnh chuyển khoản doanh nghiệp hẹn chiều nổi — chỉ tin số dư đã vào tài khoản ngân hàng của mình",
+      "Kho mới lần đầu giao dịch dù hồ sơ đẹp vẫn phải gọi video quay kho trực tiếp và kiểm tra tên tài khoản doanh nghiệp trước khi cọc"
+    ],
+    "action": "Nguyên tắc cung ứng an toàn: tiền chưa nổi tài khoản thì không ứng cọc cho kho lạ! Lỡ chuyển gặp dấu hiệu đòi bù sai nội dung hoặc bị chặn: dừng ngay, lưu toàn bộ tin nhắn, biên lai và số tài khoản trình báo cơ quan công an gần nhất!"
+  },
+  "disclaimer": {
+    "start": 77.46,
+    "end": 80.06,
+    "header": "LƯU Ý",
+    "lines": [
+      "Tình huống được dựng lại để cảnh báo thủ đoạn đặt hàng mã hiếm kết hợp quảng cáo bám lịch sử tìm kiếm.",
+      "Nhân vật, tên, số liệu đều là hư cấu.",
+      "Không phản ánh hay cáo buộc cá nhân, tổ chức cụ thể."
+    ]
+  },
+  "audio": {
+    "duck_ambience_db": -6.0,
+    "ambience": [
+      {
+        "preset": "office",
+        "start": 0.0,
+        "end": 15.08,
+        "gain_db": -8.0
+      },
+      {
+        "preset": "crowd",
+        "start": 15.08,
+        "end": 23.06,
+        "gain_db": -10.5
+      },
+      {
+        "preset": "office",
+        "start": 23.06,
+        "end": 70.04,
+        "gain_db": -8.0
+      },
+      {
+        "preset": "night_room",
+        "start": 70.04,
+        "end": 77.46,
+        "gain_db": -8.0
+      }
+    ],
+    "foley": [
+      {
+        "preset": "bank_ting",
+        "at": 0.3,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "low_accent",
+        "at": 0.42,
+        "dur": 0.78,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "marker_draw",
+        "at": 0.97,
+        "dur": 0.44,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "phone_ring",
+        "at": 9.43,
+        "dur": 0.85,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "click",
+        "at": 9.68,
+        "gain_db": -0.2
+      },
+      {
+        "preset": "notification",
+        "at": 18.69,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "low_accent",
+        "at": 18.77,
+        "dur": 0.72,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "marker_draw",
+        "at": 19.05,
+        "dur": 0.44,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "marker_draw",
+        "at": 23.93,
+        "dur": 0.48,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "heartbeat",
+        "at": 33.63,
+        "dur": 1.05,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "click",
+        "at": 38.85,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "bank_ting",
+        "at": 38.91,
+        "gain_db": 0.9
+      },
+      {
+        "preset": "impact",
+        "at": 38.97,
+        "dur": 0.65,
+        "gain_db": 0.7
+      },
+      {
+        "preset": "notification",
+        "at": 40.21,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "phone_ring",
+        "at": 45.76,
+        "dur": 0.85,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "call_end",
+        "at": 46.56,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "low_accent",
+        "at": 46.64,
+        "dur": 0.75,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "click",
+        "at": 54.06,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "marker_draw",
+        "at": 54.41,
+        "dur": 0.48,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "glitch",
+        "at": 58.45,
+        "dur": 0.34,
+        "gain_db": 0.8
+      },
+      {
+        "preset": "low_accent",
+        "at": 60.16,
+        "dur": 0.8,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "marker_draw",
+        "at": 60.42,
+        "dur": 0.46,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "marker_draw",
+        "at": 61.98,
+        "dur": 0.46,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "keyboard",
+        "at": 70.24,
+        "dur": 0.65,
+        "gain_db": -0.4
+      },
+      {
+        "preset": "counter_tick",
+        "at": 70.49,
+        "dur": 2.4,
+        "gain_db": -2.5
+      },
+      {
+        "preset": "low_accent",
+        "at": 75.31,
+        "dur": 0.9,
+        "gain_db": 0.6
+      }
+    ],
+    "bgm": [
+      {
+        "preset": "suspense_pulse",
+        "start": 0.0,
+        "end": 9.38,
+        "gain_db": -0.8
+      },
+      {
+        "preset": "investigative_story",
+        "start": 9.38,
+        "end": 23.06,
+        "gain_db": -1.5
+      },
+      {
+        "preset": "suspense_pulse",
+        "start": 23.06,
+        "end": 33.51,
+        "gain_db": -0.7
+      },
+      {
+        "preset": "action_climax",
+        "start": 33.51,
+        "end": 50.04,
+        "gain_db": -0.8
+      },
+      {
+        "preset": "investigative_story",
+        "start": 50.04,
+        "end": 58.4,
+        "gain_db": -1.2
+      },
+      {
+        "preset": "tension_drone",
+        "start": 58.4,
+        "end": 65.04,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "warm_outro",
+        "start": 65.04,
+        "end": 70.04,
+        "gain_db": -0.2
+      },
+      {
+        "preset": "tension_drone",
+        "start": 70.04,
+        "end": 77.46,
+        "gain_db": 0.4
+      }
+    ],
+    "duck_extra": []
+  },
+  "forbidden_terms": [],
+  "publish": {
+    "titles": [
+      "Bay 20 triệu dù thấy mùi dừng liền: Bẫy mã hiếm & quảng cáo gài! #shorts #tèocảnhgiác",
+      "Tự tìm thấy kho qua quảng cáo vẫn mất 20 triệu cọc đầu! #shorts #cảnhgiác",
+      "Dân cung ứng lão luyện vẫn sập bẫy: Coi chừng quảng cáo đúng mã vừa tìm! #shorts"
+    ],
+    "description": "Làm cung ứng trung gian nhiều năm, thấy kho báo 'sai nội dung chuyển bù' liền tỉnh táo dừng ngay không chuyển thêm đồng nào — vì sao cô gái vẫn mất trắng 20 triệu tiền cọc đầu tiên?\n\nTrong tình huống cảnh giác đời thực này, Na nhận đơn đặt hộ 100 máy lọc không khí đòi đúng mã hiệu và chuẩn xuất xứ hiếm, nhưng khách cố tình bảo 'tự chọn kho' để hạ sạch phòng vệ. Tra mạng cả buổi không thấy, ăn cơm trưa xong lướt mạng xã hội lại thấy bài quảng cáo kho hàng hiện đúng y mã hiếm đó. Tin chắc kho do mình tự tìm độc lập, cộng với hồ sơ kho chỉn chu và thói quen nhiều đơn doanh nghiệp cũ toàn ứng cọc 10% trước chiều tiền công ty nổi, Na đắn đo rồi vẫn bấm chuyển 20 triệu. Tới khi thấy bài cũ 'sai nội dung' liền gọi video kiểm tra kho thì cả khách lẫn kho chặn sạch liên lạc — hóa ra kẻ gian đã gài mã hiếm và thả quảng cáo theo đúng lịch sử tìm kiếm để ăn chắc cú cọc đầu trên hàng loạt đầu mối kinh doanh.\n\n🔎 3 nguyên tắc vàng cho dân kinh doanh, cung ứng & chủ shop:\n- Gặp khách ép mã hàng hiếm, chuẩn xuất xứ lạ rồi để bạn tự tìm nguồn: cảnh giác khi mạng xã hội đột nhiên hiện quảng cáo đúng y mã vừa tra.\n- Không tin ảnh chụp lệnh chuyển khoản doanh nghiệp hẹn chiều mới nổi — chỉ tin số dư đã vào thực tế trong tài khoản ngân hàng của mình.\n- Kho mới lần đầu giao dịch dù trang nhiều tương tác và có ảnh giấy tờ vẫn bắt buộc gọi video quay kho trực tiếp, kiểm tra kênh chính thức và tên tài khoản doanh nghiệp trước khi chuyển cọc đồng đầu tiên.\n\n👉 Chia sẻ ngay cho bạn bè làm kinh doanh, bán hàng và cung ứng để tránh cú cọc đầu đau điếng! Khi bình luận, vui lòng không đăng tên thật, tên công ty/ngân hàng, số điện thoại hay số tài khoản; tuyệt đối không tin các dịch vụ 'hỗ trợ lấy lại tiền'.",
+    "pinned_comment": "📌 Nhiều người làm kinh doanh rất tỉnh, gặp bài 'sai nội dung chuyển bù' là dừng ngay — nhưng đường dây lừa đảo B2B hiện nay chỉ cần rải trăm mối để ăn chắc cú cọc đầu 10%!\n1️⃣ Đừng tin tuyệt đối vào 'kho tự mình thấy qua quảng cáo' ngay sau khi tra mã hàng hiếm.\n2️⃣ Tiền chưa nổi thực tế trong ứng dụng ngân hàng của mình thì tuyệt đối không ứng tiền túi cọc giữ hàng cho kho lạ.\n3️⃣ Luôn gọi video quay kho trực tiếp, kiểm tra kênh chính thức và tên tài khoản công ty trước khi chuyển đồng đầu tiên; nếu đã lỡ chuyển thì dừng ngay, lưu toàn bộ tin nhắn, biên lai, số tài khoản trình báo cơ quan công an gần nhất!\n(Lưu ý: không bình luận tên thật, tên công ty/ngân hàng, SĐT hay STK; cảnh giác mọi lời mời 'hỗ trợ lấy lại tiền' nhé!)",
+    "hashtags": [
+      "#shorts",
+      "#tèocảnhgiác",
+      "#canhgiac"
+    ],
+    "tags": [
+      "bẫy đặt hàng hộ B2B",
+      "lừa đảo quảng cáo theo lịch sử tìm kiếm",
+      "lừa đảo cọc đầu nhà cung cấp",
+      "ảnh lệnh chuyển khoản công ty giả",
+      "kinh nghiệm cung ứng trung gian",
+      "tèo cảnh giác",
+      "vạn chuyện",
+      "shorts"
+    ],
+    "category": "Education (Giáo dục)",
+    "playlist": "Tèo Cảnh Giác – Kỹ Năng Cảnh Giác & An Toàn Đời Thực",
+    "thumbnail_sec": 39.03
+  }
+}
