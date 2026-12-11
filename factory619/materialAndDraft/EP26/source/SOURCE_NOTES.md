@@ -1,0 +1,13 @@
+# SOURCE NOTES – EP26 (`BayAoTrangSapCa` · Tèo Cảnh Giác)
+
+## 1. Chất liệu thực tế & Góc chuyển hóa hư cấu 100%
+- **Xu hướng cảnh báo thực tế (2026):** Công an nhiều địa phương liên tục cảnh báo thủ đoạn lợi dụng giai đoạn tiểu thương, hộ kinh doanh truyền thống lúng túng với quy định kê khai thuế, hóa đơn điện tử và cập nhật tài khoản ngân hàng để dụ cài ứng dụng giả mạo chiếm quyền điều khiển điện thoại từ xa.
+- **Tình huống đời thực từ phản hồi cộng đồng / gia đình tiểu thương:** Nhiều tiểu thương bán hàng ngoài chợ truyền thống (như ba mẹ bán cá ngoài chợ) gặp người ăn mặc lịch sự kiểu nhân viên văn phòng (áo sơ mi trắng đóng thùng, đeo thẻ) tiếp cận tận sạp, đề nghị "làm hết thủ tục thuế và tài khoản giùm để yên tâm buôn bán". Vì sợ sai luật, không rành công nghệ, tay đang bận bán hàng nên tiểu thương đưa thẳng điện thoại đã mở khóa cho người lạ cầm bấm từ A–Z, tối về mới kể cho con cái nghe.
+- **Chuyển hóa hư cấu hóa 100%:** Không nhắc tên chợ thật, địa phương thật, vụ án thật, tên cơ quan cụ thể hay ứng dụng/ngân hàng thật; tập trung hoàn toàn vào **4 lớp tâm lý đời thực** (*sợ luật pháp · mù công nghệ · hiệu ứng áo trắng đóng thùng đeo thẻ · lời hứa làm xong bán bình thường*) và **bài học ứng phó phút vàng cho con cái** (*tài khoản trống & chưa qua đêm vẫn cực nguy hiểm → ngắt mạng kiểm tra app mới + quyền Trợ năng ngay → dùng máy sạch khóa thẻ, không đăng nhập trên máy nghi nhiễm → đặt lại gốc máy*).
+
+## 2. Đối chiếu Bộ lọc `4+2` & Chống trùng lặp (`VIGILANCE_LIBRARY_MAP.md`)
+- **Không trùng `EP18` (Short):** `EP18` là dân văn phòng tự tìm dịch vụ thuế trên mạng rồi dính domino quét QR đồng nghiệp; `EP26` là tấn công vật lý trực tiếp ngoài chợ (*Offline-to-Malware*), giao hẳn điện thoại mở khóa cho người lạ cầm bấm.
+- **Không trùng `EP19` (Short):** `EP19` là gọi từ xa giả giao hàng 107k dụ tự bật chia sẻ màn hình; `EP26` là tiếp cận trực tiếp tận sạp cá đánh vào nỗi sợ luật pháp + áo trắng đóng thùng.
+- **Không trùng `EP05` (Phim dài):** `EP05` là nạn nhân cầm máy của kẻ gian bị quay lén 6s mặt sống; `EP26` là tiểu thương giao máy của chính mình cho người lạ cầm bấm cài quyền điều khiển.
+- **Lấp khoảng trống Lớp 3 (`VIGILANCE_LIBRARY_MAP.md` Mục II.3):** Hướng dẫn trực quan phản xạ **15 phút vàng khi người thân lỡ đưa máy cho người lạ bấm cài ứng dụng** (ngắt mạng, kiểm tra app mới & quyền Trợ năng, tuyệt đối dùng máy sạch gọi khóa ngân hàng rồi đặt lại máy).
+- **Bảo vệ Canon nhân vật:** Không dùng `Cô Tư` (giữ nguyên tuyến ẩn chủ sạp chợ ở `Short EP15` & `Long EP15`); sử dụng cặp tiểu thương bán cá **`Ba` (`Algenib`) – `Mẹ` (`Gacrux`)** và con trai **`Anh Ba` (`Orus`)**, tập độc lập 100%.
