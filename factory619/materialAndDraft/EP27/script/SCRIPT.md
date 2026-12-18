@@ -1,0 +1,70 @@
+# KỊCH BẢN EP27 (V3 — LEVEL 3 FULL · TÈO CẢNH GIÁC · HÃNG GỌI XIN LỖI HOÀN TIỀN, SAO BAY SẠCH 45 TRIỆU? & KẾT MỞ CÔ LÀNH ↔ CHỊ HAI) (~78–82 GIÂY)
+
+- **Mã tập:** `EP27` (`BayThuHoiHoanTien`) · **Nhà máy:** `factory619` (`9:16` · `1080×1920` · `30fps`) · **Nhãn góc:** `TÈO CẢNH GIÁC` · **Chuẩn Motion:** `HRN-MOTION-L3.0` (`"motion_upgrade": "level3"` — Check 1 → 2 → 3 đầy đủ)
+- **Định hướng sáng tạo chốt cùng Chủ kênh (V3 — sau QA Staging đợt 1):**
+  1. **Đánh thẳng vào biến thể mua hàng online 2026 ("Gọi báo hàng lỗi mất an toàn, thu hồi hoàn tiền/bồi thường"):** Kẻ gian giả nhân viên hãng/sàn gọi ngay sau khi giao hàng thành công, **đọc trúng tên người mua, món hàng vừa nhận (máy sấy tóc) và đúng giờ giao**, nói chuyện cực kỳ lịch sự chuyên nghiệp (*"hãng xin lỗi máy sấy chiều qua lỗi dây nguồn, em làm phiếu hoàn tiền ạ"*).
+  2. **Tạo áp lực an toàn + hạ phòng vệ hoàn toàn (`s2`–`s4`):** Nghe sản phẩm lỗi dây nguồn mất an toàn, lại thấy đối phương chủ động **hoàn tiền chứ không đòi tiền** nên nạn nhân (`Chị Ba`) tin tưởng tuyệt đối, kết bạn bên bảo hành → bấm link/quét mã QR nhập tài khoản + OTP → phòng tối rút sạch `45 triệu` trong tích tắc.
+  3. **Bổ sung cao trào cảm xúc thật sự nặng ký của người bị hại (`s5a` → `s5b`):** Ngay sau cú đánh câm `1.90s` nổ 2 tiếng `bank_ting` trừ `-45.000.000đ` & bật dấu **Đã chặn** (`s5a`), cắt `zoom_punch` thẳng vào **Chị Ba tái mặt rưng rưng nước mắt, tay ôm ngực run rẩy** khóc thét mất 45 triệu tiền dành dụm cả năm; **Chị Tư** ngồi ngay bên cạnh hoảng hốt giữ tay bạn giục gọi **Anh Ba** khóa thẻ liền — vừa giải tỏa trọn vẹn sức nặng cảm xúc nạn nhân, vừa nối mạch tự nhiên sang `s6`!
+  4. **Phản xạ đời thực sắc gọn (`s6`):** Chị Ba tự mở **ứng dụng mua hàng chính thức** kiểm tra thấy đơn vẫn bình thường không hề có thu hồi; `Anh Ba` vừa gọi số mặt sau thẻ khóa tài khoản xong chốt gọn nguyên tắc (*hoàn tiền chỉ coi trong ứng dụng, lưu tin nhắn báo công an*).
+  5. **Kết mở Vũ trụ (`s9_coda` · Cô Lành ↔ Chị Hai):** Sau Thẻ `NHỚ KỸ`, cắt lạnh sang phòng tối đêm mưa ánh **xanh ngọc lục bảo `#18C48E`**: **Cô Lành (`Despina`)** hỏi thẳng **Chị Hai (`Kore`)** (14 từ chuẩn chốt) → `0.40s` tiếng mưa rơi → **Chị Hai** (100% bóng lưng mờ ảo không lộ mặt) buông 6 chữ lạnh băng *"Đó không phải việc của cô."* rồi cắt đen + `impact`!
+  6. **0 câu độc thoại · 8 nhân vật = 8 voice độc lập 100%:** `Orus` (Anh Ba) · `Sulafat` (Chị Ba — nhường độc quyền `Kore` cho Chị Hai) · `Zephyr` (Chị Tư) · `Aoede` (CSKH giả) · `Achird` (Kẻ phòng tối) · `Charon` (Người Bóc Trần) · `Despina` (Cô Lành) · `Kore` (Chị Hai). Tổng thoại **`184 / 185 từ`** (max `20 / 22 từ/câu`), sạch 100% `policy_wordlists.json`.
+
+---
+
+## 0. THẺ TẬP & KHUNG THƯ VIỆN CẢNH GIÁC *(theo `STRAT-VIGILANCE-LIB-V1`)*
+
+| Mục | Nội dung |
+| :--- | :--- |
+| **Góc quan sát (Format `A–F`)** | **`D/B` (Cập nhật biến thể mua hàng online 2026: giả nhân viên hãng/sàn đọc đúng đơn hàng thật, cực kỳ lịch sự xin lỗi hàng lỗi mất an toàn cần thu hồi hoàn tiền để kéo nạn nhân ra ngoài ứng dụng)** |
+| **Lớp 1 — Biến thể bổ sung (`VAR`)** | **`VAR-COM-06`:** Giả danh nhân viên sàn/hãng/vận chuyển gọi ngay sau khi đơn hàng giao thành công, đọc chính xác họ tên, sản phẩm vừa nhận và thời điểm giao nhận; viện cớ sản phẩm thuộc lô lỗi mất an toàn (lỗi dây nguồn) cần thu hồi gấp để hoàn tiền/bồi thường → mời kết bạn sang kênh nhắn tin bên ngoài gửi đường dẫn giả/mã QR lấy thông tin tài khoản, mã xác thực hoặc quyền thiết bị rồi rút sạch tiền trong tích tắc. |
+| **Lớp 2 — Điểm dễ mắc (`COND`)** | `COND-02` (đọc đúng tên, món hàng vừa nhận và đúng giờ giao + giọng lịch sự chuyên nghiệp như CSKH thật nên xóa sạch nghi ngờ) · `COND-05` (nghe báo lỗi dây nguồn mất an toàn cần thu hồi gấp) · `COND-09` (tâm lý *"họ hoàn tiền chứ đâu đòi tiền"* nên tự hạ phòng vệ khi ra kênh ngoài). |
+| **Lớp 3 — Ứng phó (`RESP`)** | `RESP-01` & `RESP-02` (tuyệt đối không rời ứng dụng mua hàng sang kênh ngoài để bấm link lạ, quét QR, cài app lạ, đọc mã OTP hay chuyển tiền trước nhận hoàn/bồi thường) · `RESP-03` (mở trực tiếp ứng dụng mua hàng hoặc liên hệ kênh CSKH chính thức kiểm tra trạng thái đơn) · `RESP-04` & `RESP-05` (nghi ngờ bị lừa: ngừng giao dịch ngay, gọi tổng đài chính thức in sau thẻ khóa tài khoản, lưu giữ tin nhắn, số điện thoại, lịch sử giao dịch trình báo cơ quan công an gần nhất). |
+| **1 câu neo ký ức (`Recall Anchor`)** | **"Đọc đúng đơn, lịch sự kéo ra ngoài lấy OTP: gặp gọi thu hồi, mở ứng dụng kiểm tra!"** |
+
+---
+
+## 1. BẢNG PHÂN CẢNH CHI TIẾT (11 KHUNG · 15 CÂU THOẠI · 184 TỪ · `A=2 · B=2 · C=7`)
+
+- **Chuỗi Motion Anti-Repetition (`0` chuỗi lặp `push_in ≥ 3`):** `slow_push_in` → `parallax_pan_right` (2.5D #1) → `pan_left` → `split_horizontal` → `slow_push_in` (`s5a` câm `film_burn`) → **`slow_pull_out` (`s5b` cao trào sụp đổ `zoom_punch`)** → `parallax_pull_out` (2.5D #2) → `pan_right` (`glitch`) → `static_hold` → `slow_push_in` (`coda`) → `static_hold`.
+- **Zero Camera-Gaze:** 100% nhân vật nhìn nhau hoặc nhìn điện thoại theo góc 3/4 tự nhiên, không nhìn thẳng ống kính.
+
+| Khung | Beat & Motion Level 3 | Diễn biến Hình ảnh (`9:16`) | Lời thoại chốt (`speaker` · voice) | Từ |
+| :--- | :---: | :--- | :--- | :---: |
+| **1. HOOK: HOÀN TIỀN MÁY SẤY, BAY 45 TRIỆU (`s1` · *Hiện tại*)** | `establishing`<br>**Lv C** (`slow_push_in` + `animated_counter: -45.000.000đ` + `red_circle_draw` + `screen_glow` đỏ + Living-Char Anh Ba & Chị Ba) | Phòng khách chiều tối ánh lạnh căng thẳng: **Chị Ba** tái mặt ôm điện thoại hắt ánh đỏ trừ sạch `45 triệu` bên máy sấy mới & vỏ hộp còn tem giấy mờ; **Anh Ba** sững người cầm máy xem hỏi gấp.<br>• **Hook (`0.25s` · `TÈO CẢNH GIÁC`):** `GỌI BÁO HÀNG LỖI HOÀN TIỀN` — `Hãng gọi xin lỗi hoàn tiền, sao bay 45 triệu?` | **l1a (`anh_ba` · `Orus`):** *"Trời ơi, mất bốn lăm triệu?! Em mua gì vậy?!"*<br>**l1b (`chi_hai` · `CHỊ BA` · `Sulafat`):** *"Đâu có mua! Hãng gọi thu hồi máy sấy lỗi… mất trắng!"* | 10<br>12 |
+| **2. HỒI TƯỞNG: CUỘC GỌI HÃNG CỰC UY TÍN (`s2`)** | `information`<br>**Lv B 2.5D #1** (`s2_bg/fg` + `pan_right` + `rack_focus` + `breathing` + `head_micro_tilt` + `phone_waveform` trên bàn + Living-Char 3-state Chị Tư & Chị Ba) | Hồi tưởng buổi chiều sáng ấm: **Chị Ba** & **Chị Tư** uống trà cạnh máy sấy mới & vỏ hộp còn tem vận đơn. Loa ngoài vang giọng nữ cực kỳ lịch sự xin lỗi máy sấy lỗi dây nguồn, làm phiếu hoàn tiền. Chị Tư ngạc nhiên → Chị Ba tin hoàn toàn. | **l2a (`ke_ngot_ngao_nu` · `Aoede` · `phone`):** *"Dạ chào chị Ba, hãng xin lỗi máy sấy chiều qua lỗi dây nguồn, em làm phiếu hoàn tiền ạ."*<br>**l2b (`chi_tu` · `Zephyr`):** *"Ủa, sao biết đúng tên, đúng món chiều qua?"*<br>**l2c (`chi_hai` · `CHỊ BA` · `Sulafat`):** *"Đúng giờ giao luôn! Họ hoàn tiền, đâu đòi tiền!"* | 20<br>9<br>10 |
+| **3. MƯỢT MÀ KÉO RA KÊNH BẢO HÀNH (`s3`)** | `suspicion`<br>**Lv C** (`pan_left` + `detail_reveal` 1.50s nhịp câm + `red_circle_draw` + `phone_waveform` trên cao + `screen_glow` + Living-Char Chị Ba) | Giọng nữ giữ nguyên vẻ nhã nhặn mời kết bạn bên bảo hành gửi mã thu hồi hoàn tiền về thẻ → **`s3_reveal` (nhịp câm `1.50s`):** cận màn hình bong bóng chat trung tính bật đường dẫn giả + khung mã QR viền đỏ. | **l3 (`ke_ngot_ngao_nu` · `Aoede` · `phone`):** *"Dạ chị kết bạn bên bảo hành, em gửi mã thu hồi hoàn tiền về thẻ ạ."* | 17 |
+| **4. SONG SONG: BẤM LINK NHẬP OTP ↔ PHÒNG TỐI RÚT SẠCH (`s4`)** | `climax`<br>**Lv C `split_screen`** (`horizontal` trên–dưới · `whip_pan_left` + **4-state Chị Ba #1** panel trên + `waveform` & `red_circle_draw` panel dưới) | **Panel trên (`s4_top`):** Chị Ba bấm link quét mã nhập tài khoản và mã xác thực.<br>**Panel dưới (`s4_bot`):** Phòng tối 100% ẩn mặt chỉ thấy đôi bàn tay gom đủ tài khoản & 6 chấm OTP rút sạch. | **l4a (`chi_hai` · `CHỊ BA` · `Sulafat`):** *"Gửi link, mã quét… nhập tài khoản, mã xác thực!"*<br>**l4b (`ke_ngot_ngao_nam` · `Achird`):** *"Đủ tài khoản với OTP rồi… rút sạch!"* | 10<br>8 |
+| **5a. CÚ NỔ CÂM: `-45 TRIỆU` & CHẶN SỐ (`s5a`)** | `climax`<br>**Lv C** (`film_burn` + **`1.90s` 0 thoại** + `slow_push_in` + `detail_reveal` + `animated_counter: -45.000.000đ` + `chromatic_pulse` + `shakes`) | Cận mặt bàn: điện thoại rung bần bật, 2 tiếng `bank_ting` nổ chát chúa trừ `-45.000.000đ`, `call_end` cắt rụp, màn hình bật dấu **Đã chặn** đỏ rực bên máy sấy & vỏ hộp. | *(Im lặng điện ảnh `1.90s` · `bank_ting` × 2 + `call_end`)* | 0 |
+| **5b. CAO TRÀO: PHẢN ỨNG SỤP ĐỔ CỦA CHỊ BA & CHỊ TƯ (`s5b`)** | `climax`<br>**Lv C** (`zoom_punch` + `slow_pull_out` + `screen_glow` đỏ + `chromatic_pulse` + `shakes` + `heartbeat` + Living-Char 3-state Chị Ba & Chị Tư) | **Cắt thẳng vào cảm xúc nạn nhân:** Phòng khách chìm bóng chiều lạnh, ánh đỏ màn hình **Đã chặn** hắt lên gương mặt tái nhợt **rưng rưng nước mắt** của **Chị Ba** — tay trái ôm chặt ngực, tay phải run rẩy nắm điện thoại khóc thét mất sạch 45 triệu tiền dành dụm cả năm; **Chị Tư** ngồi cạnh hoảng hốt giữ lấy tay bạn chỉ vào màn hình giục gọi anh Ba khóa thẻ liền! | **l4c (`chi_hai` · `CHỊ BA` · `Sulafat`):** *"Trời ơi! Trừ hết bốn lăm triệu!! Chặn số luôn… tiền dành dụm cả năm!"*<br>**l4d (`chi_tu` · `Zephyr`):** *"Nguy rồi! Gọi anh Ba khóa thẻ liền!"* | 15<br>8 |
+| **6. HIỆN TẠI: MỞ ỨNG DỤNG KIỂM CHỨNG & KHÓA THẺ (`s6`)** | `information`<br>**Lv B 2.5D #2** (`s6_bg/fg` + `slow_pull_out` + `rack_focus` + `breathing` + `head_micro_tilt` + **4-state Anh Ba #2** + 3-state Chị Ba + `detail_reveal` + `screen_glow` xanh ngọc) | Phòng khách bật đèn sáng rõ: **Chị Ba** mở thẳng **ứng dụng mua hàng chính thức** thấy đơn máy sấy vẫn hiện tích xanh bình thường không hề có thu hồi (`s6_reveal`) → **Anh Ba** vừa gọi số mặt sau thẻ khóa tài khoản xong, chốt dứt khoát lưu tin nhắn báo công an. | **l5a (`chi_hai` · `CHỊ BA` · `Sulafat`):** *"Mở ứng dụng coi… đơn bình thường, đâu có thu hồi!"*<br>**l5b (`anh_ba` · `Orus`):** *"Khóa thẻ rồi! Hoàn tiền chỉ coi trong ứng dụng, lưu tin nhắn báo công an!"* | 11<br>16 |
+| **7. BÓC TRẦN 1 CÂU (`s7`)** | `anomaly`<br>**Lv C** (`glitch` + `pan_right` + `detail_reveal` + `red_circle_draw` + `highlighter_sweep` + `ambient_particles` + `noir_evidence`) | Đồ họa điều tra nền xanh đêm (0 chữ/0 logo): kính lúp đỏ soi chuỗi đọc đúng đơn + lịch sự kéo ra ngoài lấy OTP vs khiên xanh ngọc mở ứng dụng kiểm tra. | **l6 (`nguoi_boc_tran` · `Charon`):** *"Đọc đúng đơn, lịch sự kéo ra ngoài lấy OTP: gặp gọi thu hồi, mở ứng dụng kiểm tra!"* | 19 |
+| **8. THẺ `NHỚ KỸ` (`s8`)** | `ending`<br>**Lv A** (`fade_black` + `static_hold`, `5.0s`, `warm_outro`) | Nền sáng dịu sáng hôm sau (Chị Ba xé bỏ tem vận đơn trên vỏ hộp, hai vợ chồng kiểm tra đơn trong ứng dụng) + Thẻ **`NHỚ KỸ`** (`5.0s`, không thoại). | *(Không thoại)* | 0 |
+| **9. KẾT MỞ VŨ TRỤ: CÔ LÀNH ↔ CHỊ HAI (`s9_coda`)** | `climax`<br>**Lv C** (`fade_black` cắt lạnh `warm_outro` → `tension_drone` + `slow_push_in` + `rain_layer` + `light_sweep` + `screen_glow` `#18C48E` + `noir_evidence` + Living-Char Cô Lành) | Phòng tối mưa đêm ánh xanh ngọc `#18C48E`: **Cô Lành** hỏi ý kiến thẳng về dòng tiền mùa mua sắm & đường rửa → `0.40s` tiếng mưa rơi → **bóng lưng mờ ảo 100% không lộ mặt của Chị Hai** chốt lạnh 6 chữ → cắt đen + `impact`! | **l7 (`co_hanh` · `CÔ LÀNH` · `Despina`):** *"Mùa mua sắm, dòng tiền nhánh này về dày. Chị chốt đường rửa chưa?"*<br>*(0.40s im lặng tiếng mưa rơi)*<br>**l8 (`chi_ba` · `CHỊ HAI` · `Kore`):** *"Đó không phải việc của cô."* | 14<br>6 |
+| **10. CẮT ĐEN & `LƯU Ý` (`s10`)** | `ending`<br>**Lv A** (`cut` + `static_hold`, `2.7s`) | Khung đen sâu `#080A0E` + Bảng **`LƯU Ý`** hư cấu hóa đầy đủ (`2.7s`, không thoại). | *(Không thoại)* | 0 |
+
+---
+
+## 2. LỜI THOẠI CHỐT V3 (15 CÂU · 185 TỪ ≤ 185 · MAX 20 TỪ/CÂU ≤ 22 · 8 VOICE ĐỘC LẬP 100%)
+
+1. **`l1a` (`anh_ba` · `ANH BA` · `Orus` · 10 từ):** *"Trời ơi, mất bốn lăm triệu?! Em mua gì vậy?!"*
+2. **`l1b` (`chi_hai` · `CHỊ BA` · `Sulafat` · 12 từ):** *"Đâu có mua! Hãng gọi thu hồi máy sấy lỗi… mất trắng!"*
+3. **`l2a` (`ke_ngot_ngao_nu` · `CSKH GIẢ` · `Aoede` · `af: "phone"` · 20 từ):** *"Dạ chào chị Ba, hãng xin lỗi máy sấy chiều qua lỗi dây nguồn, em làm phiếu hoàn tiền ạ."*
+4. **`l2b` (`chi_tu` · `CHỊ TƯ` · `Zephyr` · 9 từ):** *"Ủa, sao biết đúng tên, đúng món chiều qua?"*
+5. **`l2c` (`chi_hai` · `CHỊ BA` · `Sulafat` · 10 từ):** *"Đúng giờ giao luôn! Họ hoàn tiền, đâu đòi tiền!"*
+6. **`l3` (`ke_ngot_ngao_nu` · `CSKH GIẢ` · `Aoede` · `af: "phone"` · 17 từ):** *"Dạ chị kết bạn bên bảo hành, em gửi mã thu hồi hoàn tiền về thẻ ạ."*
+7. **`l4a` (`chi_hai` · `CHỊ BA` · `Sulafat` · 10 từ):** *"Gửi link, mã quét… nhập tài khoản, mã xác thực!"*
+8. **`l4b` (`ke_ngot_ngao_nam` · `PHÒNG TỐI` · `Achird` · 8 từ):** *"Đủ tài khoản với OTP rồi… rút sạch!"*
+9. **`l4c` (`chi_hai` · `CHỊ BA` · `Sulafat` · 15 từ):** *"Trời ơi! Trừ hết bốn lăm triệu!! Chặn số luôn… tiền dành dụm cả năm!"*
+10. **`l4d` (`chi_tu` · `CHỊ TƯ` · `Zephyr` · 8 từ):** *"Nguy rồi! Gọi anh Ba khóa thẻ liền!"*
+11. **`l5a` (`chi_hai` · `CHỊ BA` · `Sulafat` · 11 từ):** *"Mở ứng dụng coi… đơn bình thường, đâu có thu hồi!"*
+12. **`l5b` (`anh_ba` · `ANH BA` · `Orus` · 16 từ):** *"Khóa thẻ rồi! Hoàn tiền chỉ coi trong ứng dụng, lưu tin nhắn báo công an!"*
+13. **`l6` (`nguoi_boc_tran` · `BÓC TRẦN` · `Charon` · 19 từ):** *"Đọc đúng đơn, lịch sự kéo ra ngoài lấy OTP: gặp gọi thu hồi, mở ứng dụng kiểm tra!"*
+14. **`l7` (`co_hanh` · `CÔ LÀNH` · `Despina` · 14 từ):** *"Mùa mua sắm, dòng tiền nhánh này về dày. Chị chốt đường rửa chưa?"*
+15. **`l8` (`chi_ba` · `CHỊ HAI` · `Kore` · 6 từ):** *"Đó không phải việc của cô."*
+
+---
+
+## 3. TỰ KIỂM AN TOÀN V3 (`L1` / `L2` / `L4` / `L5` / `L8`)
+- `15` câu thoại · **`185 / 185 từ`** · max **`20 / 22 từ/câu`** · **0 câu độc thoại** · **8 voice độc lập 100%** (`Orus`, `Sulafat`, `Zephyr`, `Aoede`, `Achird`, `Charon`, `Despina`, `Kore`).
+- **Sạch 100% `policy_wordlists.json`:** `0` `identity_hard_block`, `0` `identity_soft_warn`, `0` `asr_ocr_hard_block`, `0` `asr_ocr_soft_warn`.
+- **Không định danh / Không giả mạo / Không dạy lừa:** 0 tên sàn TMĐT, 0 tên hãng vận chuyển, 0 tên ngân hàng, 0 tên MXH cụ thể; cảnh `s9_coda` chỉ gợi tầng phân quyền bí mật giữa Cô Lành và Chị Hai, tuyệt đối không đề cập hay hướng dẫn bất kỳ kỹ thuật rửa tiền nào (`L2`).

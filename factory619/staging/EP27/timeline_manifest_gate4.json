@@ -1,0 +1,2213 @@
+{
+  "episode_id": "EP27",
+  "factory": "factory619",
+  "gate": "GATE_4_TIMELINE_SAFE_ZONE",
+  "preview_only": false,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "total_frames": 2414,
+    "total_duration_sec": 80.46
+  },
+  "render_stats": {
+    "hardware_profile": "apple_silicon_max",
+    "hardware_info": {
+      "profile": "apple_silicon_max",
+      "label": "Apple M5 Max (18C · 36GB Unified · Metal)",
+      "tier": "l4_metal_max",
+      "override": false,
+      "platform": "darwin",
+      "arch": "arm64",
+      "cpu_brand": "Apple M5 Max",
+      "cpu_count": 18,
+      "ram_gb": 36.0,
+      "gpu_backend": "metal",
+      "default_workers": 10,
+      "max_workers": 16,
+      "preferred_encoder_multi": "h264_videotoolbox",
+      "capabilities": {
+        "videotoolbox": true,
+        "qsv": false,
+        "gpu_fx": true,
+        "depth_3d": true,
+        "local_ai_lipsync": true,
+        "local_ai_video": true,
+        "blender_3d": true
+      }
+    },
+    "encoder": "h264_videotoolbox",
+    "workers": 10,
+    "has_cv2": true,
+    "elapsed_sec": 11.0,
+    "effective_fps": 219.5
+  },
+  "safe_zone_rules": {
+    "left_x": 80,
+    "right_x": 920,
+    "max_y": 1420,
+    "top_hook_y": 170,
+    "platform_ui_bottom_y": 1440,
+    "all_overlays_compliant": true
+  },
+  "motion_summary": {
+    "hardware_profile": "apple_silicon_max",
+    "motion_version": "level3",
+    "safe_motion_mode": false,
+    "is_level2": true,
+    "is_level3": true,
+    "declared_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 7,
+      "D": 0
+    },
+    "effective_level_counts": {
+      "A": 2,
+      "B": 2,
+      "C": 7,
+      "D": 0
+    },
+    "fallbacks": [],
+    "detail_warnings": [],
+    "zoom_streaks": [],
+    "shake_scenes": 2,
+    "sfx_sync": {
+      "synced": [
+        "s1_hook_hoan_tien_bay_45tr:red_circle_draw@4.50s",
+        "s3_keo_ra_kenh_bao_hanh_link_qr:detail_reveal@27.28s",
+        "s3_keo_ra_kenh_bao_hanh_link_qr:red_circle_draw@27.54s",
+        "s4_split_nhap_otp_va_phong_toi:red_circle_draw@34.00s",
+        "s5a_cam_no_45_trieu_chan_so:shake@37.99s",
+        "s5a_cam_no_45_trieu_chan_so:detail_reveal@37.99s",
+        "s5a_cam_no_45_trieu_chan_so:chromatic_pulse@37.99s",
+        "s5b_phan_ung_sup_do_chi_ba_chi_tu:shake@39.35s",
+        "s5b_phan_ung_sup_do_chi_ba_chi_tu:chromatic_pulse@39.35s",
+        "s6_hien_tai_mo_app_kiem_chung_khoa_the:detail_reveal@49.98s",
+        "s6_hien_tai_mo_app_kiem_chung_khoa_the:screen_glow@49.98s",
+        "s7_boc_tran_thu_hoi_hoan_tien:detail_reveal@59.33s",
+        "s7_boc_tran_thu_hoi_hoan_tien:red_circle_draw@59.57s",
+        "s7_boc_tran_thu_hoi_hoan_tien:highlighter_sweep@61.10s"
+      ],
+      "unsynced": []
+    },
+    "warnings": []
+  },
+  "scenes": [
+    {
+      "id": "s1_hook_hoan_tien_bay_45tr",
+      "image": "assets/s1.jpg",
+      "start": 0.0,
+      "end": 8.54,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Hook phòng khách chiều tối: Chị Ba tái mặt ôm điện thoại báo trừ sạch 45 triệu bên máy sấy mới & vỏ hộp còn tem giấy mờ ↔ Anh Ba sững người hỏi gấp + animated_counter -45.000.000đ + red_circle_draw + screen_glow đỏ + Living-Char Chị Ba & Anh Ba",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_chiba_blink.jpg",
+          "region": [
+            0.285,
+            0.398,
+            0.402,
+            0.432
+          ],
+          "feather": 0.008,
+          "times": [
+            1.0,
+            3.8,
+            6.6
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l1b"
+          ],
+          "region": [
+            0.32,
+            0.438,
+            0.392,
+            0.468
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_chiba_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_chiba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_anhba_blink.jpg",
+          "region": [
+            0.558,
+            0.365,
+            0.678,
+            0.4
+          ],
+          "feather": 0.008,
+          "times": [
+            1.6,
+            4.4,
+            7.2
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l1a"
+          ],
+          "region": [
+            0.6,
+            0.414,
+            0.674,
+            0.446
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_anhba_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_anhba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6
+        },
+        {
+          "type": "animated_counter",
+          "start": 0.3,
+          "end": 8.42,
+          "from_val": 0,
+          "to_val": 45000000,
+          "count_dur": 1.4,
+          "fmt": "vnd",
+          "style": "danger",
+          "prefix": "-",
+          "suffix": "",
+          "label": "SỐ DƯ BỊ TRỪ",
+          "pos": [
+            0.5,
+            0.235
+          ],
+          "easing": "ease_out"
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.425,
+            0.505,
+            0.56,
+            0.585
+          ],
+          "at": 4.5,
+          "dur": 0.44,
+          "end": 8.44,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.42,
+            0.66
+          ],
+          "radius": [
+            0.22,
+            0.16
+          ],
+          "color": [
+            245,
+            70,
+            75
+          ],
+          "intensity": 0.24,
+          "mode": "pulse",
+          "start": 0.25,
+          "end": 8.46,
+          "fade": 0.2
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.16,
+          "vignette": 0.14,
+          "grain": 0.004
+        }
+      ]
+    },
+    {
+      "id": "s2_hoi_tuong_cuoc_goi_hang_uy_tin",
+      "image": "assets/s2.jpg",
+      "start": 8.54,
+      "end": 22.34,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #1 hồi tưởng buổi chiều: Chị Ba & Chị Tư uống trà cạnh máy sấy mới & vỏ hộp còn tem giấy mờ, loa ngoài vang giọng CSKH giả lịch sự xin lỗi lỗi dây nguồn & làm phiếu hoàn tiền + Rack Focus + Breathing + Head Micro-Tilt + phone_waveform (trên bàn không đè phụ đề) + Living-Char 3-state Chị Tư & Chị Ba",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.04,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.04,
+          1.07
+        ],
+        "shift_x": [
+          -8.0,
+          8.0
+        ],
+        "shift_y": [
+          0.0,
+          -1.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.84,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s2_bg.jpg",
+            "depth": 0.4,
+            "blur_from": 0.6,
+            "blur_to": 3.8,
+            "blur_at": 15.13,
+            "blur_dur": 1.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s2_fg.png",
+            "depth": 1.24,
+            "breathe_y": 1.5,
+            "breathe_period": 3.6,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.64,
+              0.72
+            ],
+            "tilt_speaker": "chi_hai",
+            "tilt_line_ids": [
+              "l2c"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_chitu_blink.jpg",
+          "region": [
+            0.275,
+            0.418,
+            0.388,
+            0.448
+          ],
+          "feather": 0.008,
+          "times": [
+            9.69,
+            12.59,
+            15.49,
+            18.39,
+            21.29
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l2b"
+          ],
+          "region": [
+            0.298,
+            0.458,
+            0.37,
+            0.488
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_chitu_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_chitu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.56,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_chiba_blink.jpg",
+          "region": [
+            0.598,
+            0.436,
+            0.708,
+            0.468
+          ],
+          "feather": 0.008,
+          "times": [
+            10.29,
+            13.19,
+            16.09,
+            18.99,
+            21.89
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l2c"
+          ],
+          "region": [
+            0.62,
+            0.48,
+            0.696,
+            0.51
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2.jpg",
+          "mid_image": "assets/s2_chiba_mouth_mid.jpg",
+          "open_image": "assets/s2_chiba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.54,
+          "layer": "fg"
+        },
+        {
+          "type": "phone_waveform",
+          "speaker": "ke_ngot_ngao_nu",
+          "line_ids": [
+            "l2a"
+          ],
+          "pos": [
+            0.47,
+            0.855
+          ],
+          "width": 0.24,
+          "height": 0.042,
+          "bars": 16,
+          "color": [
+            75,
+            215,
+            165
+          ]
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.12,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s3_keo_ra_kenh_bao_hanh_link_qr",
+      "image": "assets/s3.jpg",
+      "start": 22.34,
+      "end": 28.78,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "CSKH giả mời kết bạn bên bảo hành gửi mã thu hồi hoàn tiền về thẻ → 1.50s nhịp câm detail_reveal bong bóng chat trung tính bật link lạ + khung mã QR viền đỏ + red_circle_draw + phone_waveform (phần trên thoáng) + screen_glow + Living-Char Chị Ba",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.04,
+          1.07
+        ],
+        "focus": [
+          [
+            0.52,
+            0.48
+          ],
+          [
+            0.48,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s3_reveal.jpg",
+          "at": 27.28,
+          "dur": 0.3
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s3_chiba_blink.jpg",
+          "region": [
+            0.423,
+            0.363,
+            0.608,
+            0.403
+          ],
+          "feather": 0.008,
+          "times": [
+            23.39,
+            26.14
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "phone_waveform",
+          "speaker": "ke_ngot_ngao_nu",
+          "line_ids": [
+            "l3"
+          ],
+          "pos": [
+            0.5,
+            0.185
+          ],
+          "width": 0.26,
+          "height": 0.044,
+          "bars": 18,
+          "color": [
+            255,
+            110,
+            120
+          ]
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.635,
+            0.5,
+            0.885,
+            0.658
+          ],
+          "at": 27.54,
+          "dur": 0.45,
+          "end": 28.68,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.74,
+            0.58
+          ],
+          "radius": [
+            0.22,
+            0.16
+          ],
+          "color": [
+            255,
+            95,
+            95
+          ],
+          "intensity": 0.22,
+          "mode": "pulse",
+          "start": 27.28,
+          "end": 28.7,
+          "fade": 0.2
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.16,
+          "vignette": 0.14,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s4_split_nhap_otp_va_phong_toi",
+      "image": "assets/s4_bot.jpg",
+      "start": 28.78,
+      "end": 37.37,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Level 3 split_screen trên–dưới: Panel trên Chị Ba bấm link quét mã nhập tài khoản & OTP + 4-state Chị Ba #1 ↔ Panel dưới phòng tối đôi bàn tay gom đủ tài khoản & 6 chấm OTP rút sạch + waveform + red_circle_draw",
+      "split_screen": {
+        "layout": "horizontal",
+        "ratio": 0.5,
+        "divider_width": 6,
+        "inactive_dim": 0.14,
+        "slide_in_dur": 0.26,
+        "panels": [
+          {
+            "image": "assets/s4_top.jpg",
+            "speaker": "chi_hai",
+            "line_ids": [
+              "l4a"
+            ],
+            "label": "",
+            "label_rgb": [
+              255,
+              238,
+              210
+            ],
+            "waveform": false,
+            "crop_x": 0.5,
+            "crop_y": 0.46,
+            "motion": {
+              "preset": "slow_pull_out",
+              "scale": [
+                1.04,
+                1.0
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.46
+                ],
+                [
+                  0.5,
+                  0.5
+                ]
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "eye_blink",
+                "image": "assets/s4_top_chiba_blink.jpg",
+                "region": [
+                  0.5,
+                  0.305,
+                  0.675,
+                  0.362
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "times": [
+                  29.93,
+                  32.78,
+                  35.63
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "chi_hai",
+                "line_ids": [
+                  "l4a"
+                ],
+                "region": [
+                  0.542,
+                  0.41,
+                  0.65,
+                  0.462
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "closed_image": "assets/s4_top.jpg",
+                "mid_image": "assets/s4_top_chiba_mouth_mid.jpg",
+                "open_image": "assets/s4_top_chiba_mouth_open.jpg",
+                "round_image": "assets/s4_top_chiba_mouth_round.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.58
+              }
+            ]
+          },
+          {
+            "image": "assets/s4_bot.jpg",
+            "speaker": "ke_ngot_ngao_nam",
+            "line_ids": [
+              "l4b"
+            ],
+            "label": "",
+            "label_rgb": [
+              255,
+              130,
+              130
+            ],
+            "waveform": true,
+            "crop_x": 0.5,
+            "crop_y": 0.5,
+            "motion": {
+              "preset": "slow_push_in",
+              "scale": [
+                1.02,
+                1.07
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.48
+                ]
+              ]
+            },
+            "detail_fx": []
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.275,
+            0.585,
+            0.735,
+            0.68
+          ],
+          "at": 34.0,
+          "dur": 0.44,
+          "end": 37.25,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s5a_cam_no_45_trieu_chan_so",
+      "image": "assets/s5.jpg",
+      "start": 37.37,
+      "end": 39.27,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cú đánh câm 1.90s (film_burn): điện thoại trên bàn cạnh máy sấy & vỏ hộp nổ 2 tiếng bank_ting trừ -45.000.000đ + call_end chặn số + detail_reveal + animated_counter + chromatic_pulse + shakes",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.5,
+            0.52
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s5_reveal.jpg",
+          "at": 37.99,
+          "dur": 0.22
+        },
+        {
+          "type": "animated_counter",
+          "start": 37.99,
+          "end": 39.21,
+          "from_val": 0,
+          "to_val": 45000000,
+          "count_dur": 0.9,
+          "fmt": "vnd",
+          "style": "danger",
+          "prefix": "-",
+          "suffix": "",
+          "label": "ĐÃ CHẶN · MẤT TRẮNG",
+          "pos": [
+            0.5,
+            0.255
+          ],
+          "easing": "ease_out"
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 37.99,
+          "dur": 0.26,
+          "shift_px": 7,
+          "zoom_blur": 0.018
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.2,
+          "vignette": 0.18,
+          "grain": 0.006
+        }
+      ],
+      "shakes": [
+        {
+          "at": 37.99,
+          "amp": 12
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.34
+      }
+    },
+    {
+      "id": "s5b_phan_ung_sup_do_chi_ba_chi_tu",
+      "image": "assets/s5b.jpg",
+      "start": 39.27,
+      "end": 47.87,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cao trào cảm xúc người bị hại (zoom_punch + slow_pull_out): cắt thẳng vào gương mặt tái nhợt rưng rưng nước mắt của Chị Ba tay ôm ngực run rẩy cầm điện thoại đỏ rực báo chặn số khóc thét mất 45 triệu tiền dành dụm cả năm ↔ Chị Tư ngồi cạnh hoảng hốt giữ tay giục gọi anh Ba khóa thẻ liền + Living-Char Chị Ba & Chị Tư + screen_glow đỏ + chromatic_pulse + shakes",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.09,
+          1.02
+        ],
+        "focus": [
+          [
+            0.58,
+            0.45
+          ],
+          [
+            0.5,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s5b_chiba_blink.jpg",
+          "region": [
+            0.592,
+            0.434,
+            0.718,
+            0.47
+          ],
+          "feather": 0.008,
+          "times": [
+            40.47,
+            43.22,
+            45.97
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l4c"
+          ],
+          "region": [
+            0.622,
+            0.478,
+            0.706,
+            0.514
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s5b_chiba_mouth_closed.jpg",
+          "mid_image": "assets/s5b.jpg",
+          "open_image": "assets/s5b_chiba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.52
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s5b_chitu_blink.jpg",
+          "region": [
+            0.252,
+            0.412,
+            0.38,
+            0.446
+          ],
+          "feather": 0.008,
+          "times": [
+            41.12,
+            43.87,
+            46.62
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l4d"
+          ],
+          "region": [
+            0.282,
+            0.458,
+            0.362,
+            0.492
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s5b_chitu_mouth_closed.jpg",
+          "mid_image": "assets/s5b.jpg",
+          "open_image": "assets/s5b_chitu_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.54
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.51,
+            0.56
+          ],
+          "radius": [
+            0.24,
+            0.18
+          ],
+          "color": [
+            245,
+            55,
+            65
+          ],
+          "intensity": 0.26,
+          "mode": "pulse",
+          "start": 39.27,
+          "end": 47.79,
+          "fade": 0.18
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 39.35,
+          "dur": 0.26,
+          "shift_px": 6,
+          "zoom_blur": 0.014
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.22,
+          "vignette": 0.2,
+          "grain": 0.007
+        }
+      ],
+      "shakes": [
+        {
+          "at": 39.35,
+          "amp": 10
+        }
+      ],
+      "transition_in": {
+        "type": "zoom_punch",
+        "dur": 0.24
+      }
+    },
+    {
+      "id": "s6_hien_tai_mo_app_kiem_chung_khoa_the",
+      "image": "assets/s6.jpg",
+      "start": 47.87,
+      "end": 57.61,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #2 phòng khách sáng đèn: Chị Ba mở ứng dụng mua hàng chính thức kiểm chứng đơn bình thường không thu hồi + Anh Ba vừa gọi số mặt sau khóa thẻ chốt lưu tin nhắn báo công an + Rack Focus + Breathing + Head Micro-Tilt + 4-state Anh Ba #2 + 3-state Chị Ba + screen_glow xanh ngọc tự nhiên",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.03
+        ],
+        "focus": [
+          [
+            0.48,
+            0.48
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.03
+        ],
+        "shift_x": [
+          4.0,
+          -4.0
+        ],
+        "shift_y": [
+          -1.5,
+          1.0
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.82,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s6_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 3.4,
+            "blur_to": 0.8,
+            "blur_at": 52.91,
+            "blur_dur": 1.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s6_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.5,
+            "breathe_period": 3.8,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.64,
+              0.72
+            ],
+            "tilt_speaker": "anh_ba",
+            "tilt_line_ids": [
+              "l5b"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s6_reveal.jpg",
+          "region": [
+            0.415,
+            0.502,
+            0.552,
+            0.586
+          ],
+          "feather": 0.015,
+          "at": 49.98,
+          "dur": 0.3,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_chiba_blink.jpg",
+          "region": [
+            0.282,
+            0.4,
+            0.396,
+            0.432
+          ],
+          "feather": 0.008,
+          "times": [
+            48.87,
+            51.72,
+            54.57
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_hai",
+          "line_ids": [
+            "l5a"
+          ],
+          "region": [
+            0.304,
+            0.446,
+            0.372,
+            0.48
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6.jpg",
+          "mid_image": "assets/s6_chiba_mouth_mid.jpg",
+          "open_image": "assets/s6_chiba_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.56,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s6_anhba_blink.jpg",
+          "region": [
+            0.575,
+            0.368,
+            0.688,
+            0.402
+          ],
+          "feather": 0.008,
+          "times": [
+            49.52,
+            52.37,
+            55.22
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l5b"
+          ],
+          "region": [
+            0.608,
+            0.415,
+            0.68,
+            0.454
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6.jpg",
+          "mid_image": "assets/s6_anhba_mouth_mid.jpg",
+          "open_image": "assets/s6_anhba_mouth_open.jpg",
+          "round_image": "assets/s6_anhba_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.54,
+          "layer": "fg"
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.48,
+            0.545
+          ],
+          "radius": [
+            0.16,
+            0.13
+          ],
+          "color": [
+            45,
+            220,
+            150
+          ],
+          "intensity": 0.24,
+          "mode": "turn_on",
+          "start": 49.98,
+          "end": 57.51,
+          "fade": 0.24
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.12,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.28
+      }
+    },
+    {
+      "id": "s7_boc_tran_thu_hoi_hoan_tien",
+      "image": "assets/s7.jpg",
+      "start": 57.61,
+      "end": 64.15,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Đồ họa bóc trần 1 câu duy nhất: kính lúp đỏ soi chuỗi Đọc đúng đơn + Lịch sự xin lỗi hoàn tiền → Kéo ra ngoài gửi link/QR lấy OTP vs khiên xanh ngọc Mở ứng dụng mua hàng kiểm tra + detail_reveal + red_circle_draw + highlighter_sweep + ambient_particles",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.03,
+          1.07
+        ],
+        "focus": [
+          [
+            0.48,
+            0.5
+          ],
+          [
+            0.52,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s7_reveal.jpg",
+          "at": 59.33,
+          "dur": 0.4
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.175,
+            0.1,
+            0.825,
+            0.455
+          ],
+          "at": 59.57,
+          "dur": 0.48,
+          "end": 64.01,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.365,
+            0.745,
+            0.635,
+            0.895
+          ],
+          "at": 61.1,
+          "dur": 0.46,
+          "end": 64.01,
+          "color": [
+            45,
+            220,
+            150
+          ],
+          "opacity": 0.42
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.28
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.22,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "glitch",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s8_red_flags_card",
+      "image": "assets/s8.jpg",
+      "start": 64.15,
+      "end": 69.15,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Nền sáng dịu sáng hôm sau (Chị Ba xé tem vận đơn trên vỏ hộp, vợ chồng kiểm tra đơn trong ứng dụng) hiển thị Thẻ NHỚ KỸ (5.0s, không thoại, không rung)",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s9_coda_co_lanh_chi_hai_mua_mua_sam",
+      "image": "assets/s9_coda.jpg",
+      "start": 69.15,
+      "end": 77.76,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Kết mở Vũ trụ Cô Lành ↔ Chị Hai: cắt lạnh warm_outro sang phòng tối mưa đêm ánh xanh ngọc #18C48E — Cô Lành (búi tóc thấp, vest than, gập kính lão) hỏi ý kiến dòng tiền mùa mua sắm & đường rửa → 0.40s im lặng tiếng mưa rơi → bóng lưng mờ ảo 100% không lộ mặt của Chị Hai chốt lạnh 6 chữ rồi cắt đen + impact + rain_layer + light_sweep + screen_glow #18C48E + Living-Char Cô Lành",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.44,
+            0.5
+          ],
+          [
+            0.56,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s9_colanh_blink.jpg",
+          "region": [
+            0.338,
+            0.308,
+            0.462,
+            0.34
+          ],
+          "feather": 0.008,
+          "times": [
+            70.3,
+            73.15,
+            76.0
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "co_hanh",
+          "line_ids": [
+            "l7"
+          ],
+          "region": [
+            0.368,
+            0.368,
+            0.444,
+            0.398
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s9_colanh_mouth_closed.jpg",
+          "mid_image": "assets/s9_coda.jpg",
+          "open_image": "assets/s9_colanh_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "rain_layer",
+          "opacity": 0.34,
+          "density": 1.0,
+          "angle": -11.0
+        },
+        {
+          "type": "light_sweep",
+          "mode": "light",
+          "intensity": 0.22,
+          "repeat": 1
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.52,
+            0.62
+          ],
+          "radius": [
+            0.28,
+            0.2
+          ],
+          "color": [
+            24,
+            196,
+            142
+          ],
+          "intensity": 0.3,
+          "mode": "pulse",
+          "start": 69.15,
+          "end": 77.68,
+          "fade": 0.22
+        },
+        {
+          "type": "ambient_particles",
+          "count": 16,
+          "opacity": 0.24
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.34,
+          "vignette": 0.26,
+          "grain": 0.009
+        }
+      ],
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.38
+      }
+    },
+    {
+      "id": "s10_black_disclaimer",
+      "image": "assets/s10_black.jpg",
+      "start": 77.76,
+      "end": 80.46,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cắt đen đột ngột sau câu chốt lạnh của Chị Hai hiển thị bảng LƯU Ý hư cấu hóa cuối video (2.7s, không thoại)",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "cut",
+        "dur": 0.0
+      }
+    }
+  ],
+  "subtitle_srt": "factory619/staging/EP27/subtitles/EP27.srt",
+  "video_track_noaudio": "factory619/staging/EP27/timeline_video_gate4.mp4",
+  "channel_branding": {
+    "type": "channel_branding",
+    "logo_text": "VCH",
+    "watermark_text": "VẠN CHUYỆN",
+    "safe_zone_compliant": true
+  },
+  "overlays": [
+    {
+      "id": "000_hook",
+      "start_sec": 0.25,
+      "end_sec": 5.0,
+      "fade_sec": 0.3,
+      "png_path": "factory619/staging/EP27/overlays/000_hook.png",
+      "type": "text_hook",
+      "text": "GỌI BÁO HÀNG LỖI HOÀN TIỀN — Hãng gọi xin lỗi hoàn tiền, sao bay 45 triệu?",
+      "bbox_px": [
+        86,
+        170,
+        915,
+        360
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "001_sub_l1a",
+      "start_sec": 0.3,
+      "end_sec": 2.722,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/001_sub_l1a.png",
+      "type": "subtitle",
+      "lines": [
+        "Trời ơi, mất bốn lăm triệu?!"
+      ],
+      "bbox_px": [
+        197,
+        1324,
+        804,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "002_sub_l1a",
+      "start_sec": 2.722,
+      "end_sec": 4.02,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/002_sub_l1a.png",
+      "type": "subtitle",
+      "lines": [
+        "Em mua gì vậy?!"
+      ],
+      "bbox_px": [
+        310,
+        1324,
+        691,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "003_sub_l1b",
+      "start_sec": 4.18,
+      "end_sec": 5.073,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/003_sub_l1b.png",
+      "type": "subtitle",
+      "lines": [
+        "Đâu có mua!"
+      ],
+      "bbox_px": [
+        351,
+        1324,
+        649,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "004_sub_l1b",
+      "start_sec": 5.073,
+      "end_sec": 7.428,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/004_sub_l1b.png",
+      "type": "subtitle",
+      "lines": [
+        "Hãng gọi thu hồi máy sấy lỗi…"
+      ],
+      "bbox_px": [
+        165,
+        1324,
+        836,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "005_sub_l1b",
+      "start_sec": 7.428,
+      "end_sec": 8.24,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/005_sub_l1b.png",
+      "type": "subtitle",
+      "lines": [
+        "mất trắng!"
+      ],
+      "bbox_px": [
+        376,
+        1324,
+        625,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "006_sub_l2a",
+      "start_sec": 8.84,
+      "end_sec": 14.972,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/006_sub_l2a.png",
+      "type": "subtitle",
+      "lines": [
+        "Dạ chào chị Ba, hãng xin lỗi máy sấy",
+        "chiều qua lỗi dây nguồn, em làm",
+        "phiếu hoàn tiền ạ."
+      ],
+      "bbox_px": [
+        102,
+        1212,
+        899,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "007_sub_l2b",
+      "start_sec": 15.13,
+      "end_sec": 18.35,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/007_sub_l2b.png",
+      "type": "subtitle",
+      "lines": [
+        "Ủa, sao biết đúng tên, đúng món",
+        "chiều qua?"
+      ],
+      "bbox_px": [
+        143,
+        1268,
+        857,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "008_sub_l2c",
+      "start_sec": 18.51,
+      "end_sec": 19.976,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/008_sub_l2c.png",
+      "type": "subtitle",
+      "lines": [
+        "Đúng giờ giao luôn!"
+      ],
+      "bbox_px": [
+        274,
+        1324,
+        726,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "009_sub_l2c",
+      "start_sec": 19.976,
+      "end_sec": 22.06,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/009_sub_l2c.png",
+      "type": "subtitle",
+      "lines": [
+        "Họ hoàn tiền, đâu đòi tiền!"
+      ],
+      "bbox_px": [
+        208,
+        1324,
+        793,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "010_sub_l3",
+      "start_sec": 22.62,
+      "end_sec": 27.202,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/010_sub_l3.png",
+      "type": "subtitle",
+      "lines": [
+        "Dạ chị kết bạn bên bảo hành, em gửi",
+        "mã thu hồi hoàn tiền về thẻ ạ."
+      ],
+      "bbox_px": [
+        102,
+        1268,
+        899,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "011_sub_l4a",
+      "start_sec": 29.06,
+      "end_sec": 30.774,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/011_sub_l4a.png",
+      "type": "subtitle",
+      "lines": [
+        "Gửi link, mã quét…"
+      ],
+      "bbox_px": [
+        283,
+        1324,
+        718,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "012_sub_l4a",
+      "start_sec": 30.774,
+      "end_sec": 33.44,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/012_sub_l4a.png",
+      "type": "subtitle",
+      "lines": [
+        "nhập tài khoản, mã xác thực!"
+      ],
+      "bbox_px": [
+        181,
+        1324,
+        820,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "013_sub_l4b",
+      "start_sec": 33.6,
+      "end_sec": 36.137,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/013_sub_l4b.png",
+      "type": "subtitle",
+      "lines": [
+        "Đủ tài khoản với OTP rồi…"
+      ],
+      "bbox_px": [
+        205,
+        1324,
+        796,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "014_sub_l4b",
+      "start_sec": 36.137,
+      "end_sec": 37.05,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/014_sub_l4b.png",
+      "type": "subtitle",
+      "lines": [
+        "rút sạch!"
+      ],
+      "bbox_px": [
+        391,
+        1324,
+        610,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "015_sub_l4c",
+      "start_sec": 39.51,
+      "end_sec": 40.2,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/015_sub_l4c.png",
+      "type": "subtitle",
+      "lines": [
+        "Trời ơi!"
+      ],
+      "bbox_px": [
+        405,
+        1324,
+        596,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "016_sub_l4c",
+      "start_sec": 40.2,
+      "end_sec": 42.186,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/016_sub_l4c.png",
+      "type": "subtitle",
+      "lines": [
+        "Trừ hết bốn lăm triệu!!"
+      ],
+      "bbox_px": [
+        248,
+        1324,
+        753,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "017_sub_l4c",
+      "start_sec": 42.186,
+      "end_sec": 43.308,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/017_sub_l4c.png",
+      "type": "subtitle",
+      "lines": [
+        "Chặn số luôn…"
+      ],
+      "bbox_px": [
+        322,
+        1324,
+        678,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "018_sub_l4c",
+      "start_sec": 43.308,
+      "end_sec": 45.12,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/018_sub_l4c.png",
+      "type": "subtitle",
+      "lines": [
+        "tiền dành dụm cả năm!"
+      ],
+      "bbox_px": [
+        245,
+        1324,
+        756,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "019_sub_l4d",
+      "start_sec": 45.3,
+      "end_sec": 45.869,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/019_sub_l4d.png",
+      "type": "subtitle",
+      "lines": [
+        "Nguy rồi!"
+      ],
+      "bbox_px": [
+        387,
+        1324,
+        614,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "020_sub_l4d",
+      "start_sec": 45.869,
+      "end_sec": 47.45,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/020_sub_l4d.png",
+      "type": "subtitle",
+      "lines": [
+        "Gọi anh Ba khóa thẻ liền!"
+      ],
+      "bbox_px": [
+        221,
+        1324,
+        780,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "021_sub_l5a",
+      "start_sec": 48.15,
+      "end_sec": 49.677,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/021_sub_l5a.png",
+      "type": "subtitle",
+      "lines": [
+        "Mở ứng dụng coi…"
+      ],
+      "bbox_px": [
+        281,
+        1324,
+        720,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "022_sub_l5a",
+      "start_sec": 49.677,
+      "end_sec": 52.73,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/022_sub_l5a.png",
+      "type": "subtitle",
+      "lines": [
+        "đơn bình thường, đâu có thu hồi!"
+      ],
+      "bbox_px": [
+        133,
+        1324,
+        867,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "023_sub_l5b",
+      "start_sec": 52.91,
+      "end_sec": 53.704,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/023_sub_l5b.png",
+      "type": "subtitle",
+      "lines": [
+        "Khóa thẻ rồi!"
+      ],
+      "bbox_px": [
+        348,
+        1324,
+        653,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "024_sub_l5b",
+      "start_sec": 53.704,
+      "end_sec": 57.31,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/024_sub_l5b.png",
+      "type": "subtitle",
+      "lines": [
+        "Hoàn tiền chỉ coi trong ứng dụng, lưu",
+        "tin nhắn báo công an!"
+      ],
+      "bbox_px": [
+        89,
+        1268,
+        911,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "025_sub_l6",
+      "start_sec": 57.91,
+      "end_sec": 63.81,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/025_sub_l6.png",
+      "type": "subtitle",
+      "lines": [
+        "Đọc đúng đơn, lịch sự kéo ra ngoài",
+        "lấy OTP: gặp gọi thu hồi, mở ứng",
+        "dụng kiểm tra!"
+      ],
+      "bbox_px": [
+        115,
+        1212,
+        886,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "026_sub_l7",
+      "start_sec": 69.53,
+      "end_sec": 73.043,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/026_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "Mùa mua sắm, dòng tiền nhánh này",
+        "về dày."
+      ],
+      "bbox_px": [
+        112,
+        1268,
+        888,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "027_sub_l7",
+      "start_sec": 73.043,
+      "end_sec": 75.15,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/027_sub_l7.png",
+      "type": "subtitle",
+      "lines": [
+        "Chị chốt đường rửa chưa?"
+      ],
+      "bbox_px": [
+        202,
+        1324,
+        799,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "028_sub_l8",
+      "start_sec": 75.55,
+      "end_sec": 77.32,
+      "fade_sec": 0.1,
+      "png_path": "factory619/staging/EP27/overlays/028_sub_l8.png",
+      "type": "subtitle",
+      "lines": [
+        "Đó không phải việc của cô."
+      ],
+      "bbox_px": [
+        201,
+        1324,
+        799,
+        1380
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "029_redflags_0",
+      "start_sec": 64.15,
+      "end_sec": 64.51,
+      "fade_sec": 0.25,
+      "png_path": "factory619/staging/EP27/overlays/029_redflags_0.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Kẻ gian gọi đọc đúng tên, món hàng, giờ giao và nói chuyện cực kỳ lịch sự 'hãng xin lỗi hoàn tiền' để xóa sạch phòng vệ",
+        "Mọi yêu cầu kết bạn bên ngoài, bấm link lạ, quét mã QR, cài app, nhập tài khoản/OTP hay chuyển tiền trước nhận bồi thường đều là bẫy",
+        "Kiểm tra độc lập: mở trực tiếp ứng dụng mua hàng hoặc liên hệ chăm sóc khách hàng chính thức để xác minh đơn",
+        "Nghi ngờ bị lừa: ngừng giao dịch ngay, gọi tổng đài chính thức in mặt sau thẻ khóa tài khoản, lưu tin nhắn – số điện thoại – lịch sử giao dịch và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1274
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "030_redflags_1",
+      "start_sec": 64.51,
+      "end_sec": 64.87,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP27/overlays/030_redflags_1.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Kẻ gian gọi đọc đúng tên, món hàng, giờ giao và nói chuyện cực kỳ lịch sự 'hãng xin lỗi hoàn tiền' để xóa sạch phòng vệ",
+        "Mọi yêu cầu kết bạn bên ngoài, bấm link lạ, quét mã QR, cài app, nhập tài khoản/OTP hay chuyển tiền trước nhận bồi thường đều là bẫy",
+        "Kiểm tra độc lập: mở trực tiếp ứng dụng mua hàng hoặc liên hệ chăm sóc khách hàng chính thức để xác minh đơn",
+        "Nghi ngờ bị lừa: ngừng giao dịch ngay, gọi tổng đài chính thức in mặt sau thẻ khóa tài khoản, lưu tin nhắn – số điện thoại – lịch sử giao dịch và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1274
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "031_redflags_2",
+      "start_sec": 64.87,
+      "end_sec": 65.23,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP27/overlays/031_redflags_2.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Kẻ gian gọi đọc đúng tên, món hàng, giờ giao và nói chuyện cực kỳ lịch sự 'hãng xin lỗi hoàn tiền' để xóa sạch phòng vệ",
+        "Mọi yêu cầu kết bạn bên ngoài, bấm link lạ, quét mã QR, cài app, nhập tài khoản/OTP hay chuyển tiền trước nhận bồi thường đều là bẫy",
+        "Kiểm tra độc lập: mở trực tiếp ứng dụng mua hàng hoặc liên hệ chăm sóc khách hàng chính thức để xác minh đơn",
+        "Nghi ngờ bị lừa: ngừng giao dịch ngay, gọi tổng đài chính thức in mặt sau thẻ khóa tài khoản, lưu tin nhắn – số điện thoại – lịch sử giao dịch và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1274
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "032_redflags_3",
+      "start_sec": 65.23,
+      "end_sec": 69.15,
+      "fade_sec": 0.0,
+      "png_path": "factory619/staging/EP27/overlays/032_redflags_3.png",
+      "type": "red_flags",
+      "title": "NHỚ KỸ",
+      "lines": [
+        "Kẻ gian gọi đọc đúng tên, món hàng, giờ giao và nói chuyện cực kỳ lịch sự 'hãng xin lỗi hoàn tiền' để xóa sạch phòng vệ",
+        "Mọi yêu cầu kết bạn bên ngoài, bấm link lạ, quét mã QR, cài app, nhập tài khoản/OTP hay chuyển tiền trước nhận bồi thường đều là bẫy",
+        "Kiểm tra độc lập: mở trực tiếp ứng dụng mua hàng hoặc liên hệ chăm sóc khách hàng chính thức để xác minh đơn",
+        "Nghi ngờ bị lừa: ngừng giao dịch ngay, gọi tổng đài chính thức in mặt sau thẻ khóa tài khoản, lưu tin nhắn – số điện thoại – lịch sử giao dịch và trình báo cơ quan công an gần nhất!"
+      ],
+      "bbox_px": [
+        80,
+        420,
+        920,
+        1274
+      ],
+      "safe_zone_compliant": true
+    },
+    {
+      "id": "033_disclaimer",
+      "start_sec": 77.76,
+      "end_sec": 80.46,
+      "fade_sec": 0.25,
+      "png_path": "factory619/staging/EP27/overlays/033_disclaimer.png",
+      "type": "disclaimer",
+      "text": "Tình huống được dựng lại để cảnh báo thủ đoạn giả danh thu hồi hàng lỗi, hoàn tiền khi mua hàng trực tuyến. Nhân vật, tên, số liệu đều là hư cấu. Không phản ánh hay cáo buộc cá nhân, nhãn hàng hay tổ chức cụ thể.",
+      "bbox_px": [
+        80,
+        210,
+        920,
+        454
+      ],
+      "safe_zone_compliant": true
+    }
+  ],
+  "qa_preview_frames": [
+    {
+      "timestamp_sec": 0.65,
+      "clean": "factory619/staging/EP27/preview_frames/qa_00_65s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_00_65s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 0.9,
+      "clean": "factory619/staging/EP27/preview_frames/qa_00_90s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_00_90s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 1.25,
+      "clean": "factory619/staging/EP27/preview_frames/qa_01_25s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_01_25s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 4.27,
+      "clean": "factory619/staging/EP27/preview_frames/qa_04_27s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_04_27s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 5.09,
+      "clean": "factory619/staging/EP27/preview_frames/qa_05_09s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_05_09s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 15.44,
+      "clean": "factory619/staging/EP27/preview_frames/qa_15_44s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_15_44s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 25.56,
+      "clean": "factory619/staging/EP27/preview_frames/qa_25_56s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_25_56s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 27.68,
+      "clean": "factory619/staging/EP27/preview_frames/qa_27_68s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_27_68s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 27.73,
+      "clean": "factory619/staging/EP27/preview_frames/qa_27_73s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_27_73s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 28.14,
+      "clean": "factory619/staging/EP27/preview_frames/qa_28_14s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_28_14s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 33.08,
+      "clean": "factory619/staging/EP27/preview_frames/qa_33_08s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_33_08s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 34.59,
+      "clean": "factory619/staging/EP27/preview_frames/qa_34_59s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_34_59s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 38.05,
+      "clean": "factory619/staging/EP27/preview_frames/qa_38_05s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_38_05s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 38.32,
+      "clean": "factory619/staging/EP27/preview_frames/qa_38_32s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_38_32s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 38.36,
+      "clean": "factory619/staging/EP27/preview_frames/qa_38_36s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_38_36s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 38.59,
+      "clean": "factory619/staging/EP27/preview_frames/qa_38_59s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_38_59s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 39.41,
+      "clean": "factory619/staging/EP27/preview_frames/qa_39_41s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_39_41s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 39.65,
+      "clean": "factory619/staging/EP27/preview_frames/qa_39_65s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_39_65s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 43.57,
+      "clean": "factory619/staging/EP27/preview_frames/qa_43_57s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_43_57s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 50.43,
+      "clean": "factory619/staging/EP27/preview_frames/qa_50_43s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_50_43s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 52.74,
+      "clean": "factory619/staging/EP27/preview_frames/qa_52_74s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_52_74s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 59.88,
+      "clean": "factory619/staging/EP27/preview_frames/qa_59_88s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_59_88s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 60.2,
+      "clean": "factory619/staging/EP27/preview_frames/qa_60_20s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_60_20s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 60.88,
+      "clean": "factory619/staging/EP27/preview_frames/qa_60_88s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_60_88s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 61.71,
+      "clean": "factory619/staging/EP27/preview_frames/qa_61_71s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_61_71s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 66.65,
+      "clean": "factory619/staging/EP27/preview_frames/qa_66_65s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_66_65s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 68.65,
+      "clean": "factory619/staging/EP27/preview_frames/qa_68_65s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_68_65s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 69.57,
+      "clean": "factory619/staging/EP27/preview_frames/qa_69_57s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_69_57s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 73.46,
+      "clean": "factory619/staging/EP27/preview_frames/qa_73_46s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_73_46s_safezone.jpg"
+    },
+    {
+      "timestamp_sec": 79.11,
+      "clean": "factory619/staging/EP27/preview_frames/qa_79_11s_clean.jpg",
+      "safezone": "factory619/staging/EP27/preview_frames/qa_79_11s_safezone.jpg"
+    }
+  ]
+}

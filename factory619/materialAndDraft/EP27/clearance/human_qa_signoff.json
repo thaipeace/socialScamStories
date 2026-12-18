@@ -1,0 +1,32 @@
+{
+  "2": {
+    "status": "PASS",
+    "by": "ChuKenh",
+    "note": "Da duyet ban Staging V3 (80.46s): sua dut diem loi doc l1b, loi mieng 0:19 va 0:45, bo sung cao trao sup do s5b cua Chi Ba & Chi Tu.",
+    "at": "2026-12-17T12:50:22+07:00",
+    "episode_version": "v3-level3-teo-canh-giac-real-tts",
+    "motion_upgrade": "level3",
+    "config_sha256": "ec192464a706baf7",
+    "timeline_mtime": 1797483831.6
+  },
+  "4": {
+    "status": "PASS",
+    "by": "ChuKenh",
+    "note": "Da duyet ban Staging V3 (80.46s): sua dut diem loi doc l1b, loi mieng 0:19 va 0:45, bo sung cao trao sup do s5b cua Chi Ba & Chi Tu.",
+    "at": "2026-12-17T12:50:22+07:00",
+    "episode_version": "v3-level3-teo-canh-giac-real-tts",
+    "motion_upgrade": "level3",
+    "config_sha256": "ec192464a706baf7",
+    "timeline_mtime": 1797483831.6
+  },
+  "5": {
+    "status": "PASS",
+    "by": "ChuKenh",
+    "note": "Da duyet ban Staging V3 (80.46s): sua dut diem loi doc l1b, loi mieng 0:19 va 0:45, bo sung cao trao sup do s5b cua Chi Ba & Chi Tu.",
+    "at": "2026-12-17T12:50:22+07:00",
+    "episode_version": "v3-level3-teo-canh-giac-real-tts",
+    "motion_upgrade": "level3",
+    "config_sha256": "ec192464a706baf7",
+    "timeline_mtime": 1797483831.6
+  }
+}
