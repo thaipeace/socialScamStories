@@ -1,0 +1,32 @@
+{
+  "2": {
+    "status": "PASS",
+    "by": "Chủ kênh (duyệt Staging V2)",
+    "note": "Chủ kênh duyệt bản Staging V2 ngày 19/12/2026 và lệnh lên Production Gate 6",
+    "at": "2026-12-19T09:35:57+07:00",
+    "episode_version": "v2-level3-teo-canh-giac-real-tts",
+    "motion_upgrade": "level3",
+    "config_sha256": "8d2d1a58ccc171fc",
+    "timeline_mtime": 1797591469.17
+  },
+  "4": {
+    "status": "PASS",
+    "by": "Chủ kênh (duyệt Staging V2)",
+    "note": "Chủ kênh duyệt bản Staging V2 ngày 19/12/2026 và lệnh lên Production Gate 6",
+    "at": "2026-12-19T09:35:57+07:00",
+    "episode_version": "v2-level3-teo-canh-giac-real-tts",
+    "motion_upgrade": "level3",
+    "config_sha256": "8d2d1a58ccc171fc",
+    "timeline_mtime": 1797591469.17
+  },
+  "5": {
+    "status": "PASS",
+    "by": "Chủ kênh (duyệt Staging V2)",
+    "note": "Chủ kênh duyệt bản Staging V2 ngày 19/12/2026 và lệnh lên Production Gate 6",
+    "at": "2026-12-19T09:35:57+07:00",
+    "episode_version": "v2-level3-teo-canh-giac-real-tts",
+    "motion_upgrade": "level3",
+    "config_sha256": "8d2d1a58ccc171fc",
+    "timeline_mtime": 1797591469.17
+  }
+}

@@ -1,0 +1,1577 @@
+{
+  "episode_id": "EP28",
+  "slug": "BayBuaAppTaiXe",
+  "title": "Bùa Định Vị Kéo Cuốc: Cãi Lời Chị Tài Xế 5 Năm, Mất Nghề & Bay Thêm 3 Triệu!",
+  "version": "v2-level3-teo-canh-giac-real-tts",
+  "scam_family": "VAR-DEV-05",
+  "motion_upgrade": "level3",
+  "duration_sec": 75.3,
+  "branding": {
+    "series_name": "TÈO CẢNH GIÁC"
+  },
+  "hook": {
+    "kicker": "BÙA ĐỊNH VỊ KÉO CUỐC SÂN BAY",
+    "title": "Cãi lời chị tài xế 5 năm: Mất nghề vĩnh viễn, bay thêm 3 triệu!",
+    "start": 0.25,
+    "end": 3.87
+  },
+  "scenes": [
+    {
+      "id": "s1_hook_can_ngan_khong_nghe",
+      "image": "assets/s1.jpg",
+      "start": 0.0,
+      "end": 12.9,
+      "beat_type": "establishing",
+      "motion_level": "C",
+      "motion_intent": "Hook quán trà đá vỉa hè đồng phục tài xế phản quang: Hùng đòi qua thợ độ thả ghim sân bay ↔ Chị Lan chồm tới nắm cổ tay cản gắt → detail_reveal Hùng hất tay quay lưng cãi lời bỏ đi + Living-Char Hùng & Chị Lan + shakes khớp cú hất tay",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.46,
+            0.47
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_hung_blink.jpg",
+          "region": [
+            0.285,
+            0.528,
+            0.378,
+            0.556
+          ],
+          "feather": 0.008,
+          "times": [
+            1.05,
+            3.9,
+            6.75
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l1a"
+          ],
+          "region": [
+            0.295,
+            0.568,
+            0.352,
+            0.592
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_hung_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_hung_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s1_lan_blink.jpg",
+          "region": [
+            0.642,
+            0.538,
+            0.742,
+            0.566
+          ],
+          "feather": 0.008,
+          "times": [
+            1.7,
+            4.55,
+            7.4
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l1b"
+          ],
+          "region": [
+            0.672,
+            0.578,
+            0.728,
+            0.602
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s1_lan_mouth_closed.jpg",
+          "mid_image": "assets/s1.jpg",
+          "open_image": "assets/s1_lan_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6
+        },
+        {
+          "type": "detail_reveal",
+          "image": "assets/s1_reveal.jpg",
+          "at": 9.53,
+          "dur": 0.24
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.14,
+          "vignette": 0.12,
+          "grain": 0.004
+        }
+      ],
+      "shakes": [
+        {
+          "at": 9.53,
+          "amp": 7
+        }
+      ]
+    },
+    {
+      "id": "s2_quan_ca_phe_tho_do",
+      "image": "assets/s2.jpg",
+      "start": 12.9,
+      "end": 21.22,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #1 quán cà phê cóc: Hùng mặc đồng phục tài xế phản quang ngồi đối diện Thợ độ cắm cáp laptop vô điện thoại bật cảnh báo đỏ quyền đọc màn hình + Rack Focus + Breathing + Head Micro-Tilt + Living-Char Hùng & Thợ độ + red_circle_draw + screen_glow",
+      "motion": {
+        "preset": "pan_right",
+        "scale": [
+          1.04,
+          1.06
+        ],
+        "focus": [
+          [
+            0.47,
+            0.5
+          ],
+          [
+            0.53,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pan_right",
+        "dolly": [
+          1.04,
+          1.07
+        ],
+        "shift_x": [
+          -8.0,
+          8.0
+        ],
+        "shift_y": [
+          0.0,
+          -1.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.84,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s2_bg.jpg",
+            "depth": 0.4,
+            "blur_from": 0.6,
+            "blur_to": 3.8,
+            "blur_at": 13.8,
+            "blur_dur": 1.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s2_fg.png",
+            "depth": 1.24,
+            "breathe_y": 1.5,
+            "breathe_period": 3.6,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.5,
+              0.72
+            ],
+            "tilt_speaker": "ke_ngot_ngao_nam",
+            "tilt_line_ids": [
+              "l2b"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_hung_blink.jpg",
+          "region": [
+            0.28,
+            0.528,
+            0.378,
+            0.56
+          ],
+          "feather": 0.008,
+          "times": [
+            14.0,
+            16.85,
+            19.7
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l2a"
+          ],
+          "region": [
+            0.298,
+            0.568,
+            0.358,
+            0.594
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_hung_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_hung_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s2_thodo_blink.jpg",
+          "region": [
+            0.665,
+            0.53,
+            0.785,
+            0.566
+          ],
+          "feather": 0.008,
+          "times": [
+            14.65,
+            17.5,
+            20.35
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "ke_ngot_ngao_nam",
+          "line_ids": [
+            "l2b"
+          ],
+          "region": [
+            0.695,
+            0.57,
+            0.76,
+            0.595
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s2_thodo_mouth_closed.jpg",
+          "mid_image": "assets/s2.jpg",
+          "open_image": "assets/s2_thodo_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6,
+          "layer": "fg"
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.31,
+            0.818,
+            0.555,
+            0.892
+          ],
+          "at": 13.55,
+          "dur": 0.45,
+          "end": 21.1,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.435,
+            0.838
+          ],
+          "radius": [
+            0.2,
+            0.14
+          ],
+          "color": [
+            255,
+            85,
+            85
+          ],
+          "intensity": 0.2,
+          "mode": "pulse",
+          "start": 13.55,
+          "end": 21.12,
+          "fade": 0.2
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.12,
+          "vignette": 0.1,
+          "grain": 0.0
+        }
+      ],
+      "transition_in": {
+        "type": "luma_wipe",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s3_ba_ngot_tha_ghim_san_bay",
+      "image": "assets/s3.jpg",
+      "start": 21.22,
+      "end": 27.46,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_intent": "Bả ngọt 3 ngày đầu: Hùng mặc đồng phục ngồi xe máy có giá đỡ điện thoại & thùng giao hàng sau yên → detail_reveal chấm ghim nhảy thẳng vô sảnh sân bay & nổ cuốc tiền trăm + Living-Char Hùng + screen_glow",
+      "motion": {
+        "preset": "pan_left",
+        "scale": [
+          1.04,
+          1.07
+        ],
+        "focus": [
+          [
+            0.52,
+            0.48
+          ],
+          [
+            0.48,
+            0.46
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s3_reveal.jpg",
+          "at": 23.06,
+          "dur": 0.32
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s3_hung_blink.jpg",
+          "region": [
+            0.412,
+            0.422,
+            0.522,
+            0.456
+          ],
+          "feather": 0.008,
+          "times": [
+            22.27,
+            25.02
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l3"
+          ],
+          "region": [
+            0.42,
+            0.464,
+            0.482,
+            0.49
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s3_hung_mouth_closed.jpg",
+          "mid_image": "assets/s3.jpg",
+          "open_image": "assets/s3_hung_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "screen_glow",
+          "pos": [
+            0.63,
+            0.665
+          ],
+          "radius": [
+            0.22,
+            0.16
+          ],
+          "color": [
+            70,
+            235,
+            145
+          ],
+          "intensity": 0.24,
+          "mode": "pulse",
+          "start": 23.06,
+          "end": 27.38,
+          "fade": 0.2
+        },
+        {
+          "type": "color_mood",
+          "mood": "warm_daily",
+          "strength": 0.12,
+          "vignette": 0.1,
+          "grain": 0.004
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s4a_cam_no_khoa_vinh_vien",
+      "image": "assets/s4a.jpg",
+      "start": 27.46,
+      "end": 29.71,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cảnh câm điện ảnh 2.25s (Cú đánh 1 · film_burn): Cận điện thoại kẹp trên giá đỡ ghi-đông xe máy sáng sớm → 0.75s tĩnh → detail_reveal BÙM màn hình nổ đỏ rực ổ khóa vĩnh viễn + ghim gạch chéo + ví treo cứng + red_circle_draw + chromatic_pulse + shakes",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.1
+        ],
+        "focus": [
+          [
+            0.5,
+            0.48
+          ],
+          [
+            0.5,
+            0.44
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s4a_reveal.jpg",
+          "at": 28.21,
+          "dur": 0.22
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.32,
+            0.355,
+            0.655,
+            0.665
+          ],
+          "at": 28.41,
+          "dur": 0.42,
+          "end": 29.63,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 28.21,
+          "dur": 0.28,
+          "shift_px": 7,
+          "zoom_blur": 0.018
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.2,
+          "vignette": 0.18,
+          "grain": 0.006
+        }
+      ],
+      "shakes": [
+        {
+          "at": 28.21,
+          "amp": 12
+        }
+      ],
+      "transition_in": {
+        "type": "film_burn",
+        "dur": 0.36
+      }
+    },
+    {
+      "id": "s4b_soc_khoa_nghe_gop_xe",
+      "image": "assets/s4b.jpg",
+      "start": 29.71,
+      "end": 35.28,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Phản ứng cú đánh 1 (zoom_punch + slow_pull_out): Cận mặt Hùng mặc đồng phục tài xế tái mét ánh đỏ hắt lên mặt, 0.36s nhịp hụt hơi rồi vỡ òa + 4-state Hùng #1 + red_circle_draw + 0.55s khoảng lặng tuyệt vọng cuối cảnh",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.08,
+          1.02
+        ],
+        "focus": [
+          [
+            0.5,
+            0.44
+          ],
+          [
+            0.5,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s4b_hung_blink.jpg",
+          "region": [
+            0.405,
+            0.322,
+            0.58,
+            0.362
+          ],
+          "feather": 0.008,
+          "times": [
+            30.86,
+            33.71
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l4"
+          ],
+          "region": [
+            0.44,
+            0.394,
+            0.532,
+            0.422
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s4b.jpg",
+          "mid_image": "assets/s4b_hung_mouth_mid.jpg",
+          "open_image": "assets/s4b_hung_mouth_open.jpg",
+          "round_image": "assets/s4b_hung_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.58
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.46,
+            0.52,
+            0.64,
+            0.635
+          ],
+          "at": 30.47,
+          "dur": 0.44,
+          "end": 35.13,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.16,
+          "vignette": 0.16,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "zoom_punch",
+        "dur": 0.24
+      }
+    },
+    {
+      "id": "s5_split_co_mo_khoa_noi_bo",
+      "image": "assets/s5_bot.jpg",
+      "start": 35.28,
+      "end": 45.72,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cú đánh 2 (Level 3 split_screen): Panel trên Hùng mặc đồng phục tài xế ngồi thụp lề đường cạnh bánh xe, ngập ngừng 0.38s tim đập rồi cắn răng chuyển 3 triệu + Living-Char Hùng ↔ Panel dưới Cò mở khóa ẩn mặt phòng tối + waveform + red_circle_draw",
+      "split_screen": {
+        "layout": "horizontal",
+        "ratio": 0.5,
+        "divider_width": 6,
+        "inactive_dim": 0.14,
+        "slide_in_dur": 0.26,
+        "panels": [
+          {
+            "image": "assets/s5_top.jpg",
+            "speaker": "anh_ba",
+            "line_ids": [
+              "l5b"
+            ],
+            "label": "",
+            "label_rgb": [
+              255,
+              238,
+              210
+            ],
+            "waveform": false,
+            "crop_x": 0.5,
+            "crop_y": 0.46,
+            "motion": {
+              "preset": "slow_pull_out",
+              "scale": [
+                1.04,
+                1.0
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.46
+                ],
+                [
+                  0.5,
+                  0.5
+                ]
+              ]
+            },
+            "detail_fx": [
+              {
+                "type": "eye_blink",
+                "image": "assets/s5_top_hung_blink.jpg",
+                "region": [
+                  0.448,
+                  0.278,
+                  0.595,
+                  0.332
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "times": [
+                  36.43,
+                  39.28,
+                  42.13,
+                  44.98
+                ],
+                "close_dur": 0.055,
+                "hold_dur": 0.045,
+                "open_dur": 0.085
+              },
+              {
+                "type": "mouth_sync",
+                "speaker": "anh_ba",
+                "line_ids": [
+                  "l5b"
+                ],
+                "region": [
+                  0.5,
+                  0.368,
+                  0.588,
+                  0.412
+                ],
+                "region_space": "source",
+                "feather": 0.008,
+                "closed_image": "assets/s5_top_hung_mouth_closed.jpg",
+                "mid_image": "assets/s5_top.jpg",
+                "open_image": "assets/s5_top_hung_mouth_open.jpg",
+                "fps": 12,
+                "thresh_mid": 0.14,
+                "thresh_open": 0.58
+              }
+            ]
+          },
+          {
+            "image": "assets/s5_bot.jpg",
+            "speaker": "ke_gia_danh",
+            "line_ids": [
+              "l5a"
+            ],
+            "label": "",
+            "label_rgb": [
+              255,
+              130,
+              130
+            ],
+            "waveform": true,
+            "crop_x": 0.5,
+            "crop_y": 0.5,
+            "motion": {
+              "preset": "slow_push_in",
+              "scale": [
+                1.02,
+                1.07
+              ],
+              "focus": [
+                [
+                  0.5,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.48
+                ]
+              ]
+            },
+            "detail_fx": []
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.16,
+            0.545,
+            0.84,
+            0.765
+          ],
+          "at": 36.03,
+          "dur": 0.48,
+          "end": 45.57,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan_left",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "s6a_cam_bi_chan_guc_nga",
+      "image": "assets/s6a.jpg",
+      "start": 45.72,
+      "end": 48.12,
+      "beat_type": "climax",
+      "motion_level": "C",
+      "motion_intent": "Cảnh câm sụp đổ 2.40s (Cú đánh 3 · flash_red): Bàn tay Hùng cầm điện thoại vừa báo trừ tiền → 0.65s im lặng → detail_reveal BÙM dấu CHẶN đỏ rực & nón bảo hiểm đồng phục rơi lăn xuống mặt đường nhựa, Hùng gục vai sụp đổ + chromatic_pulse + shakes",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.09
+        ],
+        "focus": [
+          [
+            0.5,
+            0.48
+          ],
+          [
+            0.5,
+            0.52
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s6a_reveal.jpg",
+          "at": 46.37,
+          "dur": 0.24
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.395,
+            0.195,
+            0.765,
+            0.465
+          ],
+          "at": 46.57,
+          "dur": 0.42,
+          "end": 48.04,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "chromatic_pulse",
+          "at": 46.37,
+          "dur": 0.28,
+          "shift_px": 7,
+          "zoom_blur": 0.018
+        },
+        {
+          "type": "color_mood",
+          "mood": "high_tension",
+          "strength": 0.2,
+          "vignette": 0.18,
+          "grain": 0.006
+        }
+      ],
+      "shakes": [
+        {
+          "at": 46.37,
+          "amp": 11
+        }
+      ],
+      "transition_in": {
+        "type": "flash_red",
+        "dur": 0.22
+      }
+    },
+    {
+      "id": "s6b_cu_sap_kep_chi_lan_chan_kip",
+      "image": "assets/s6b.jpg",
+      "start": 48.12,
+      "end": 59.22,
+      "beat_type": "information",
+      "motion_level": "B",
+      "motion_intent": "2.5D Parallax #2 bên lề đường: Hùng mặc đồng phục tài xế thất thần vỡ giọng (bay 4 triệu & mất nghề) ↔ Chị Lan mặc đồng phục sờn chạy 5 năm tấp tới soi máy phát hiện công tắc quyền đọc màn hình bật đỏ, gạt tắt mạng gấp + RackFocus + Breathing + HeadTilt + 4-state Chị Lan #2 + Living-Char Hùng + red_circle_draw",
+      "motion": {
+        "preset": "slow_pull_out",
+        "scale": [
+          1.07,
+          1.03
+        ],
+        "focus": [
+          [
+            0.48,
+            0.48
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "wobble": "none",
+        "easing": "smoothstep"
+      },
+      "parallax": {
+        "camera": "pull_out",
+        "dolly": [
+          1.08,
+          1.03
+        ],
+        "shift_x": [
+          4.0,
+          -4.0
+        ],
+        "shift_y": [
+          -1.5,
+          1.0
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.82,
+        "easing": "smoothstep",
+        "layers": [
+          {
+            "role": "bg",
+            "image": "assets/s6_bg.jpg",
+            "depth": 0.42,
+            "blur_from": 3.4,
+            "blur_to": 0.8,
+            "blur_at": 53.82,
+            "blur_dur": 1.8
+          },
+          {
+            "role": "fg",
+            "image": "assets/s6b_fg.png",
+            "depth": 1.22,
+            "breathe_y": 1.5,
+            "breathe_period": 3.8,
+            "head_tilt_deg": 0.8,
+            "head_pivot": [
+              0.55,
+              0.72
+            ],
+            "tilt_speaker": "chi_tu",
+            "tilt_line_ids": [
+              "l6b"
+            ]
+          }
+        ]
+      },
+      "detail_fx": [
+        {
+          "type": "eye_blink",
+          "image": "assets/s6b_hung_blink.jpg",
+          "region": [
+            0.325,
+            0.306,
+            0.445,
+            0.34
+          ],
+          "feather": 0.008,
+          "times": [
+            49.17,
+            52.07,
+            54.97,
+            57.87
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "anh_ba",
+          "line_ids": [
+            "l6a"
+          ],
+          "region": [
+            0.348,
+            0.355,
+            0.412,
+            0.38
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6b_hung_mouth_closed.jpg",
+          "mid_image": "assets/s6b.jpg",
+          "open_image": "assets/s6b_hung_mouth_open.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6,
+          "layer": "fg"
+        },
+        {
+          "type": "eye_blink",
+          "image": "assets/s6b_lan_blink.jpg",
+          "region": [
+            0.602,
+            0.346,
+            0.728,
+            0.378
+          ],
+          "feather": 0.008,
+          "times": [
+            49.82,
+            52.72,
+            55.62,
+            58.52
+          ],
+          "close_dur": 0.055,
+          "hold_dur": 0.045,
+          "open_dur": 0.085,
+          "layer": "fg"
+        },
+        {
+          "type": "mouth_sync",
+          "speaker": "chi_tu",
+          "line_ids": [
+            "l6b"
+          ],
+          "region": [
+            0.638,
+            0.394,
+            0.708,
+            0.418
+          ],
+          "feather": 0.008,
+          "closed_image": "assets/s6b.jpg",
+          "mid_image": "assets/s6b_lan_mouth_mid.jpg",
+          "open_image": "assets/s6b_lan_mouth_open.jpg",
+          "round_image": "assets/s6b_lan_mouth_round.jpg",
+          "fps": 12,
+          "thresh_mid": 0.14,
+          "thresh_open": 0.6,
+          "layer": "fg"
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.385,
+            0.458,
+            0.605,
+            0.642
+          ],
+          "at": 54.32,
+          "dur": 0.48,
+          "end": 59.07,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "color_mood",
+          "mood": "cold_suspicion",
+          "strength": 0.14,
+          "vignette": 0.12,
+          "grain": 0.005
+        }
+      ],
+      "transition_in": {
+        "type": "dissolve",
+        "dur": 0.28
+      }
+    },
+    {
+      "id": "s7_boc_tran_bon_mui_nguy_hiem",
+      "image": "assets/s7.jpg",
+      "start": 59.22,
+      "end": 67.6,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_intent": "Đồ họa bóc trần 1 câu duy nhất: kính lúp đỏ soi từ Ghim ảo + Bánh răng bản độ tỏa 4 mũi đỏ vs khiên xanh ngọc điện thoại sạch & ứng dụng chính thức + detail_reveal + red_circle_draw + highlighter_sweep + ambient_particles",
+      "motion": {
+        "preset": "slow_push_in",
+        "scale": [
+          1.02,
+          1.08
+        ],
+        "focus": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.48
+          ]
+        ],
+        "wobble": "none",
+        "easing": "ease_out"
+      },
+      "detail_fx": [
+        {
+          "type": "detail_reveal",
+          "image": "assets/s7_reveal.jpg",
+          "at": 61.23,
+          "dur": 0.42
+        },
+        {
+          "type": "red_circle_draw",
+          "region": [
+            0.145,
+            0.088,
+            0.865,
+            0.652
+          ],
+          "at": 61.49,
+          "dur": 0.5,
+          "end": 67.45,
+          "style": "circle",
+          "color": [
+            238,
+            65,
+            65
+          ]
+        },
+        {
+          "type": "highlighter_sweep",
+          "region": [
+            0.06,
+            0.704,
+            0.94,
+            0.72
+          ],
+          "at": 63.84,
+          "dur": 0.48,
+          "end": 67.45,
+          "color": [
+            45,
+            220,
+            150
+          ],
+          "opacity": 0.42
+        },
+        {
+          "type": "ambient_particles",
+          "count": 20,
+          "opacity": 0.28
+        },
+        {
+          "type": "color_mood",
+          "mood": "noir_evidence",
+          "strength": 0.28,
+          "vignette": 0.22,
+          "grain": 0.008
+        }
+      ],
+      "transition_in": {
+        "type": "glitch",
+        "dur": 0.35
+      }
+    },
+    {
+      "id": "s8_red_flags_card",
+      "image": "assets/s8.jpg",
+      "start": 67.6,
+      "end": 72.6,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Nền sáng dịu sáng hôm sau bên quán trà đá: cả hai mặc đồng phục tài xế gọn gàng, Hùng đặt lại gốc máy sạch bên cạnh Chị Lan hiển thị Thẻ NHỚ KỸ (5.0s, không thoại)",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "fade_black",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s9_black_disclaimer",
+      "image": "assets/s9_black.jpg",
+      "start": 72.6,
+      "end": 75.3,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_intent": "Cắt đen hiển thị bảng LƯU Ý hư cấu hóa cuối video (2.7s, không thoại)",
+      "motion": {
+        "preset": "static_hold",
+        "wobble": "none"
+      },
+      "transition_in": {
+        "type": "cut",
+        "dur": 0.0
+      }
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "l1a",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "speaker_label": "Hùng – nam tài xế xe công nghệ (29 tuổi)",
+      "start": 0.28,
+      "window": 3.69,
+      "text": "Nắng muốn xỉu mà ế nhệ! Em qua thợ độ thả ghim sân bay, chớp cuốc luôn!",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, khỏe, thẳng tính và đang bực bội nóng máu giữa trưa nắng ế cuốc; nói nhanh, bốc đồng kiểu anh em tài xế ngoài đường đang tính đi đường tắt."
+    },
+    {
+      "id": "l1b",
+      "speaker": "chi_tu",
+      "af": "default",
+      "label_short": "CHỊ LAN",
+      "speaker_label": "Chị Lan – nữ tài xế chạy 5 năm (37 tuổi)",
+      "start": 4.02,
+      "window": 5.47,
+      "text": "Dừng lại! Chị chạy năm năm thấy mấy đứa khóa vĩnh viễn, bán xe trả nợ rồi!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 37 tuổi, đanh thép, gấp gáp và đầy sức nặng từng trải như người chị chạy xe công nghệ lâu năm đang chồm tới nắm tay cản quyết liệt đàn em."
+    },
+    {
+      "id": "l1c",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "start": 9.69,
+      "window": 3.16,
+      "text": "Chị nhát thì chạy lẹt đẹt đi! Em tự lo được!",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, giữ cố định âm sắc như câu đầu; gắt gỏng, kiêu ngạo, tự ái và bướng bỉnh hất tay bỏ đi không nghe lời khuyên."
+    },
+    {
+      "id": "l2a",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "start": 13.2,
+      "window": 3.93,
+      "text": "Ủa, máy báo đỏ quyền đọc màn hình kìa… có sao không ông?",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, giữ cố định âm sắc; lúc này hơi khựng lại, cảnh giác hỏi thẳng gã thợ độ máy."
+    },
+    {
+      "id": "l2b",
+      "speaker": "ke_ngot_ngao_nam",
+      "af": "default",
+      "label_short": "THỢ ĐỘ",
+      "speaker_label": "Thợ độ máy quán cà phê (~32 tuổi)",
+      "start": 17.18,
+      "window": 3.99,
+      "text": "Bản độ phải đọc màn hình mới chớp cuốc chứ! Một triệu, bao mượt!",
+      "style": "Giọng nam miền Nam Sài Gòn 32 tuổi, trơn tru, tỉnh bơ và ranh mãnh kiểu tay thợ chợ đen ngoài quán cà phê; gạt phắt nỗi lo của khách bằng lời giải thích xuôi tai rồi chốt giá gọn lẹ."
+    },
+    {
+      "id": "l3",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "start": 21.5,
+      "window": 5.91,
+      "text": "Bà chị cứ hù! Ngồi vỉa hè ghim nhảy sân bay, hai ngày hồi vốn rồi!",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, giữ cố định âm sắc; hả hê, cười khẩy tự đắc khoái chí khi thấy cuốc sân bay nổ liên tục."
+    },
+    {
+      "id": "l4",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "start": 30.07,
+      "window": 5.06,
+      "text": "Khóa vĩnh viễn theo căn cước, treo luôn ví?! Tiền góp xe tháng này lấy gì đóng?!",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, giữ cố định âm sắc; hoảng hốt rụng rời, hơi thở gấp và bàng hoàng tột độ khi bị khóa vĩnh viễn, lo sợ tiền trả góp xe."
+    },
+    {
+      "id": "l5a",
+      "speaker": "ke_gia_danh",
+      "af": "default",
+      "label_short": "CÒ MỞ KHÓA",
+      "speaker_label": "Cò mở khóa nội bộ phòng tối (ẩn mặt)",
+      "start": 35.58,
+      "window": 4.43,
+      "text": "Ca lỗi định vị nặng lắm, chuyển ba triệu lo hồ sơ nội bộ, chiều mở liền!",
+      "style": "Giọng nam miền Nam Sài Gòn 40 tuổi, trầm chắc, lạnh và dồn dập; tạo áp lực mức độ nặng rồi hứa hẹn mở lại ngay trong chiều để ép nạn nhân chuyển tiền liền."
+    },
+    {
+      "id": "l5b",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "start": 40.16,
+      "window": 5.41,
+      "text": "Xót đứt ruột… cứu được cái nghề thì đành liều!",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, giữ cố định âm sắc; nặng trĩu, ngập ngừng cắn răng xót tiền nhưng đành bấm bụng liều chuyển để cứu nghề."
+    },
+    {
+      "id": "l6a",
+      "speaker": "anh_ba",
+      "af": "default",
+      "label_short": "HÙNG",
+      "start": 48.48,
+      "window": 5.22,
+      "text": "Nó chặn rồi… bay bốn triệu, mất trắng luôn cái nghề!",
+      "style": "Giọng nam miền Nam Sài Gòn 29 tuổi, giữ cố định âm sắc; vỡ giọng, chậm rãi thất thần, hụt hẫng rã rời hoàn toàn sau khi bị chặn mất hút."
+    },
+    {
+      "id": "l6b",
+      "speaker": "chi_tu",
+      "af": "default",
+      "label_short": "CHỊ LAN",
+      "start": 53.82,
+      "window": 5.35,
+      "text": "Chị cản không nghe! Ứng dụng độ đang đọc màn hình, tắt mạng khóa thẻ kẻo bay tiền!",
+      "style": "Giọng phụ nữ miền Nam Sài Gòn 37 tuổi, giữ cố định âm sắc sắc sảo đanh thép như câu đầu; vừa trách thẳng vừa gấp gáp dứt khoát giục đàn em tắt mạng, khóa thẻ ngay cứu ngân hàng."
+    },
+    {
+      "id": "l7",
+      "speaker": "nguoi_boc_tran",
+      "af": "default",
+      "label_short": "BÓC TRẦN",
+      "start": 59.54,
+      "window": 8.01,
+      "text": "Bùa định vị, cài bản độ: mất nghề, dính cò mở khóa, rước mã độc, dễ vướng án hình sự!",
+      "style": "Giọng nam trung niên miền Nam Sài Gòn 40 tuổi, phát âm chuẩn phương ngữ miền Nam, trầm tĩnh, sắc bén và đáng tin như người anh lớn nhắc nhở người nhà; nhấn rành mạch 4 hệ lụy của việc bùa định vị và cài bản độ."
+    }
+  ],
+  "chat_bubbles": [],
+  "notifications": [],
+  "callouts": [],
+  "red_flags": {
+    "start": 67.6,
+    "end": 72.6,
+    "stagger_sec": 0.36,
+    "title": "NHỚ KỸ",
+    "items": [
+      "Bản độ kéo cuốc, thả ghim ảo: hãng khóa vĩnh viễn & dễ vướng pháp lý",
+      "Không có 'cò mở khóa nội bộ' — chuyển tiền xong là bị chặn ngay",
+      "Bản độ bật quyền đọc màn hình là cửa sau dễ lộ ví & ngân hàng"
+    ],
+    "action": "Chỉ dùng ứng dụng chính thức · Lỡ cài bản độ: tắt mạng ngay, dùng máy sạch khóa thẻ rồi đặt lại gốc máy!"
+  },
+  "disclaimer": {
+    "start": 72.6,
+    "end": 75.3,
+    "header": "LƯU Ý",
+    "lines": [
+      "Tình huống được dựng lại để cảnh báo rủi ro khi cài ứng dụng can thiệp định vị và tin dịch vụ mở khóa tài khoản.",
+      "Nhân vật, tên, số liệu đều là hư cấu.",
+      "Không phản ánh hay cáo buộc cá nhân, hãng xe hay tổ chức cụ thể."
+    ]
+  },
+  "audio": {
+    "duck_ambience_db": -6.0,
+    "ambience": [
+      {
+        "preset": "street",
+        "start": 0.0,
+        "end": 27.46,
+        "gain_db": -9.0
+      },
+      {
+        "preset": "night_room",
+        "start": 27.46,
+        "end": 48.12,
+        "gain_db": -8.0
+      },
+      {
+        "preset": "street",
+        "start": 48.12,
+        "end": 59.22,
+        "gain_db": -9.5
+      },
+      {
+        "preset": "room_tone",
+        "start": 59.22,
+        "end": 72.6,
+        "gain_db": -9.0
+      }
+    ],
+    "foley": [
+      {
+        "preset": "low_accent",
+        "at": 0.3,
+        "dur": 0.65,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "impact",
+        "at": 9.53,
+        "dur": 0.5,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "click",
+        "at": 13.1,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "marker_draw",
+        "at": 13.55,
+        "dur": 0.44,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "notification",
+        "at": 23.06,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "bank_ting",
+        "at": 23.36,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "click",
+        "at": 27.76,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "impact",
+        "at": 28.21,
+        "dur": 0.75,
+        "gain_db": 1.0
+      },
+      {
+        "preset": "marker_draw",
+        "at": 28.41,
+        "dur": 0.42,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "heartbeat",
+        "at": 29.83,
+        "dur": 1.3,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "marker_draw",
+        "at": 30.47,
+        "dur": 0.44,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "keyboard",
+        "at": 35.5,
+        "dur": 0.55,
+        "gain_db": -0.4
+      },
+      {
+        "preset": "marker_draw",
+        "at": 36.03,
+        "dur": 0.46,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "heartbeat",
+        "at": 39.82,
+        "dur": 1.1,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "message_send",
+        "at": 45.36,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "glitch",
+        "at": 46.33,
+        "dur": 0.3,
+        "gain_db": 0.7
+      },
+      {
+        "preset": "impact",
+        "at": 46.37,
+        "dur": 0.78,
+        "gain_db": 1.0
+      },
+      {
+        "preset": "marker_draw",
+        "at": 46.57,
+        "dur": 0.42,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "low_accent",
+        "at": 48.32,
+        "dur": 0.68,
+        "gain_db": 0.3
+      },
+      {
+        "preset": "marker_draw",
+        "at": 54.32,
+        "dur": 0.46,
+        "gain_db": 0.5
+      },
+      {
+        "preset": "click",
+        "at": 54.67,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "glitch",
+        "at": 59.27,
+        "dur": 0.34,
+        "gain_db": 0.8
+      },
+      {
+        "preset": "low_accent",
+        "at": 61.23,
+        "dur": 0.8,
+        "gain_db": 0.4
+      },
+      {
+        "preset": "marker_draw",
+        "at": 61.49,
+        "dur": 0.46,
+        "gain_db": 0.6
+      },
+      {
+        "preset": "marker_draw",
+        "at": 63.84,
+        "dur": 0.46,
+        "gain_db": 0.6
+      }
+    ],
+    "bgm": [
+      {
+        "preset": "suspense_pulse",
+        "start": 0.0,
+        "end": 12.9,
+        "gain_db": -0.9
+      },
+      {
+        "preset": "investigative_story",
+        "start": 12.9,
+        "end": 27.46,
+        "gain_db": -1.4
+      },
+      {
+        "preset": "action_climax",
+        "start": 27.46,
+        "end": 48.12,
+        "gain_db": -0.7
+      },
+      {
+        "preset": "investigative_story",
+        "start": 48.12,
+        "end": 59.22,
+        "gain_db": -1.2
+      },
+      {
+        "preset": "tension_drone",
+        "start": 59.22,
+        "end": 67.6,
+        "gain_db": 0.2
+      },
+      {
+        "preset": "warm_outro",
+        "start": 67.6,
+        "end": 72.6,
+        "gain_db": -0.2
+      }
+    ],
+    "duck_extra": []
+  },
+  "forbidden_terms": [],
+  "publish": {
+    "titles": [
+      "Độ máy thả ghim sân bay 1 triệu: Mất nghề, bay thêm 3 triệu! #shorts #teocanhgiac",
+      "Cãi lời chị tài xế 5 năm đi cài bản độ: Cái kết đắng không ngờ! #shorts #teocanhgiac",
+      "Bật quyền đọc màn hình để tự chớp cuốc: Tắt mạng gấp kẻo bay tiền! #shorts #teocanhgiac"
+    ],
+    "description": "Bỏ 1 triệu cài ứng dụng độ thả ghim sân bay bất chấp chị tài xế 5 năm níu tay can ngăn — vì sao chỉ 3 ngày sau Hùng mất trắng nghề lẫn thêm 3 triệu?\n\nTrưa nắng ế cuốc, Hùng phớt lờ lời khuyên của Chị Lan để ra quán cà phê cắm cáp cài bản độ kéo cuốc và tự tay bấm cho phép cảnh báo đỏ quyền đọc màn hình. Vui chưa được 3 hôm thì sáng sớm đầu hẻm màn hình nổ đỏ khóa vĩnh viễn theo căn cước & treo ví; hoảng loạn lo tiền góp xe, Hùng đâm đầu vào 'cò mở khóa hồ sơ nội bộ' mất thêm 3 triệu rồi bị chặn trắng — may có Chị Lan chạy ngang phát hiện ứng dụng độ vẫn đang đọc màn hình và giục tắt mạng, khóa thẻ kịp lúc.\n\n🔎 3 điều anh em tài xế công nghệ nhớ kỹ để giữ cần câu cơm:\n- Không cài bản độ ngoài kho, không thả ghim định vị ảo hay đưa máy cho thợ lạ can thiệp: hãng quét ra là khóa vĩnh viễn theo căn cước & thiết bị, lại dễ vướng rủi ro pháp lý.\n- Không bao giờ có 'cò mở khóa hồ sơ nội bộ trong ngày' — mọi khiếu nại chỉ làm qua kênh hỗ trợ chính thức của hãng.\n- Lỡ cài ứng dụng độ có bật quyền đọc màn hình: lập tức tắt Wi-Fi/4G, không đăng nhập ngân hàng trên máy đó, dùng máy sạch gọi tổng đài sau thẻ khóa tạm thời rồi đặt lại cài đặt gốc máy.\n\n👉 Chia sẻ ngay cho anh em chạy xe công nghệ cùng cảnh giác! Khi bình luận, vui lòng không đăng tên thật, tên hãng xe/ngân hàng, biển số, số điện thoại hay số tài khoản; cảnh giác mọi lời mời 'hỗ trợ mở khóa' hay 'lấy lại tiền'.",
+    "pinned_comment": "📌 Anh em chạy xe công nghệ hay thấy quảng cáo 'bản độ thả ghim sân bay' và 'nhận mở khóa tài khoản vĩnh viễn' — nhớ kỹ 3 nguyên tắc giữ nghề này nhé!\n1️⃣ Không cài bản độ ngoài kho, không thả ghim ảo: hãng quét ra là khóa vĩnh viễn theo căn cước & thiết bị, hành vi can thiệp hệ thống còn có nguy cơ vướng án hình sự.\n2️⃣ Không có chuyện 'cò lo hồ sơ nội bộ mở khóa trong ngày' — chuyển tiền xong là bị chặn ngay.\n3️⃣ Lỡ cài ứng dụng độ & bật quyền đọc màn hình: tắt mạng ngay lập tức, KHÔNG đăng nhập ngân hàng trên máy đó, lấy máy sạch khóa thẻ rồi đặt lại gốc máy!\n(Lưu ý: không bình luận tên thật, tên hãng/ngân hàng, biển số, SĐT hay STK nhé!)",
+    "hashtags": [
+      "#shorts",
+      "#teocanhgiac",
+      "#canhgiac"
+    ],
+    "tags": [
+      "cảnh giác tài xế công nghệ",
+      "bùa định vị kéo cuốc",
+      "cài bản độ bắt cuốc",
+      "lừa đảo mở khóa tài khoản tài xế",
+      "quyền đọc màn hình điện thoại",
+      "mã độc ứng dụng ngoài kho",
+      "tèo cảnh giác",
+      "shorts"
+    ],
+    "category": "Education (Giáo dục)",
+    "playlist": "Tèo Cảnh Giác – Kỹ Năng Cảnh Giác & An Toàn Đời Thực",
+    "thumbnail_sec": 28.36
+  }
+}
